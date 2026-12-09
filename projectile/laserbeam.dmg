@@ -1,0 +1,65 @@
+[projectile_laserbeam]
+@define tags: laserbeam
+directDamage: 70
+areaDamage: 55
+areaRadius: 50
+tags: ${tags}
+life: 125
+instant: false
+instantReuseLast: false
+spawnUnit: explode_large
+beamImage: ROOT:shared\beam.png
+explodeEffect: NONE
+moveWithParent: true
+
+[projectile_laserbeam80]
+@copyFromSection: projectile_laserbeam
+@define damage: 80
+
+[projectile_laserbeam600]
+@copyFromSection: projectile_laserbeam
+@define damage: 600
+
+[projectile_laserbeam800]
+@define tags: laserbeam
+directDamage: 600
+areaDamage: 350
+areaRadius: 150
+tags: ${tags}
+life: 125
+instant: false
+instantReuseLast: false
+beamImage: ROOT:shared/beamAstroUltra.png
+
+[projectile_laserbeam650]
+@define tags: laserbeam
+directDamage: 600
+areaDamage: 350
+areaRadius: 150
+tags: ${tags}
+life: 125
+instant: false
+instantReuseLast: true
+beamImage: ROOT:shared/beamAstroBig.png
+
+[projectile_laserbeam850]
+@define tags: laserbeam
+directDamage: 800
+areaDamage: 300
+areaRadius: 150
+tags: ${tags}
+life: 60
+instant: true
+instantReuseLast: true
+beamImage: ROOT:shared/beamAstroBig.png
+
+[projectile_laserbeam75]
+@define tags: laserbeam
+directDamage: 75
+areaDamage: 65
+areaRadius: 45
+tags: ${tags}
+life: 125
+instant: false
+instantReuseLast: false
+beamImage: ROOT:shared/laser.png

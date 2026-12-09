@@ -1,0 +1,11 @@
+
+[projectile_airwave]
+@define tags: laserbeam
+directDamage: 450
+areaDamage: 500
+areaRadius: 150
+tags: ${tags}
+life: 200
+instant: false
+instantReuseLast: false
+beamImage: ROOT:shared/air wave.png

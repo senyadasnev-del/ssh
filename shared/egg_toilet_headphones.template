@@ -1,0 +1,28 @@
+
+[hiddenAction_explode]
+autoTriggerOnEvent: tookDamage(withTag='explode')
+requireConditional: if self.hp(lessThan=1)
+spawnUnits: explode_${size}
+fireTurretXAtGround: explode
+fireTurretXAtGround_withProjectile: explode
+fireTurretXAtGround_withOffset: 0,0
+
+[turret_explode]
+x: 0
+y: 0
+projectile: explode
+canShoot: false
+
+[projectile_explode]
+life: 1
+speed: 0
+invisible: true
+pushForce: 100
+pushVelocity: 5
+areaDamage: 0
+areaRadius: 25
+tags: explode
+delayedStartTimer: 5
+friendlyFire: only-ignoreEnemy
+explodeOnEndOfLife: true
+explodeEffect: NONE

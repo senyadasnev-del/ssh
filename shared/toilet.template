@@ -1,0 +1,175 @@
+#Атака нормал твшников
+[hiddenAction_isStopScreen]
+autoTriggerOnEvent: tookDamage(withTag='StopScreen')
+requireConditional: if not self.hasTags(includes='NotStun') and not self.hasTags(includes='glass')
+finishPlayingLastAnimation: true
+temporarilyAddTags: StopScreenWatch
+alsoQueueAction: StopScreenAnim
+clearActiveWaypoint: true
+setUnitStats: """
+moveSpeed=0,
+maxAttackRange=0"""
+
+#Убирания стана у твшника
+[hiddenAction_isNotStopScreen]
+requireConditional: if not self.hasTakenDamage(withinSeconds=5)
+autoTrigger: if self.hasTags(includes='StopScreenWatch')
+temporarilyRemoveTags: StopScreenWatch
+setUnitStats: moveSpeed=+${movement.moveSpeed}, maxAttackRange=+${attack.maxAttackRange}
+
+#Анимка от света
+[hiddenAction_StopScreenAnim]
+whenBuilding_playAnimation: paralyzed
+whenBuilding_cannotMove: false
+buildSpeed: 5s
+
+#Атака Биг твшника
+[hiddenAction_isWhiteScreen]
+autoTriggerOnEvent: tookDamage(withTag='WhiteScreen')
+finishPlayingLastAnimation: true
+temporarilyAddTags: Whitewatching
+alsoQueueAction: WhiteScreenAnim
+clearActiveWaypoint: true
+setUnitStats: """
+moveSpeed=0,
+maxAttackRange=0"""
+
+#Смерть вертолетов от белого света
+[hiddenAction_IsWhiteScreenHeliDie]
+autoTriggerOnEvent: tookDamage(withTag='WhiteScreen')
+requireConditional: if self.hasTags(includes='heli') and not self.hasTags(includes='glass')
+deleteSelf: true
+
+#Конец стана от белого света
+[hiddenAction_isNotWhiteScreen]
+requireConditional: if not self.hasTakenDamage(withinSeconds=30)
+autoTrigger: if self.hasTags(includes='Whitewatching')
+temporarilyRemoveTags: Whitewatching
+setUnitStats: moveSpeed=+${movement.moveSpeed}, maxAttackRange=+${attack.maxAttackRange}
+
+#Анимка от света
+[hiddenAction_WhiteScreenAnim]
+whenBuilding_playAnimation: paralyzed
+whenBuilding_cannotMove: false
+buildSpeed: 30s
+
+#Атака тв вумен, и просто огненный свет
+[hiddenAction_isOrangeScreen]
+autoTriggerOnEvent: tookDamage(withTag='OrangeScreen')
+temporarilyAddTags: StopOrangeScreen
+resetCustomTimer: true
+
+#Механика огня
+[hiddenAction_OrangeScreenFire]
+autoTrigger: if self.hasTags(includes='StopOrangeScreen') and self.customTimer(laterThanSeconds=1)
+autoTriggerCheckRate: everyFrame
+setUnitStats: hp -= self.maxHp() * 0.01
+spawnEffects: OrangeFlame
+resetCustomTimer: true
+
+#Убирание огня
+[hiddenAction_isNotOrangeScreen]
+requireConditional: if not self.hasTakenDamage(withinSeconds=60)
+autoTrigger: if self.hasTags(includes='StopOrangeScreen')
+temporarilyRemoveTags: StopOrangeScreen
+
+#Красный Свет
+[hiddenAction_isRedScreen]
+autoTriggerOnEvent: tookDamage(withTag='RedSrcenn')
+finishPlayingLastAnimation: true
+temporarilyAddTags: StopRedScreen
+alsoQueueAction: StopScreenAnim
+clearActiveWaypoint: true
+setUnitStats: """
+moveSpeed=0,
+maxAttackRange=0"""
+
+#Красный свет стоп
+[hiddenAction_isNotRedScreen]
+requireConditional: if not self.hasTakenDamage(withinSeconds=10)
+autoTrigger: if self.hasTags(includes='StopRedScreen')
+temporarilyRemoveTags: StopRedScreen
+setUnitStats: moveSpeed=+${movement.moveSpeed}, maxAttackRange=+${attack.maxAttackRange}
+
+[hiddenAction_removeglass]
+autoTriggerOnEvent: tookDamage(withTag='BreackGlass')
+autoTrigger: if self.hp() < self.maxHp() * 0.8 and self.hasTags(includes='glass')
+temporarilyRemoveTags: glass
+
+[effect_OrangeFlame]
+image: ROOT:shared\firebeam.png
+total_frames: 10
+animateFrameStart: 0
+animateFrameEnd: 9
+animateFrameSpeed: 0.5
+animateFrameLooping: true
+liveAfterAttachedDies: false
+attachedToUnit: true
+dirOffsetRandom: 360
+life: 70
+fadeOut: false
+scaleFrom: 2
+scaleTo: 2
+xOffsetRelativeRandom: 10
+yOffsetRelativeRandom: 5
+alpha: 1
+
+[effect_purpleelectric]
+image: ROOT:shared\purpleelectric.png
+total_frames: 10
+animateFrameStart: 0
+animateFrameEnd: 9
+animateFrameSpeed: 0.5
+animateFrameLooping: true
+liveAfterAttachedDies: false
+attachedToUnit: true
+dirOffsetRandom: 360
+life: 120
+fadeOut: false
+scaleFrom: 0.75
+scaleTo: 0.75
+xOffsetRelativeRandom: 10
+yOffsetRelativeRandom: 5
+alpha: 1
+
+[turret_explode]
+x: 0
+y: 0
+projectile: explode
+canShoot: false
+
+[projectile_explode]
+life: 1
+speed: 0
+invisible: true
+pushForce: 100
+pushVelocity: 5
+areaDamage: 0
+areaRadius: 25
+tags: explode
+delayedStartTimer: 5
+friendlyFire: only-ignoreEnemy
+explodeOnEndOfLife: true
+explodeEffect: NONE
+
+[hiddenAction_isBreackGlasses]
+autoTriggerOnEvent: tookDamage(withTag='BreackGlass')
+temporarilyRemoveTags: glass
+resetCustomTimer: true
+
+[animation_paralyzed]
+blendIn: 0.1s
+blendOut: 0.1s
+pingPong: true
+
+arm2_0s: {x: 0, y: 0, dir: 0}
+arm2_0.05s: {x: 1, y: 1, dir: 0}
+arm2_0.10s: {x: -1, y: 0, dir: 0}
+arm2_0.15s: {x: 0, y: -1, dir: 0}
+arm2_0.20s: {x: -1, y: 1, dir: 0}
+arm2_0.25s: {x: 0, y: 1, dir: 0}
+arm2_0.30s: {x: 0, y: 1, dir: 0}
+arm2_0.35s: {x: 1, y: -1, dir: 0}
+arm2_0.40s: {x: -1, y: 1, dir: 0}
+arm2_0.45s: {x: 1, y: 0, dir: 0}
+arm2_0.50s: {x: 0, y: -1, dir: 0}

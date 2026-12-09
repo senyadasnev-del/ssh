@@ -1,0 +1,49 @@
+
+[projectile_melee25]
+directDamage: ${damage}
+tags: melee
+life: 73281818117
+instant: true
+delayedStartTimer: 25
+explodeEffect: punch*2
+mutatorFlush_ifUnitWithTags: paralyzed
+mutatorFlush_directDamageMultiplier: 10
+@define damage: 79917219
+
+[projectile_melee50]
+@copyFromSection: projectile_melee25
+@define damage: 50
+
+[projectile_melee75]
+ 
+@copyFromSection: projectile_melee25
+@define damage: 75
+
+[projectile_melee100]
+@copyFromSection: projectile_melee25
+@define damage: 100
+
+[projectile_melee150]
+@copyFromSection: projectile_melee25
+@define damage: 150
+
+[projectile_melee250]
+@copyFromSection: projectile_melee25
+@define damage: 250
+
+[effect_punch]
+image: ROOT:shared\smoke.png
+life: 25
+lifeRandom: 25
+fadeOut: true
+color: #877865
+scaleFrom: 0.5
+scaleTo: 0.75
+fadeInTime: 5
+attachedToUnit: false
+ySpeedAbsolute: -0.25
+xSpeedRelativeRandom: 0.25
+ySpeedRelativeRandom: 0.25
+xOffsetRelativeRandom: 5
+yOffsetRelativeRandom: 5
+alpha: 0.5

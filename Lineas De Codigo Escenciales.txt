@@ -1,0 +1,35 @@
+Lineas De Codigo Escenciales
+(Usar Este Archivo Como Guia)
+Recarga:
+------ENERGIA------
+energyMax: 32
+energyRegen:0
+energyNeedsToRechargeToFull:true
+
+-----RECARGA-----
+
+[action_reload1]
+autoTrigger: if self.energy(lessThan=1) and self.customTimer(laterThanSeconds=2)
+alsoQueueAction: Reload2
+resetCustomTimer:true
+isVisible:false
+playSoundAtUnit: ROOT:sound fx\GunReload.ogg:0.5
+highPriorityQueue: true
+
+[action_Reload2]
+buildSpeed:2s
+addResources: energy=32
+isVisible:false
+text:Reload
+allowMultipleInQueue: false
+
+Infeccion:
+
+-----Aumento De Habilidades-----
+
+[hiddenAction_speed]
+autoTriggerOnEvent: tookDamage(withTag= parasite)
+setUnitStats: moveSpeed=rnd(0.8,1.2)
+
+
+isVisible: if not self.hasTags(includes='Alphacameras')

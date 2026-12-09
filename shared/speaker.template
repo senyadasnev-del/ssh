@@ -1,0 +1,45 @@
+
+[hiddenAction_speaker]
+autoTrigger: if self.numberOfUnitsInEnemyTeam(withTag='toilet', withinRange=150, greaterThan=0)
+fireTurretXAtGround: sound
+fireTurretXAtGround_withProjectile: sound
+fireTurretXAtGround_withOffset: 0,0
+
+[turret_sound]
+x: 0
+y: 0
+canAttack: false
+projectile: sound
+limitingRange: 150
+showRangeUIGuide: true
+
+[projectile_sound]
+life: 1
+speed: 0
+invisible: false
+areaDamage: 10
+areaRadius: 150
+explodeOnEndOfLife: true
+explodeEffect: NONE
+
+[turret_Grenade]
+x: 0
+y: 0
+projectile: StickyGrenade
+limitingRange: 230
+turnSpeed: 4
+turnSpeedAcceleration: 0.075
+idleSweepAngle: 25
+idleSweepDelay: 240
+idleSweepSpeed: 0.5
+idleSweepCondition: if not self.isMoving() and not self.isAttacking()
+canShoot: false
+
+[projectile_StickyGrenade]
+armourIgnoreAmount: 150
+directDamage: 300
+areaDamage: 200
+areaRadius: 80
+life: 150
+image:ROOT:shared\Grenade.png
+spawnUnit: explode_large*1

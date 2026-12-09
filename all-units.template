@@ -1,0 +1,92 @@
+
+[core]
+strictLevel: 0
+softCollisionOnAll: 5
+class: CustomUnitMetaData
+createOnAggressiveTeam: false
+autoTriggerCheckRate: every8Frames
+
+hideScorchMark: true
+explodeOnDeath: true
+effectOnDeath: NONE
+
+@global gtt: self.globalTeamTags
+@global sht: self.hasTags
+
+[global_resource_St]
+displayName: Skibidi Toilet
+displayColor:#FBEFF2
+displayTextPrefix: Toilet funds
+displayTextPostfix:🚽】
+
+[global_resource_cm]
+displayName: Cameraman
+displayColor:#848484
+displayTextPrefix:【Cameraman Funds
+displayTextPostfix:🎥】
+
+[global_resource_rp]
+displayName: Res. point
+displayColor:#848484
+displayTextPrefix:【Res. point
+displayTextPostfix:】
+
+[global_resource_Tm]
+displayName: Tvman
+displayColor:#0000FF
+displayTextPrefix:【Tvman Funds
+displayTextPostfix:📺】
+
+[global_resource_sm]
+displayName: Speakerman
+displayColor:#B45F04
+displayTextPrefix:【Speakerman Funds
+displayTextPostfix:📢】
+
+[global_resource_As]
+displayName: Nalogi from Astro Citizens
+displayColor:#700000
+displayTextPrefix:【Nalogi from Astro Citizens
+displayTextPostfix:】
+
+[global_resource_dl]
+displayName: Dollar
+displayColor:#00913F
+displayTextPrefix:【Dollars
+displayTextPostfix:$】
+
+[global_resource_Otrads]
+displayName: Otrad
+
+@global melee: """
+ROOT:shared\melee1.ogg,
+ROOT:shared\melee2.ogg,
+ROOT:shared\melee3.ogg,
+ROOT:shared\melee4.ogg"""
+@global disabler: ROOT:shared\lasershot1.ogg
+@global paralyzer: ROOT:shared\lasershot2.ogg
+
+[hiddenAction_Laserr]
+autoTriggerOnEvent: tookDamage(withTag='Astrolazer')
+temporarilyAddTags: LaseredA
+setUnitStats: hp-=1
+
+[hiddenAction_Lasered]
+setUnitStats: hp-=45
+temporarilyRemoveTags: LaseredA
+
+[graphics]
+repairEffect: NONE
+reclaimEffect: NONE
+showQueueBar: false
+showEnergyBar: false
+showTransportBar: false
+showShotDelayBar: false
+disableLowHpSmoke: true
+disableLowHpFire: true
+
+[global_resource_play]
+hidden: true
+
+
+----------------Effects By @ist_ban---------------

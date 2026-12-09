@@ -1,0 +1,62 @@
+
+[projectile_disabler]
+@define tags: disabler
+delayedStartTimer: 15
+directDamage: 5
+areaDamage: 5
+areaRadius: 25
+tags: disabler
+life: 125
+instant: true
+instantReuseLast: true
+beamImage: ROOT:shared\laser.png
+explodeEffect: disabler2
+moveWithParent: true
+mutatorPARASITE_ifUnitWithTags: parasite
+mutatorPARASITE_directDamageMultiplier: 0.5
+mutatorPARASITE_areaDamageMultiplier: 0.5
+
+
+[projectile_medisabler]
+@copyFromSection: projectile_disabler
+@define tags: medisabler
+
+[projectile_strongdisabler]
+@copyFromSection: projectile_disabler
+@define tags: strongdisabler
+
+[projectile_laserdisable]
+@define tags: laserdisable
+delayedStartTimer: 17
+directDamage: 20
+areaDamage: 15
+areaRadius: 25
+tags: disabler
+life: 125
+instant: true
+instantReuseLast: true
+beamImage: ROOT:shared\laserblue.png
+explodeEffect: disabler
+moveWithParent: true
+mutatorPARASITE_ifUnitWithTags: parasite
+mutatorPARASITE_directDamageMultiplier: 0.5
+mutatorPARASITE_areaDamageMultiplier: 0.5
+
+[effect_disabler2]
+image: ROOT:shared\lasercharge.png
+life: 125
+scaleFrom: 1
+scaleTo: 1.5
+fadeOut: true
+fadeInTime: 10
+attachedToUnit: true
+alpha: 2
+[effect_disabler]
+image: ROOT:shared\lasercharge.png
+life: 125
+scaleFrom: 1
+scaleTo: 2
+fadeOut: true
+fadeInTime: 5
+attachedToUnit: true
+alpha: 2

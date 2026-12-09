@@ -1,0 +1,53 @@
+[projectile_StopScreen]
+@define tags: StopScreen, disabler
+areaDamage: 5
+areaRadius: 200
+tags: ${tags}
+life: 125
+instant: true
+explodeEffect: NONE
+
+[projectile_WhiteScreen]
+@define tags: WhiteScreen
+areaDamage: 340
+areaRadius: 250
+tags: ${tags}
+life: 125
+instant: true
+explodeEffect: NONE
+
+[projectile_OrangeScreen]
+@define tags: OrangeScreen
+areaDamage: 220
+areaRadius: 250
+tags: ${tags}
+life: 125
+instant: true
+explodeEffect: NONE
+
+[projectile_RedSrceen]
+@define tags: RedSrcenn
+areaDamage: 2500
+areaRadius: 200
+tags: ${tags}
+life: 125
+instant: true
+explodeEffect: NONE
+
+[projectile_SoundRedScreen]
+@define tags: RedSrcenn, BreackGlass
+areaDamage: 2500
+areaRadius: 200
+tags: ${tags}
+life: 125
+instant: true
+explodeEffect: NONE
+
+[projectile_UnPowerRedScreen]
+@define tags: RedSrcenn, BreackGlass
+areaDamage: 0
+areaRadius: 200
+tags: ${tags}
+life: 125
+instant: true
+explodeEffect: NONE

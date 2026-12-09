@@ -1,0 +1,12 @@
+
+[
+
+[hiddenAction_isParalyzed]
+autoTriggerOnEvent: tookDamage(withTag='${type}')
+finishPlayingLastAnimation: true
+temporarilyAddTags: paralyzed
+alsoQueueAction: paralyzed
+clearActiveWaypoint: false
+setUnitStats: """
+moveSpeed=+0,
+maxAttackRange=+0"""

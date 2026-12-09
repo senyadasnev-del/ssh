@@ -1,0 +1,54 @@
+
+[projectile_paralyzer]
+@define tags: paralyzer
+delayedStartTimer: 15
+directDamage: 5
+tags: ${tags}
+life: 125
+instant: true
+instantReuseLast: true
+beamImage: ROOT:shared\laser.png
+explodeEffect: paralyzer
+moveWithParent: true
+
+[projectile_titanparalyzer]
+@define tags: tparalyzer
+delayedStartTimer: 20
+directDamage: 200
+tags: ${tags}
+life: 125
+instant: true
+instantReuseLast: true
+beamImage: ROOT:shared\laser.png
+explodeEffect: paralyzer
+moveWithParent: true
+
+[projectile_lcparalyzer]
+@define tags: lcparalyzer
+delayedStartTimer: 25
+directDamage: 180
+tags: ${tags}
+life: 125
+instant: true
+instantReuseLast: true
+beamImage: ROOT:shared\laser.png
+explodeEffect: paralyzer
+moveWithParent: true
+
+[projectile_medparalyzer]
+@copyFromSection: projectile_paralyzer
+@define tags: paralyzer, medparalyzer
+
+[projectile_strongparalyzer]
+@copyFromSection: projectile_paralyzer
+@define tags: paralyzer, medparalyzer, strongparalyzer
+
+[effect_paralyzer]
+image: ROOT:shared\lasercharge.png
+life: 125
+scaleFrom: 1
+scaleTo: 1.5
+fadeOut: true
+fadeInTime: 10
+attachedToUnit: false
+alpha: 2

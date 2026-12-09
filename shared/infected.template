@@ -1,0 +1,50 @@
+[hiddenAction_parasitic]
+autoTriggerOnEvent: tookDamage(withTag='parasite')
+switchToTeam: lastDamagedBy.teamId()
+temporarilyAddTags: infected
+setUnitStats: moveSpeed +=0.2, armour +=1
+
+[hiddenAction_infected]
+autoTrigger: if self.hasTags(includes='infected') 
+spawnEffects: electric
+
+[hiddenAction_disabled]
+autoTriggerOnEvent: tookDamage(withTag='disabler')
+switchToTeam: lastDamagedBy.teamId()
+temporarilyRemoveTags: infected
+setUnitStats: moveSpeed -=0.2, armour -=1
+spawnEffects: parasitic
+
+[effect_electric]
+image: ROOT:shared\electric.png
+total_frames: 10
+animateFrameStart: 0
+animateFrameEnd: 9
+animateFrameSpeed: 0.5
+animateFrameLooping: true
+liveAfterAttachedDies: false
+attachedToUnit: true
+dirOffsetRandom: 360
+life: 120
+fadeOut: false
+scaleFrom: 0.75
+scaleTo: 0.75
+xOffsetRelativeRandom: 10
+yOffsetRelativeRandom: 5
+alpha: 1
+
+[effect_parasitic]
+image: ROOT:shared\parasitic.png
+imageShadow: SHADOW:${section.image}
+attachedToUnit: false
+dirOffsetRandom: 360
+life: 600
+fadeOut: false
+scaleFrom: 0.5
+scaleTo: 0.5
+hOffset: 10
+hSpeed: 0.5
+physics: true
+xSpeedRelativeRandom: 0.75
+ySpeedRelativeRandom: 0.75
+alpha: 1

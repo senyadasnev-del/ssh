@@ -1,0 +1,17 @@
+
+[projectile_screen]
+@define tags: screenupd
+areaDamage: 70
+areaRadius: 150
+tags: ${tags}
+life: 120
+instant: true
+explodeEffect: NONE
+
+[projectile_updscreen]
+@copyFromSection: projectile_screen
+@define tags: screen, medscreen
+
+[projectile_strongscreenupd]
+@copyFromSection: projectile_screen
+@define tags: screen, medscreen, strongscreen

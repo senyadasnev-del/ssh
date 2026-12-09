@@ -1,0 +1,27 @@
+[projectile_eyebeam]
+@define tags: eyebeam
+directDamage: 115
+areaDamage: 60
+areaRadius: 80
+tags: ${tags}
+life: 125
+instant: true
+instantReuseLast: true
+spawnUnit: explode_large
+beamImage: ROOT:shared\beam.png
+explodeEffect: NONE
+moveWithParent: true
+
+[projectile_eyebeam1]
+@define tags: eyebeam
+directDamage: 850
+areaDamage: 450
+areaRadius: 150
+tags: ${tags}
+life: 125
+instant: true
+instantReuseLast: true
+spawnUnit: explode_large
+beamImage: ROOT:shared\beam.png
+explodeEffect: NONE
+moveWithParent: true

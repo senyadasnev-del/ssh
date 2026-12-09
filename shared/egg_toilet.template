@@ -1,0 +1,118 @@
+
+[hiddenAction_explode]
+autoTriggerOnEvent: tookDamage(withTag='explode')
+requireConditional: if self.hp(lessThan=1)
+spawnUnits: explode_${size}
+fireTurretXAtGround: explode
+fireTurretXAtGround_withProjectile: explode
+fireTurretXAtGround_withOffset: 0,0
+
+[turret_explode]
+x: 0
+y: 0
+projectile: explode
+canShoot: false
+
+[projectile_explode]
+life: 1
+speed: 0
+invisible: true
+pushForce: 100
+pushVelocity: 5
+areaDamage: 0
+areaRadius: 25
+tags: explode
+delayedStartTimer: 5
+friendlyFire: only-ignoreEnemy
+explodeOnEndOfLife: true
+explodeEffect: NONE
+
+[hiddenAction_isParalyzed]
+autoTriggerOnEvent: tookDamage(withTag='${type}')
+finishPlayingLastAnimation: true
+temporarilyAddTags: paralyzed
+alsoQueueAction: paralyzed
+clearActiveWaypoint: false
+setUnitStats: """
+moveSpeed=+0,
+maxAttackRange=+0"""
+
+[hiddenAction_isTitanParalyzed]
+autoTriggerOnEvent: tookDamage(withTag='${type}')
+finishPlayingLastAnimation: true
+temporarilyAddTags: longparalyzed
+alsoQueueAction: paralyzed
+clearActiveWaypoint: false
+setUnitStats: """
+moveSpeed=+0,
+maxAttackRange=+0"""
+
+[hiddenAction_isLcParalyzed]
+autoTriggerOnEvent: tookDamage(withTag='${type}')
+finishPlayingLastAnimation: true
+temporarilyAddTags: medparalyzed
+alsoQueueAction: paralyzed
+clearActiveWaypoint: false
+setUnitStats: """
+moveSpeed=+0,
+maxAttackRange=+0"""
+
+[hiddenAction_isUnparalyzed]
+requireConditional: if not self.hasTakenDamage(withinSeconds=5)
+autoTrigger: if self.hasTags(includes='paralyzed')
+temporarilyRemoveTags: paralyzed
+setUnitStats: moveSpeed=+${movement.moveSpeed}, maxAttackRange=+${attack.maxAttackRange}
+
+[hiddenAction_isTitanUnparalyzed]
+requireConditional: if not self.hasTakenDamage(withinSeconds=25)
+autoTrigger: if self.hasTags(includes='longparalyzed')
+temporarilyRemoveTags: longparalyzed
+setUnitStats: moveSpeed=+${movement.moveSpeed}, maxAttackRange=+${attack.maxAttackRange}
+
+[hiddenAction_isLcUnparalyzed]
+requireConditional: if not self.hasTakenDamage(withinSeconds=20)
+autoTrigger: if self.hasTags(includes='medparalyzed')
+temporarilyRemoveTags: medparalyzed
+setUnitStats: moveSpeed=+${movement.moveSpeed}, maxAttackRange=+${attack.maxAttackRange}
+
+[hiddenAction_paralyzed]
+whenBuilding_playAnimation: paralyzed
+whenBuilding_cannotMove: true
+buildSpeed: 5s
+
+[hiddenAction_titanparalyzed]
+whenBuilding_playAnimation: paralyzed
+whenBuilding_cannotMove: true
+buildSpeed: 25s
+
+[hiddenAction_lcparalyzed]
+whenBuilding_playAnimation: paralyzed
+whenBuilding_cannotMove: true
+buildSpeed: 20s
+
+[hiddenAction_isWatching]
+autoTriggerOnEvent: tookDamage(withTag='${type}')
+finishPlayingLastAnimation: true
+temporarilyAddTags: watching
+alsoQueueAction: watching
+clearActiveWaypoint: false
+setUnitStats: """
+moveSpeed=+0,
+maxAttackRange=+0"""
+
+[hiddenAction_isNotWatching]
+requireConditional: if not self.hasTakenDamage(withinSeconds=1)
+autoTrigger: if self.hasTags(includes='watching')
+temporarilyRemoveTags: watching
+setUnitStats: moveSpeed=+${movement.moveSpeed}, maxAttackRange=+${attack.maxAttackRange}
+
+[hiddenAction_watching]
+whenBuilding_playAnimation: paralyzed
+whenBuilding_cannotMove: true
+buildSpeed: 1.75s
+
+[animation_paralyzed]
+blendIn: 0.1s
+blendOut: 0.5s
+body_0.1s: {frame: 0}
+body_0.5s: {frame: 0}

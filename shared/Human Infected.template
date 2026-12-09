@@ -1,0 +1,85 @@
+
+[hiddenAction_parasitic]
+autoTriggerOnEvent: tookDamage(withTag='skibidi')
+switchToTeam: lastDamagedBy.teamId()
+alsoTriggerAction: skibidi
+temporarilyAddTags: Toilet
+
+[hiddenAction_skibidi]
+alsoTriggerAction: infected
+
+[hiddenAction_infected]
+convertTo: default_toilet
+
+
+[hiddenAction_parasiticflying]
+autoTriggerOnEvent: tookDamage(withTag='skibidif')
+switchToTeam: lastDamagedBy.teamId()
+alsoTriggerAction: skibidiflying
+temporarilyAddTags: Toiletflying
+
+[hiddenAction_skibidiflying]
+alsoTriggerAction: infectedflying
+
+[hiddenAction_infectedflying]
+convertTo: defat_toilet_flying
+
+[hiddenAction_parasitic_laser]
+autoTriggerOnEvent: tookDamage(withTag='skibidi_laser')
+switchToTeam: lastDamagedBy.teamId()
+alsoTriggerAction: skibidi_laser
+temporarilyAddTags: Toilet_laser
+
+[hiddenAction_skibidi_laser]
+alsoTriggerAction: infected_laser
+
+[hiddenAction_infected_laser]
+convertTo: default_toilet_laser
+
+[hiddenAction_parasitic_large]
+autoTriggerOnEvent: tookDamage(withTag='skibidi_large')
+switchToTeam: lastDamagedBy.teamId()
+alsoTriggerAction: skibidi_large
+temporarilyAddTags: Toilet_large
+
+[hiddenAction_skibidi_large]
+alsoTriggerAction: infected_large
+
+[hiddenAction_infected_large]
+convertTo: large_toilet
+
+[hiddenAction_parasitic_giant]
+autoTriggerOnEvent: tookDamage(withTag='skibidi_giant')
+switchToTeam: lastDamagedBy.teamId()
+alsoTriggerAction: skibidi_giant
+temporarilyAddTags: Toilet_giant
+
+[hiddenAction_skibidi_giant]
+alsoTriggerAction: infected_giant
+
+[hiddenAction_infected_giant]
+convertTo: giant_toilet
+
+[hiddenAction_parasitic_police]
+autoTriggerOnEvent: tookDamage(withTag='skibidi_police')
+switchToTeam: lastDamagedBy.teamId()
+alsoTriggerAction: skibidi_police
+temporarilyAddTags: Toilet_police
+
+[hiddenAction_skibidi_police]
+alsoTriggerAction: infected_police
+
+[hiddenAction_infected_police]
+convertTo: police_toilet
+
+[hiddenAction_parasitic_spider]
+autoTriggerOnEvent: tookDamage(withTag='skibidi_spider')
+switchToTeam: lastDamagedBy.teamId()
+alsoTriggerAction: skibidi_spider
+temporarilyAddTags: Toilet_spider
+
+[hiddenAction_skibidi_spider]
+alsoTriggerAction: infected_spider
+
+[hiddenAction_infected_spider]
+convertTo: spider_toilet

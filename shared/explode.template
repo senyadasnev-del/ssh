@@ -1,0 +1,66 @@
+[core]
+name: ${name}_${size}
+mass: 0
+price: 0
+maxHp: 0
+radius: 0
+isBuilding: false
+showOnMinimap: false
+disableAllUnitCollisions: true
+showInEditor: true
+showOnMinimap: false
+stayNeutral: true
+createNeutral: true
+
+[hiddenAction_explode]
+autoTriggerOnEvent: created
+spawnEffects: explode1*${explodeAmount}, explode*${explodeAmount}, smoke*${smokeAmount}
+deleteSelf: true
+
+[effect_explode]
+image:SHARED:light_50.png
+life: 50
+lifeRandom: 75
+fadeOut: true
+color: #ff7f26
+scaleFrom: ${explodeScale}
+scaleTo: ${explodeScale+0.25}
+xOffsetRelativeRandom: ${explodeSpread}
+yOffsetRelativeRandom: ${explodeSpread}
+alpha: 1
+
+[effect_explode1]
+@copyFromSection: effect_explode
+lifeRandom: 25
+color: #ffde32
+
+[effect_smoke]
+image: ROOT:shared\smoke2.png
+life: 150
+lifeRandom: 150
+fadeOut: true
+color: #000000
+scaleFrom: ${smokeScale}
+scaleTo: ${smokeScale+0.25}
+fadeInTime: 5
+attachedToUnit: false
+dirSpeedRandom: 2.5
+dirOffsetRandom: 360
+xSpeedRelativeRandom: 0.25
+ySpeedRelativeRandom: 0.5
+xOffsetRelativeRandom: ${smokeSpread}
+yOffsetRelativeRandom: ${smokeSpread}
+alpha: 0.35
+
+[graphics]
+image: SHARED:blank.png
+icon_zoomed_out_neverShow:true
+
+[attack]
+canAttack: false
+
+[movement]
+movementType: air
+moveSpeed: 0
+maxTurnSpeed: 0
+turnAcceleration: 0

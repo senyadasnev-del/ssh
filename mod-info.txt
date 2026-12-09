@@ -1,0 +1,11 @@
+[mod]
+minVersion: 1.15
+title: The SKB friends Mod V1 (Soundwave Edition) (AI UPDATE Part 1)
+
+Description: Zachem
+
+thumbnail: thumbnail.png
+
+[music]
+sourceFolder: music/
+whenUsingUnitsFromThisMod_playExclusively: true

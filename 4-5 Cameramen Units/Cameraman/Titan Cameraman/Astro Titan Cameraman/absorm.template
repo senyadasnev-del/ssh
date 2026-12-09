@@ -1,0 +1,190 @@
+
+[core]
+tags: titan, cameraman, upg, camera
+name: absorb_flame_upg_titan_cameraman_injured_fixed
+displayText: Upgraded Laser Titan Cameraman Core Flame Injured Fixed
+displayDescription: A titan type cameraman\nType: Speakerman\nAbility: Melee, Core Flame, Laser Arm\nSkill: Saw Arm
+price: 2500
+maxHp: 17000
+armour: 9000000
+armourMinDamageToKeep:0
+mass: 5000
+radius: 60
+buildSpeed: 50s
+isBio: true
+effectOnDeath: NONE
+copyFrom: ROOT:shared\infected.template, ROOT:projectile\melee.dmg
+
+[hiddenAction_disabled]
+@define type: strongdisabler
+
+[graphics]
+imageScale: 1.75
+turretImageScale: 1
+image: SHARED:blank.png
+image_wreak: NONE
+image_turret: NONE
+image_shadow: AUTO
+shadowOffsetX: 5
+shadowOffsetY: 5
+
+lock_body_rotation_with_main_turret: true
+
+[attack]
+canAttack: false
+canAttackFlyingUnits: true
+canAttackLandUnits:   true
+canAttackUnderwaterUnits: false
+isFixedFiring: true
+maxAttackRange: 350
+
+[animation_move]
+onActions: move
+blendIn: 0.25s
+blendOut: 0.25s
+pingPong: true
+
+arm1_0s: {x: 0, y: -11, dir: -25}
+arm1_0.75s: {x: -5, y: 3, dir: 25}
+
+arm2_0s: {x: 0, y: 2.5, dir: -25}
+arm2_0.75s: {x: 5, y: -10, dir: 25}
+
+arm3_0s: {dir: -10}
+arm3_0.75s: {dir: 10}
+
+[animation_punch]
+blendIn: 0.05s
+blendOut: 0.25s
+
+arm1_0s: {x: 0, y: 0, dir: 0}
+arm1_0.2s: {x: 0, y: 0, dir: 20}
+arm1_0.4s: {x: 0, y: 0, dir: -40}
+arm1_0.75s: {x: 0, y: 0, dir: 0}
+
+arm2_0s: {x: 0, y: 0, dir: 0}
+arm2_0.3s: {x: 0, y: -10, dir: 90}
+arm2_0.4s: {x: 0, y: 0, dir: -20}
+arm2_0.75s: {x: 0, y: 0, dir: 0}
+
+arm3_0s: {y: 0, dir: 0}
+arm3_0.3s: {y: 0, dir: 10}
+arm3_0.4s: {y: 0, dir: 0}
+arm3_0.75s: {y: 0, dir: 0} 
+
+[animation_idle]
+@copyFromSection: animation_move
+KeyframeTimeScale: 10
+onActions: idle
+blendIn: 1s
+blendOut: 0.25s
+
+[decal_shadow=head]
+layer: onTop
+xOffsetAbsolute: 5
+yOffsetAbsolute: 5
+image: SHADOW:head.png
+imageScale: ${graphics.imageScale}
+basePositionFromTurret: ${position}
+@define position: head
+alpha: 0.5
+
+[decal_head]
+layer: onTop
+image: head.png
+imageScale: ${graphics.imageScale}
+basePositionFromTurret: ${position}
+@define position: head
+
+[decal_shadow=body]
+layer: shadow
+xOffsetAbsolute: 5
+yOffsetAbsolute: 5
+image: SHADOW:body.png
+imageScale: ${graphics.imageScale}
+basePositionFromLegEnd: ${position}
+isVisible: if not self.isFlying()
+@define position: arm_3
+hOffset: 0
+alpha: 0.5
+
+[decal_shadow=right]
+@copyFromSection: decal_shadow=body
+isVisible: if not self.tags(includes='shield')
+image: SHADOW:armR.png
+@define position: arm_2
+
+[decal_shadow=left]
+@copyFromSection: decal_shadow=body
+image: SHADOW:armL.png
+@define position: arm_1
+
+[arm_2]
+x: 50
+y: -1
+drawDirOffset: -20
+drawOverBody: true
+drawUnderAllUnits: false
+hidden: if self.tags(includes='shield')
+image_end_shadow: SHADOW:armR.png
+image_end: armR.png
+
+[arm_1]
+x: -48
+y: 1
+drawDirOffset: 20
+drawOverBody: true
+drawUnderAllUnits: false
+image_end_shadow: SHADOW:armL.png
+image_end: armL.png
+
+[arm_3]
+x: 0
+y: 0
+drawOverBody: true
+drawUnderAllUnits: false
+image_end_shadow: SHADOW:body.png
+image_end: body.png
+
+[effect_electric]
+life: 200
+scaleFrom: 2
+scaleTo: 2
+xOffsetRelativeRandom: 20
+yOffsetRelativeRandom: 10
+alpha: 0.75
+
+[effect_flash]
+image: ROOT:shared\redball.png
+delayedStartTimer: 10
+attachedToUnit: false
+life: 50
+fadeOut: true
+scaleFrom: 0.5
+scaleTo: 1.5
+alpha: 0.75
+
+[effect_flash2]
+image: SHARED:light_50.png
+delayedStartTimer: 10
+attachedToUnit: false
+life: 50
+fadeOut: true
+color: #ff1d1d
+scaleFrom: 2.25
+scaleTo: 2.5
+alpha: 0.5
+
+[movement]
+movementType: over_cliff
+moveSpeed: 1
+moveAccelerationSpeed: 0.06
+moveDecelerationSpeed: 0.06
+
+heightChangeRate: 0.1
+maxTurnSpeed: 2.5
+turnAcceleration: 0.05
+moveSlidingMode: true
+moveIgnoringBody: true
+reverseSpeedPercentage: 0
+

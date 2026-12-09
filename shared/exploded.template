@@ -1,0 +1,45 @@
+
+[core]
+
+@memory wreck: number
+
+[hiddenAction_explode]
+autoTriggerOnEvent: tookDamage(withTag='explode')
+setUnitMemory: wreck=int(rnd(0,4))
+setBodyRotation: rnd(0,360)
+temporarilyAddTags: wreck
+alsoTriggerAction: height
+
+fireTurretXAtGround: explode
+fireTurretXAtGround_withProjectile: explode
+fireTurretXAtGround_withOffset: 0,0
+
+[turret_explode]
+x: 0
+y: 0
+projectile: explode
+canShoot: false
+
+[projectile_explode]
+life: 1
+speed: 0
+invisible: true
+pushForce: 100
+pushVelocity: 5
+areaDamage: 0
+areaRadius: 25
+tags: explode
+delayedStartTimer: 5
+friendlyFire: only-ignoreEnemy
+explodeOnEndOfLife: true
+explodeEffect: NONE
+
+[hiddenAction_height]
+setHeight: 30
+
+[decal_wreck]
+total_frames: 4
+image: wreck.png
+frame: memory.wreck
+imageScale: ${graphics.imageScale} 
+isVisible: if self.hasTags(includes='wreck')
