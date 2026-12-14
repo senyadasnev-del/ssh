@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Seraph_Legacy.label>наследие серафимов</Seraph_Legacy.label>
+  <Seraph_Legacy.description>Изучить сохранившиеся фрагменты инженерии серафимов. Понимание их архотек-методов производства — первый шаг к воссозданию их оружия и брони.</Seraph_Legacy.description>
+  <Seraph_AegisArmor.label>броня «Эгида»</Seraph_AegisArmor.label>
+  <Seraph_AegisArmor.description>Выковать архотек-броню серафимов: вольфрамовая сталь и керамика поверх подслоя из искусственных мышц, увенчанные шлемом с крыловидными рёбрами.</Seraph_AegisArmor.description>
+  <Seraph_Arsenal.label>арсенал серафимов</Seraph_Arsenal.label>
+  <Seraph_Arsenal.description>Воссоздать архотек-оружие серафимов: плазменный клинок, лучевую винтовку и тяжёлое копьё-пушку «Суд».</Seraph_Arsenal.description>
+</LanguageData>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchTabDef>
+    <defName>Seraph_Tab</defName>
+    <label>Seraphim</label>
+    <generalTitle>Seraphim Protocol</generalTitle>
+    <generalDescription>Reverse-engineer the legacy of the combat angels: their Archotech arms and armor, forged from the advanced alloys of the dead man's switch.</generalDescription>
+  </ResearchTabDef>
+
+  <ResearchProjectDef Name="Seraph_ResearchBase" Abstract="True">
+    <tab>Seraph_Tab</tab>
+    <techLevel>Ultra</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef ParentName="Seraph_ResearchBase">
+    <defName>Seraph_Legacy</defName>
+    <label>seraph legacy</label>
+    <description>Study the surviving fragments of seraphim engineering. Understanding their Archotech fabrication methods is the first step toward rebuilding their arms and armor.</description>
+    <baseCost>2500</baseCost>
+    <prerequisites>
+      <li>Fabrication</li>
+      <li>DMS_Material</li>
+    </prerequisites>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->the seraphim legacy</li>
+        <li>subject->combat angel engineering</li>
+        <li>subject->Archotech fabrication</li>
+        <li>subject_gerund->decoding the seraphim codex</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef ParentName="Seraph_ResearchBase">
+    <defName>Seraph_AegisArmor</defName>
+    <label>aegis armor</label>
+    <description>Forge the seraphim's Archotech plate: tungsteel and ceramic over an artifuscle underlayer, crowned by a wing-finned helmet.</description>
+    <baseCost>3500</baseCost>
+    <prerequisites>
+      <li>Seraph_Legacy</li>
+      <li>PoweredArmor</li>
+    </prerequisites>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->aegis armor</li>
+        <li>subject->the seraphim's shield</li>
+        <li>subject_gerund->forging the aegis plate</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef ParentName="Seraph_ResearchBase">
+    <defName>Seraph_Arsenal</defName>
+    <label>seraph arsenal</label>
+    <description>Rebuild the seraphim's Archotech weapons: a plasma blade, a beam rifle, and the heavy lance-cannon "Judgment".</description>
+    <baseCost>4000</baseCost>
+    <prerequisites>
+      <li>Seraph_Legacy</li>
+      <li>ChargedShot</li>
+    </prerequisites>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>1.00</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->the seraph arsenal</li>
+        <li>subject->weapons of judgment</li>
+        <li>subject_gerund->rebuilding the seraph arsenal</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+</Defs>

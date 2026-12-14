@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>Seraph_Vanguard</defName>
+    <label>seraph vanguard</label>
+    <description>Three combat angels of the seraphim vanguard were separated from their conclave during a re-entry burn. Their drop pods scattered across an unknown rim world. They are living weapons, but the quiet work of rebuilding a home will not come easily.</description>
+    <scenario>
+      <name>Seraph Vanguard</name>
+      <summary>Three combat angels stranded on a rim world. Superb soldiers, poor civilians.</summary>
+      <description>Your drop pods tore through the atmosphere and scattered across an unknown rim world. You are seraphim: bio-engineered combat angels, built for war and almost nothing else. Your wings and your weapons will keep you alive, but cooking, crafting and farming will be a struggle. Recover your scattered gear, establish a foothold, and decide whether to signal the conclave or forge a new home among the stars.</description>
+      <playerFaction>
+        <def>PlayerFaction</def>
+        <factionDef>PlayerColony</factionDef>
+      </playerFaction>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+          <def>ConfigPage_ConfigureStartingPawns</def>
+          <pawnChoiceCount>4</pawnChoiceCount>
+          <leftBehindPawnKind>Seraph_Colonist</leftBehindPawnKind>
+          <kindCounts>
+            <li>
+              <kindDef>Seraph_Colonist</kindDef>
+              <count>3</count>
+              <requiredAtStart>true</requiredAtStart>
+            </li>
+          </kindCounts>
+        </li>
+        <li Class="ScenPart_PlayerPawnsArriveMethod">
+          <def>PlayerPawnsArriveMethod</def>
+          <method>Standing</method>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>MealSurvivalPack</thingDef>
+          <count>30</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>MedicineIndustrial</thingDef>
+          <count>10</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>ComponentIndustrial</thingDef>
+          <count>20</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>Tungsteel</thingDef>
+          <count>60</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>Seraph_Blade</thingDef>
+          <count>1</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>Seraph_Rifle</thingDef>
+          <count>1</count>
+        </li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+
+</Defs>

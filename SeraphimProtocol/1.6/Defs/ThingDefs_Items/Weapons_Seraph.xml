@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===================== Seraph blade (Archotech melee) ===================== -->
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>Seraph_Blade</defName>
+    <label>seraph blade</label>
+    <description>An Archotech-grade plasma blade forged for the seraphim. A tungsteel spine sheathed in a field of coherent white-gold energy lets it shear through armor as if it were cloth. It is light, fast, and utterly lethal in the hands of a combat angel.</description>
+    <techLevel>Ultra</techLevel>
+    <graphicData>
+      <texPath>Seraph/Weapons/SeraphBlade</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>2.5</Mass>
+      <MarketValue>3500</MarketValue>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>Seraph_Arsenal</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>12</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+      <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+    </recipeMaker>
+    <costList>
+      <Tungsteel>40</Tungsteel>
+      <Plasfiber>20</Plasfiber>
+      <DMS_Ceramics>15</DMS_Ceramics>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <weaponTags>
+      <li>SeraphWeapon</li>
+      <li>SpacerMelee</li>
+    </weaponTags>
+    <equippedStatOffsets>
+      <MeleeHitChance>2</MeleeHitChance>
+      <MeleeDodgeChance>2</MeleeDodgeChance>
+    </equippedStatOffsets>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>26</power>
+        <cooldownTime>1.5</cooldownTime>
+        <extraMeleeDamages>
+          <li>
+            <def>Burn</def>
+            <amount>6</amount>
+            <chance>0.5</chance>
+          </li>
+        </extraMeleeDamages>
+      </li>
+      <li>
+        <label>edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>32</power>
+        <cooldownTime>1.6</cooldownTime>
+        <extraMeleeDamages>
+          <li>
+            <def>Burn</def>
+            <amount>8</amount>
+            <chance>0.5</chance>
+          </li>
+        </extraMeleeDamages>
+      </li>
+    </tools>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+    <generateCommonality>0</generateCommonality>
+    <smeltable>false</smeltable>
+  </ThingDef>
+
+  <!-- ===================== Seraph beam rifle (Archotech ranged) ===================== -->
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>Seraph_Rifle</defName>
+    <label>seraph beam rifle</label>
+    <description>An Archotech-grade beam rifle. It fires rapid bursts of coherent energy that punch through armor at range. Woven plasfiber and tungsteel keep it light enough for a winged soldier to carry on the leap.</description>
+    <techLevel>Ultra</techLevel>
+    <graphicData>
+      <texPath>Seraph/Weapons/SeraphRifle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <statBases>
+      <WorkToMake>70000</WorkToMake>
+      <Mass>4.0</Mass>
+      <AccuracyTouch>0.60</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.60</AccuracyMedium>
+      <AccuracyLong>0.50</AccuracyLong>
+      <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>Seraph_Arsenal</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>12</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+      <unfinishedThingDef>UnfinishedGun</unfinishedThingDef>
+    </recipeMaker>
+    <costList>
+      <Tungsteel>50</Tungsteel>
+      <Plasfiber>25</Plasfiber>
+      <ComponentSpacer>3</ComponentSpacer>
+    </costList>
+    <weaponTags>
+      <li>SeraphWeapon</li>
+      <li>SpacerGun</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Seraph_Bullet_Rifle</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>30</range>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+    <generateCommonality>0.1</generateCommonality>
+    <smeltable>false</smeltable>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Seraph_Bullet_Rifle</defName>
+    <label>seraph beam</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>18</damageAmountBase>
+      <armorPenetrationBase>0.5</armorPenetrationBase>
+      <speed>90</speed>
+      <stoppingPower>1.5</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <!-- ===================== Seraph lance-cannon (Archotech heavy) ===================== -->
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>Seraph_Lance</defName>
+    <label>seraph lance-cannon "Judgment"</label>
+    <description>An Archotech-grade heavy lance-cannon. Braced against the shoulder, it looses a single devastating bolt of condensed energy that can gut a centipede or breach a wall. Heavy and slow to aim, it is a weapon of judgment, not of skirmish.</description>
+    <techLevel>Ultra</techLevel>
+    <graphicData>
+      <texPath>Seraph/Weapons/SeraphLance</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <statBases>
+      <WorkToMake>90000</WorkToMake>
+      <Mass>8</Mass>
+      <AccuracyTouch>0.40</AccuracyTouch>
+      <AccuracyShort>0.55</AccuracyShort>
+      <AccuracyMedium>0.60</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>3.0</RangedWeapon_Cooldown>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>Seraph_Arsenal</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>14</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+      <unfinishedThingDef>UnfinishedGun</unfinishedThingDef>
+    </recipeMaker>
+    <costList>
+      <Tungsteel>90</Tungsteel>
+      <Plasfiber>40</Plasfiber>
+      <DMS_Ceramics>30</DMS_Ceramics>
+      <ComponentSpacer>5</ComponentSpacer>
+    </costList>
+    <weaponTags>
+      <li>SeraphWeapon</li>
+      <li>SpacerGun</li>
+    </weaponTags>
+    <equippedStatOffsets>
+      <MoveSpeed>-0.3</MoveSpeed>
+    </equippedStatOffsets>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Seraph_Bullet_Lance</defaultProjectile>
+        <warmupTime>2.5</warmupTime>
+        <range>38</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>12</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>12</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <thingSetMakerTags>
+      <li>RewardSpecial</li>
+    </thingSetMakerTags>
+    <generateCommonality>0</generateCommonality>
+    <smeltable>false</smeltable>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Seraph_Bullet_Lance</defName>
+    <label>judgment bolt</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>55</damageAmountBase>
+      <armorPenetrationBase>0.9</armorPenetrationBase>
+      <speed>120</speed>
+      <stoppingPower>3</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+</Defs>

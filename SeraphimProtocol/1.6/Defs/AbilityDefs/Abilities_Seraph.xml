@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Wing jump: mirrors the Royalty jump pack / Biotech long-jump mechanic.
+       Verb_CastAbilityJump performs an arcing leap that can clear walls and obstacles. -->
+  <AbilityDef>
+    <defName>Seraph_WingJump</defName>
+    <label>wing jump</label>
+    <description>Beat the wings and leap in a high arc to a distant location, clearing walls and obstacles along the way.</description>
+    <iconPath>Seraph/UI/Gene_Wings</iconPath>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <aiCanUse>true</aiCanUse>
+    <displayOrder>400</displayOrder>
+    <verbProperties>
+      <verbClass>Verb_CastAbilityJump</verbClass>
+      <label>wing jump</label>
+      <violent>false</violent>
+      <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+      <warmupTime>0.5</warmupTime>
+      <range>19.9</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <soundCast>Longjump_Jump</soundCast>
+      <soundLanding>Longjump_Land</soundLanding>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <jobDef>CastJump</jobDef>
+  </AbilityDef>
+
+</Defs>

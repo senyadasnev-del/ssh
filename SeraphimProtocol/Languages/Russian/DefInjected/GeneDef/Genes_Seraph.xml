@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Seraph_Wings.label>крылья серафима</Seraph_Wings.label>
+  <Seraph_Wings.description>Носители отращивают пару мощных пернатых крыльев. Крылья позволяют им совершать длинный дугообразный прыжок через стены и препятствия, подобно прыжковому ранцу, и дают небольшой прирост скорости передвижения.</Seraph_Wings.description>
+  <Seraph_Warborn.label>рождённый войной</Seraph_Warborn.label>
+  <Seraph_Warborn.description>Носители созданы для битвы. Их рефлексы и прицеливание отточены до бритвенной остроты, что даёт высокие склонности к стрельбе и ближнему бою и более быстрое прицеливание.</Seraph_Warborn.description>
+  <Seraph_Aegis.label>каркас «Эгида»</Seraph_Aegis.label>
+  <Seraph_Aegis.description>Укреплённые кости и плотные мышцы делают носителей трудноубиваемыми. Они получают меньше урона от атак, легче уклоняются от ударов в ближнем бою и чувствуют меньше боли.</Seraph_Aegis.description>
+  <Seraph_CivilianIneptitude.label>бытовая неспособность</Seraph_CivilianIneptitude.label>
+  <Seraph_CivilianIneptitude.description>Геном серафимов настроен на войну и почти ни на что другое. Носители неуклюжи и равнодушны к повседневной жизни: они плохи в готовке, растениеводстве, животноводстве, ремесле, искусстве, общении и исследованиях, и работают медленнее в целом.</Seraph_CivilianIneptitude.description>
+</LanguageData>
