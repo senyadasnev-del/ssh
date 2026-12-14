@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- ===================== Beam rifle ===================== -->
+  <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+    <defName>Seraph_Rifle</defName>
+    <statBases>
+      <Mass>4.0</Mass>
+      <Bulk>8.0</Bulk>
+      <SwayFactor>1.0</SwayFactor>
+      <ShotSpread>0.05</ShotSpread>
+      <SightsEfficiency>1.1</SightsEfficiency>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+    <Properties>
+      <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Bullet_SeraphRifleCE</defaultProjectile>
+      <warmupTime>1.0</warmupTime>
+      <range>30</range>
+      <burstShotCount>3</burstShotCount>
+      <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+      <recoilAmount>0.05</recoilAmount>
+      <soundCast>Shot_ChargeRifle</soundCast>
+      <soundCastTail>GunTail_Medium</soundCastTail>
+      <muzzleFlashScale>9</muzzleFlashScale>
+    </Properties>
+    <AmmoUser>
+      <magazineSize>30</magazineSize>
+      <reloadTime>3</reloadTime>
+      <ammoSet>AmmoSet_SeraphRifle</ammoSet>
+    </AmmoUser>
+    <FireModes>
+      <aiAimMode>AimedShot</aiAimMode>
+      <aiUseBurstMode>true</aiUseBurstMode>
+      <aimedBurstShotCount>3</aimedBurstShotCount>
+    </FireModes>
+    <weaponTags>
+      <li>SpacerGun</li>
+      <li>SeraphWeapon</li>
+    </weaponTags>
+  </Operation>
+
+  <!-- ===================== Lance-cannon ===================== -->
+  <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+    <defName>Seraph_Lance</defName>
+    <statBases>
+      <Mass>8.0</Mass>
+      <Bulk>16.0</Bulk>
+      <SwayFactor>1.8</SwayFactor>
+      <ShotSpread>0.10</ShotSpread>
+      <SightsEfficiency>1.2</SightsEfficiency>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+    <Properties>
+      <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Bullet_SeraphLanceCE</defaultProjectile>
+      <warmupTime>2.5</warmupTime>
+      <range>38</range>
+      <burstShotCount>1</burstShotCount>
+      <recoilAmount>0.5</recoilAmount>
+      <soundCast>Shot_ChargeRifle</soundCast>
+      <soundCastTail>GunTail_Heavy</soundCastTail>
+      <muzzleFlashScale>12</muzzleFlashScale>
+    </Properties>
+    <AmmoUser>
+      <magazineSize>5</magazineSize>
+      <reloadTime>4</reloadTime>
+      <ammoSet>AmmoSet_SeraphLance</ammoSet>
+    </AmmoUser>
+    <FireModes>
+      <aiAimMode>AimedShot</aiAimMode>
+    </FireModes>
+    <weaponTags>
+      <li>SpacerGun</li>
+      <li>SeraphWeapon</li>
+    </weaponTags>
+  </Operation>
+
+  <!-- ===================== Blade (melee) ===================== -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Seraph_Blade"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>handle</label>
+          <capacities>
+            <li>Blunt</li>
+          </capacities>
+          <power>4</power>
+          <cooldownTime>1.5</cooldownTime>
+          <armorPenetrationBlunt>1.0</armorPenetrationBlunt>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>point</label>
+          <capacities>
+            <li>Stab</li>
+          </capacities>
+          <power>26</power>
+          <cooldownTime>1.5</cooldownTime>
+          <armorPenetrationSharp>40</armorPenetrationSharp>
+          <armorPenetrationBlunt>5</armorPenetrationBlunt>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>edge</label>
+          <capacities>
+            <li>Cut</li>
+          </capacities>
+          <power>32</power>
+          <cooldownTime>1.6</cooldownTime>
+          <armorPenetrationSharp>30</armorPenetrationSharp>
+          <armorPenetrationBlunt>8</armorPenetrationBlunt>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Seraph_Blade"]/statBases</xpath>
+    <value>
+      <Bulk>3</Bulk>
+      <MeleeCounterParryBonus>0.5</MeleeCounterParryBonus>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Seraph_Blade"]/equippedStatOffsets</xpath>
+    <value>
+      <MeleeCritChance>0.3</MeleeCritChance>
+      <MeleeParryChance>0.4</MeleeParryChance>
+      <MeleeDodgeChance>0.2</MeleeDodgeChance>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Seraph_Blade"]/weaponTags</xpath>
+    <value>
+      <li>CE_OneHandedWeapon</li>
+    </value>
+  </Operation>
+
+</Patch>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Seraph_Blade.label>серафимский клинок</Seraph_Blade.label>
+  <Seraph_Blade.description>Плазменный клинок архотек-класса, выкованный для серафимов. Основа из вольфрамовой стали, окутанная полем когерентной бело-золотой энергии, позволяет ему рассекать броню, словно ткань. Он лёгок, быстр и смертоносен в руках боевого ангела.</Seraph_Blade.description>
+  <Seraph_Rifle.label>лучевая винтовка серафимов</Seraph_Rifle.label>
+  <Seraph_Rifle.description>Лучевая винтовка архотек-класса. Она выпускает быстрые очереди когерентной энергии, пробивающей броню на дистанции. Плетёное пласталевое волокно и вольфрамовая сталь делают её достаточно лёгкой, чтобы крылатый солдат мог нести её в прыжке.</Seraph_Rifle.description>
+  <Seraph_Lance.label>копьё-пушка серафимов «Суд»</Seraph_Lance.label>
+  <Seraph_Lance.description>Тяжёлое копьё-пушка архотек-класса. Уперев его в плечо, стрелок выпускает единственный сокрушительный заряд сгущённой энергии, способный распотрошить сентипеду или пробить стену. Тяжёлое и медленное в прицеливании, это оружие суда, а не стычки.</Seraph_Lance.description>
+  <Seraph_Bullet_Rifle.label>луч серафимов</Seraph_Bullet_Rifle.label>
+  <Seraph_Bullet_Lance.label>заряд «Суда»</Seraph_Bullet_Lance.label>
+</LanguageData>
