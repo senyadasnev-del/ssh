@@ -1,0 +1,123 @@
+<Patch>
+<Operation MayRequire="Ludeon.RimWorld.Biotech" Class="PatchOperationConditional">
+<xpath>Defs/WorkGiverDef[defName="TakeRoamingAnimalsToPen"]/canBeDoneByMechs</xpath>
+<nomatch Class="PatchOperationAdd">
+<xpath>Defs/WorkGiverDef[defName="TakeRoamingAnimalsToPen"]</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</nomatch>
+<match Class="PatchOperationReplace">
+<xpath>Defs/WorkGiverDef[defName="TakeRoamingAnimalsToPen"]/canBeDoneByMechs</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</match>
+</Operation>
+<Operation MayRequire="Ludeon.RimWorld.Biotech" Class="PatchOperationConditional">
+<xpath>Defs/WorkGiverDef[defName="TakeToPen"]/canBeDoneByMechs</xpath>
+<nomatch Class="PatchOperationAdd">
+<xpath>Defs/WorkGiverDef[defName="TakeToPen"]</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</nomatch>
+<match Class="PatchOperationReplace">
+<xpath>Defs/WorkGiverDef[defName="TakeToPen"]/canBeDoneByMechs</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</match>
+</Operation>
+<Operation MayRequire="Ludeon.RimWorld.Biotech" Class="PatchOperationConditional">
+<xpath>Defs/WorkGiverDef[defName="Milk"]/canBeDoneByMechs</xpath>
+<nomatch Class="PatchOperationAdd">
+<xpath>Defs/WorkGiverDef[defName="Milk"]</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</nomatch>
+<match Class="PatchOperationReplace">
+<xpath>Defs/WorkGiverDef[defName="Milk"]/canBeDoneByMechs</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</match>
+</Operation>
+<Operation MayRequire="Ludeon.RimWorld.Biotech" Class="PatchOperationConditional">
+<xpath>Defs/WorkGiverDef[defName="Shear"]/canBeDoneByMechs</xpath>
+<nomatch Class="PatchOperationAdd">
+<xpath>Defs/WorkGiverDef[defName="Shear"]</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</nomatch>
+<match Class="PatchOperationReplace">
+<xpath>Defs/WorkGiverDef[defName="Shear"]/canBeDoneByMechs</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</match>
+</Operation>
+<Operation MayRequire="Ludeon.RimWorld.Biotech" Class="PatchOperationConditional">
+<xpath>Defs/WorkGiverDef[defName="ReleaseToWild"]/canBeDoneByMechs</xpath>
+<nomatch Class="PatchOperationAdd">
+<xpath>Defs/WorkGiverDef[defName="ReleaseToWild"]</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</nomatch>
+<match Class="PatchOperationReplace">
+<xpath>Defs/WorkGiverDef[defName="ReleaseToWild"]/canBeDoneByMechs</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</match>
+</Operation>
+<Operation MayRequire="Ludeon.RimWorld.Biotech" Class="PatchOperationConditional">
+<xpath>Defs/WorkGiverDef[defName="Slaughter"]/canBeDoneByMechs</xpath>
+<nomatch Class="PatchOperationAdd">
+<xpath>Defs/WorkGiverDef[defName="Slaughter"]</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</nomatch>
+<match Class="PatchOperationReplace">
+<xpath>Defs/WorkGiverDef[defName="Slaughter"]/canBeDoneByMechs</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</match>
+</Operation>
+<Operation MayRequire="Ludeon.RimWorld.Biotech" Class="PatchOperationConditional">
+<xpath>Defs/WorkGiverDef[defName="HandlingFeedPatientAnimals"]/canBeDoneByMechs</xpath>
+<nomatch Class="PatchOperationAdd">
+<xpath>Defs/WorkGiverDef[defName="HandlingFeedPatientAnimals"]</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</nomatch>
+<match Class="PatchOperationReplace">
+<xpath>Defs/WorkGiverDef[defName="HandlingFeedPatientAnimals"]/canBeDoneByMechs</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</match>
+</Operation>
+
+<Operation MayRequire="Ludeon.RimWorld.Biotech" Class="PatchOperationConditional">
+<xpath>Defs/WorkGiverDef[defName="RebalanceAnimalsInPens"]/canBeDoneByMechs</xpath>
+<nomatch Class="PatchOperationAdd">
+<xpath>Defs/WorkGiverDef[defName="RebalanceAnimalsInPens"]</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</nomatch>
+<match Class="PatchOperationReplace">
+<xpath>Defs/WorkGiverDef[defName="RebalanceAnimalsInPens"]/canBeDoneByMechs</xpath>
+<value>
+<canBeDoneByMechs>true</canBeDoneByMechs>
+</value>
+</match>
+</Operation>
+</Patch>

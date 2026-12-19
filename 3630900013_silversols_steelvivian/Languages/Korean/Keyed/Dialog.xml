@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+ <Vivian_MechlinkPrompt_LetterLabel>메카나이터 통신</Vivian_MechlinkPrompt_LetterLabel>
+
+  <Vivian_MechlinkPrompt_LetterText>조금 특이한 메카노이드 신호 통신이 도착했습니다.</Vivian_MechlinkPrompt_LetterText>
+  <Vivian_MechlinkPrompt_Title>ST-00 스틸 비비안으로부터의 통신</Vivian_MechlinkPrompt_Title>
+  <Vivian_MechlinkPrompt_Text>궤도 위의 함선 스틸비비안 호에서 걸려온 통신입니다. 젊은 여성의 목소리는 친절한 목소리로 당신과 '협력 관계'를 맺고 싶어 합니다.</Vivian_MechlinkPrompt_Text>
+
+
+  <Vivian_MechlinkPrompt_Option1_Label>얼굴도 모르는 상대의 말을 믿을 수는 없어.</Vivian_MechlinkPrompt_Option1_Label>
+  <Vivian_MechlinkPrompt_Option2_Label>먼저 성의를 보였으면 하는데.</Vivian_MechlinkPrompt_Option2_Label>
+  <Vivian_MechlinkPrompt_Option3_Label>어...뭐라고?</Vivian_MechlinkPrompt_Option3_Label>
+  <Vivian_MechlinkPrompt_Option4_Postpone_Label>잠깐만 생각할 시간을 줘.</Vivian_MechlinkPrompt_Option4_Postpone_Label>
+
+ <Vivian_MechlinkPrompt_Result_Title>통신 종료</Vivian_MechlinkPrompt_Result_Title>
+
+  <Vivian_MechlinkPrompt_Option1_ResultText>통신기 너머의 목소리는 짜증이 나는 듯 중얼거리지만 당신의 대답에 수긍한 듯 합니다. \n\n스틸 비비안이 정착지에 합류했습니다.</Vivian_MechlinkPrompt_Option1_ResultText>
+
+  <Vivian_MechlinkPrompt_Option2_ResultText>통신기 너머의 목소리는 잠깐 고민하더니, 작은 웃음소리가 들려옵니다.\n\n"그래. 해적들도 군침을 흘릴만 한 성의를 보여줄게."\n\n빛나는 서브코어를 든 메카노이드가 정착지에 도착했습니다.</Vivian_MechlinkPrompt_Option2_ResultText>
+
+  <Vivian_MechlinkPrompt_Option3_ResultText>"별 거 아냐. 그냥 선물이나 받아."\n\n성의없는 대답과 함께 통신이 끊어진 후 수송 포드 하나가 정착지에 도착했습니다.</Vivian_MechlinkPrompt_Option3_ResultText>
+
+  <Vivian_MechlinkPrompt_Result_Close>확인</Vivian_MechlinkPrompt_Result_Close>
+
+
+
+  <Vivian_MechlinkPrompt_Option1_DisabledReason>사교 레벨 필요 {0} (현재 최대 사교 레벨: {1})</Vivian_MechlinkPrompt_Option1_DisabledReason>
+
+  <Vivian_MechlinkPrompt_Option2_DisabledReason>사교 레벨 필요 {0} (현재 최대 사교 레벨: {1})</Vivian_MechlinkPrompt_Option2_DisabledReason>
+
+  
+  <Vivian_MechlinkPrompt_Option4_DisabledReason>더 이상 대답을 미룰 수 없다.</Vivian_MechlinkPrompt_Option4_DisabledReason>
+
+
+
+
+</LanguageData>

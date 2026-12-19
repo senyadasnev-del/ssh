@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Misti</defName>
+    <label>Misti</label>
+    <description>Consti Final=Misti, A heavy-class Maid who performs construction and hunting work. She carries three weapons and switches between them according to the situation, taking on a central role in combat. These firearms are degraded copies of masterpieces stored at SilverTech headquarters. but even so, they possess enough power to easily overwhelm modern weaponry.\n\nHaving caught the eye of SilverTech’s headmaid, who had long dreamin to indulge in 'mentor-play', she came to equip the shield generator long used by the head maid.</description>
+    <statBases>
+      <Mass>84</Mass>
+      <MoveSpeed>4.55</MoveSpeed>   
+  <ShootingAccuracyPawn>0.975</ShootingAccuracyPawn>    
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">4</BandwidthCost>
+<ArmorRating_Blunt>0.43</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.53</ArmorRating_Sharp>
+  <FishingSpeed MayRequire="Ludeon.RimWorld.Odyssey">1.25</FishingSpeed>
+  <FishingYield MayRequire="Ludeon.RimWorld.Odyssey">2</FishingYield>
+     </statBases>
+    <race>
+      <baseBodySize>2</baseBodySize>
+      <baseHealthScale>2</baseHealthScale>
+<mechEnabledWorkTypes>
+  <li>Hunting</li>
+  <li>Construction</li>
+  <li>Firefighter</li>
+  <li MayRequire="Ludeon.RimWorld.Odyssey">Fishing</li>
+</mechEnabledWorkTypes>
+<mechWorkTypePriorities>
+  <Firefighter>1</Firefighter>
+ <Construction>2</Construction>
+</mechWorkTypePriorities>
+<mechWeightClass>Heavy</mechWeightClass>
+<mechFixedSkillLevel>18</mechFixedSkillLevel>
+    </race>
+<comps>
+<li Class="CompProperties_ProjectileInterceptor">
+<radius>4.5</radius>
+<interceptGroundProjectiles>true</interceptGroundProjectiles>
+<color>(0.4, 0.4, 0.4)</color>
+<reactivateEffect>BulletShieldGenerator_Reactivate</reactivateEffect>
+<hitPoints>480</hitPoints>
+<hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
+<chargeDurationTicks>2400</chargeDurationTicks>
+<rechargeHitPointsIntervalTicks>120</rechargeHitPointsIntervalTicks>
+<minIdleAlpha>0</minIdleAlpha>
+<drawWithNoSelection>True</drawWithNoSelection>
+<disarmedByEmpForTicks>1000</disarmedByEmpForTicks>
+<gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+</li>
+</comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Misti</defName>
+    <label>Misti</label>
+    <race>Mech_Misti</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>150</combatPower>
+    <weaponMoney>9999~9999</weaponMoney>
+    <weaponTags>
+      <li>Mech_CountiGun_Custom</li>
+    </weaponTags>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Misti/Misti</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Misti/Misti</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+<abilities>
+<li>ChangeroverA</li>
+<li>ChangeroverB</li>
+<li>ChangeroverC</li>
+</abilities>
+  </PawnKindDef>
+</Defs>

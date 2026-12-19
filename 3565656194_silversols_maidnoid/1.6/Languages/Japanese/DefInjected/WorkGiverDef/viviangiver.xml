@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <SteelVivianResearch.label>研究</SteelVivianResearch.label>
+  <SteelVivianLongRangeScan.label>長距離スキャン</SteelVivianLongRangeScan.label>
+  <SteelVivianGroundPenetratingScan.label>深層スキャン</SteelVivianGroundPenetratingScan.label>
+  <SteelVivianHack.label>ハッキング</SteelVivianHack.label>
+
+  <RepairMech_SteelVivian.label>メカノイド修理</RepairMech_SteelVivian.label>
+
+</LanguageData>

@@ -1,0 +1,52 @@
+ 
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>AT_RecallStation</defName>
+    <label>AzurAnchor</label>
+    <description>A compact terminal that guides the Azurtrail squad’s landing.
+Those flying maids can land at a colony without an anchor, but you can use this when you want to designate the exact landing spot.</description>
+
+    <category>Building</category>
+    <designationCategory>Misc</designationCategory>
+    <graphicData>
+      <texPath>Things/Building/AT_RecallStation/AT_RecallStation</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+ <drawRotated>false</drawRotated>
+    </graphicData>
+
+    <altitudeLayer>Building</altitudeLayer>
+    <selectable>true</selectable>
+    <size>(1,1)</size>
+
+    <statBases>
+      <SellPriceFactor>0.70</SellPriceFactor>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>1200</WorkToBuild>
+      <Flammability>0.7</Flammability>
+      <Beauty>-2</Beauty>
+    </statBases>
+
+    <building>
+      <isEdifice>true</isEdifice>
+    </building>
+
+    <tickerType>Never</tickerType>
+    <useHitPoints>true</useHitPoints>
+    <pathCost>0</pathCost>
+    <passability>PassThroughOnly</passability>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+ <placeWorkers>
+    <li>PlaceWorker_NotUnderRoof</li>
+  </placeWorkers>
+    <costList>
+      <Steel>75</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+<comps>
+  <li Class="Azurtrail.CompProperties_RecallStationGizmo"/>
+</comps>
+
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>AT_FlagStation</defName>
+<thingClass>Azurtrail.Building_ShowRangeRing6</thingClass>
+    <label>Flying Maid Control Station</label>
+    <description>A device designed with the express purpose of not giving flying maidnoids even a moment rest. Automatically deploys flying maids and retrieves nearby items.</description>
+  <minifiedDef>MinifiedThing</minifiedDef>
+    <category>Building</category>
+<thingCategories>
+    <li>BuildingsMisc</li>
+  </thingCategories>
+    <designationCategory>Misc</designationCategory>
+    <graphicData>
+      <texPath>Things/Building/AT_RecallStation/AT_FlagStation</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.95,0.95)</drawSize>
+ <drawRotated>false</drawRotated>
+    </graphicData>
+
+    <altitudeLayer>Building</altitudeLayer>
+    <selectable>true</selectable>
+    <size>(1,1)</size>
+
+    <statBases>
+      <SellPriceFactor>0.70</SellPriceFactor>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>1600</WorkToBuild>
+      <Flammability>0.7</Flammability>
+      <Beauty>5</Beauty>
+ <Mass>15</Mass>
+    </statBases>
+
+    <building>
+      <isEdifice>false</isEdifice>
+    </building>
+
+    <tickerType>Normal</tickerType>
+    <useHitPoints>true</useHitPoints>
+  <passability>PassThroughOnly</passability>
+<pathCost>50</pathCost>
+<fillPercent>0</fillPercent>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+ <placeWorkers>
+    <li>PlaceWorker_NotUnderRoof</li>
+  </placeWorkers>
+    <costList>
+      <Steel>150</Steel>
+      <SubcoreAzur>1</SubcoreAzur>
+    </costList>
+<researchPrerequisites>
+<li>HighMechtech</li>
+</researchPrerequisites>
+<comps>
+  <li Class="CompProperties_Power">
+    <compClass>CompPowerTrader</compClass>
+    <basePowerConsumption>250</basePowerConsumption>
+  </li>
+
+  <li Class="Azurtrail.CompProperties_MechAbilityScanner">
+    <intervalTicks>600</intervalTicks>
+    <radius>6</radius>
+  </li>
+</comps>
+
+
+  </ThingDef>
+
+</Defs>

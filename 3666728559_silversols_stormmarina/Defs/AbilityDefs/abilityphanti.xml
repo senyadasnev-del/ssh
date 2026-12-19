@@ -1,0 +1,57 @@
+<Defs>
+<AbilityDef>
+<defName>Ability_Compactbomb</defName>
+<label>Compact bomber</label>
+<iconPath>UI/Commands/LaunchIncendiaryShell</iconPath>
+<description>Launches the Compact Bomber Pistol, the ‘Red Bean’. has very short range but delivers High explosive firepower instantly. \nCan blow up hostile targets without blowing your bed to pieces.</description>
+<cooldownTicksRange>1250</cooldownTicksRange>
+<targetRequired>true</targetRequired>
+<verbProperties>
+<verbClass>Verb_CastAbility</verbClass>
+<warmupTime>0.8</warmupTime>
+<range>18</range>
+<soundCastTail>GunTail_Heavy</soundCastTail>
+<noiseRadius>6</noiseRadius>
+<targetParams>
+<canTargetLocations>true</canTargetLocations>
+<canTargetPawns>true</canTargetPawns>
+<canTargetBuildings>true</canTargetBuildings>
+<canTargetSelf>false</canTargetSelf>
+</targetParams>
+</verbProperties>
+<comps>
+<li Class="RimWorld.CompProperties_AbilityLaunchProjectile">
+<projectileDef>Bullet_Redbean</projectileDef>
+</li>
+</comps>
+<hotKey>MaidgoE</hotKey>
+</AbilityDef>
+
+
+<AbilityDef>
+<defName>Maiddancer</defName>
+<label>Phantom dance</label>
+<description>Phantomsail’s signature ability: the Disruption Veil. It disperses interference chaff from multiple parts of the unit, obscuring the appearance of nearby allies.</description>
+<iconPath>UI/Ability/Phantomdancer</iconPath>
+<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+<targetRequired>false</targetRequired>
+<cooldownTicksRange>6000</cooldownTicksRange>
+<verbProperties>
+  <verbClass>Verb_CastAbility</verbClass>
+  <range>1.9</range>
+  <warmupTime>1.4</warmupTime>
+  <requireLineOfSight>false</requireLineOfSight>
+  <targetParams>
+    <canTargetSelf>true</canTargetSelf>
+  </targetParams>
+</verbProperties>
+<comps>
+     <li Class="Stormmarina.CompProperties_AbilityGivePsychicInvisibility" />
+    </comps>
+
+<hotKey>MaidgoV</hotKey>
+</AbilityDef>
+
+
+</Defs>

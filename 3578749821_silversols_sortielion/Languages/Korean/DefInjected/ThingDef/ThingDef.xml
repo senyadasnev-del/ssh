@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+   <Gun_SortieCustom.description>미스 솔티의 코드네임은 원래 '거북이'였습니다. 그녀의 강한 요청에 의해 사자로 변경되었지만...아직도 이 총에는 '서지 터틀'의 이름이 새겨져있네요.</Gun_SortieCustom.description>
+  <Gun_SortieCustom.label>솔티라이언 커스텀</Gun_SortieCustom.label>
+<Gun_LionettaCustom.label>라이오네타 커스텀</Gun_LionettaCustom.label>
+
+
+  <Mech_LionSpawn.description>소형 전투 메이드 댄디라이언입니다. 간단한 사격 모듈과 건설 능력을 갖추고 있습니다. \n이 저렴하고 사랑스러운 메이드는 대량 생산과 압도적인 물량 투입을 전제로 설계된 모델입니다. 가능한 한 가장 저렴한 부품만을 사용해 제작되었으며, 샷건의 방아쇠를 당기기 위한 최소한의 인지 모듈과 솔티라이언이 우아하게 앉아 차를 즐길 수 있는 의자와 테이블을 건설할 수 있는 능력만을 갖추고 있습니다.\n\n우주 해적의 시각에서 보면 이 댄디라이언은 이른바 ‘꽝 경품’ 같은 존재입니다. 돈이 되는 고급 부품은 전혀 탑재되지 않았음에도 불구하고, 자신의 몸만큼 큰 샷건을 들고 대규모로 몰려와 집 문을 날려버리고 쳐들어오기 때문에 숙련된 해적들은 굳이 솔티라이언을 자극하려 하지 않습니다.</Mech_LionSpawn.description>
+  <Mech_LionSpawn.label>댄디라이언</Mech_LionSpawn.label>
+ <Mech_LionSpawnU.description>소형 전투 메이드 댄디라이언입니다. 간단한 사격 모듈과 건설 능력을 갖추고 있습니다. \n이 저렴하고 사랑스러운 메이드는 대량 생산과 압도적인 물량 투입을 전제로 설계된 모델입니다. 가능한 한 가장 저렴한 부품만을 사용해 제작되었으며, 샷건의 방아쇠를 당기기 위한 최소한의 인지 모듈과 솔티라이언이 우아하게 앉아 차를 즐길 수 있는 의자와 테이블을 건설할 수 있는 능력만을 갖추고 있습니다.\n\n우주 해적의 시각에서 보면 이 댄디라이언은 이른바 ‘꽝 경품’ 같은 존재입니다. 돈이 되는 고급 부품은 전혀 탑재되지 않았음에도 불구하고, 자신의 몸만큼 큰 샷건을 들고 대규모로 몰려와 집 문을 날려버리고 쳐들어오기 때문에 숙련된 해적들은 굳이 솔티라이언을 자극하려 하지 않습니다.</Mech_LionSpawnU.description>
+  <Mech_LionSpawnU.label>댄디라이언 자율형</Mech_LionSpawnU.label>
+
+<Gun_dandyCustom>댄디라이언 커스텀</Gun_dandyCustom>
+<Gun_dandyAppend>댄디라이언 어펜드</Gun_dandyAppend>
+
+
+
+  <Mech_Sortie.label>솔티라이언</Mech_Sortie.label>
+    <Mech_Sortie.description>실버테크 중공 제 1메이드장, ST-01 솔티라이언입니다. 병력 파견과 전선 유지에 특화되어 있습니다. 소소하게 꾸미는 것을 좋아하는 이 지휘관 메이드는 그다지 영리한 편은 아니지만 붙임성 좋은 성격으로 정착지에 활기를 불어넣습니다. 아마 시간이 조금만 지나면 당신과도 같이 사진을 찍으려 들겁니다.\n\n**ST-01의 본체는 궤도 위에 머물러 있습니다. 솔티라이언 1기 분의 대역폭을 대신 부담합니다.**</Mech_Sortie.description>
+
+<Mech_Lionetta.label>라이오네타</Mech_Lionetta.label>
+    <Mech_Lionetta.description>근접 전투와 요인 보호에 특화된 중형 메카노이드 라이오네타는 원래 실버테크 중공의 새 프로젝트인 공중 전투용 메카노이드로써 개발되었습니다. 그러나 어떤 메이드장의 주장과 생떼로 인해 육전형으로 개수된 후 라이언하트 부대에 편입되었습니다.</Mech_Lionetta.description>
+<Mech_LionettaU.label>라이오네타 자율형</Mech_LionettaU.label>
+    <Mech_LionettaU.description>근접 전투와 요인 보호에 특화된 중형 메카노이드 라이오네타는 원래 실버테크 중공의 새 프로젝트인 공중 전투용 메카노이드로써 개발되었습니다. 그러나 어떤 메이드장의 주장과 생떼로 인해 육전형으로 개수된 후 라이언하트 부대에 편입되었습니다.</Mech_LionettaU.description>
+
+
+  <Mech_Sortie.label>솔티라이언</Mech_Sortie.label>
+<Subcorelion.label>라이언하트 코어</Subcorelion.label>
+<Subcorelion.description>ST-01 솔티라이언의 본체와 연결할 권한을 가진 서브코어입니다.\n솔티라이언은 실버테크 중공 부사장과의 내기에서 차마 눈 뜨고 보기 힘들 정도로 참패한 탓에 생긴 막대한 빚을 갚기 위해 스스로의 자존심과 서브코어를 대량으로 헐값에 팔아치워야 했습니다. 이후에 그녀는 이곳저곳으로 흩어진 자신의 서브코어를 다시 사들이기 시작했지만, 지금도 변방의 시골 행성 어딘가에는 그녀의 서브코어가 잠들어있을지도 모릅니다.</Subcorelion.description>
+
+  <Maid_Galatin.label>유페미아</Maid_Galatin.label>
+  <Maid_Galatin.description>특수 파견 메이드 유페미아입니다. 주변의 불꽃을 모아 폭발력으로 바꿀 수 있고 상대의 방어가 견고할수록 오히려 더 강한 피해를 주는 초월공학 대검을 사용합니다. 하지만 이 오만한 메이드는 어떤 작업도 수행하지 않습니다. \n\n그녀는 실버테크의 기술로 탄생한 메이드노이드가 아닙니다. 굳이 말하자면 유피는 메이드노이드의 모티브의 모티브, 오래된 초월공학 메이드 조상님 정도가 됩니다. 이 이야기를 들은 미스티가 '그럼 우리의 할머니인거에요?'라고 무심코 말해버린 탓에 유페미아는 실버테크의 기술 연구섹터 일곱 구역 중 넷을 불태워 없애버렸습니다. 그 사건에 대해 죄책감이라도 느낀것인지, 유페미아는 실버테크의 일을 돕기 시작했습니다. 본인이 내킬때만이지만요.</Maid_Galatin.description>
+
+  <GalatinCustom.label>갈라틴 오버로드</GalatinCustom.label>
+ <GalatinCustom.description>갈라틴 오버로드는 기능이 정지된 채 방치되어있던 유페미아와 함께 발견된 초월공학 대검입니다. 주인인 특수 파견 메이드 유페미아는 실버테크의 통제 하에 있지 않으며, 자기 멋대로 일을 돕거나 돕지 않거나 하는 성격파탄자입니다. 사실 이 '특수 파견 메이드'라는건 도저히 제어가 안되는 메이드들을 모아둔, 말하자면 문제아 클럽이고, 유페미아는 그 중에서도 가장 답이 없는 성난 산불같은 존재입니다. 실버솔 사장이 가장 아끼던 트럼보 에너지 한정판 셔츠를 멋대로 꺼내입고 돌아다니는것만 봐도 알수있죠. \n\n갈라틴 오버로드는 상대의 방어가 견고할수록 더 치명적인 피해를 줍니다. 자세한 원리는 아무도 모릅니다. \n\n갈라틴은 원래 구닥다리 메카노이드나 불을 뿜는 원시인을 상대하는 것이 아니라, 신화의 시대를 떠올리게 할 정도로 강대한 적을 상대하기 위해 만들어진 무장입니다. 어떤 검이나 망치도 통하지 않을 정도로 강인한 적을 마주할 때, 갈라틴 오버로드의 진정한 능력이 되살아납니다.</GalatinCustom.description>
+
+  <Maid_Arondight.label>알네리사</Maid_Arondight.label>
+  <Maid_Arondight.description>특수 파견 메이드, 알네리사입니다.\n알네리사는 원래 아리사의 차세대 모델로써 개발되고 있었으나, 시장에서 경쟁력을 가지는 야심작은 아니었습니다. 그러나 어떤 메이드노이드에 설치해도 싱크로율이 30%을 채 넘기지 못해 방치되고 있던 초월공학 회로 '서킷 아론다이트'와의 싱크로 테스트에서 결합률 91%을 기록하며 실버테크의 새로운 최정예 전력이 되었습니다. \n\n알네리사는 성격에 치명적인 결함이 있기 때문에 이를 억제하기 위하여 전력 저장량을 극도로 제한하는 추가개조가 이루어져 있지만, 이런 처우가 불합리하다거나 알네리사가 불쌍하다는 생각은 접어두시길 바랍니다. 알네리사는 실버테크의 경쟁사였던 셴롱이 그녀의 언니인 아리사를 바보취급하는 광고를 송출했다는 이유 하나만으로 단독으로 우주 함대를 향해 돌진해 우주 전쟁을 일으킨 장본인이거든요. 이 정도면 싸게 먹힌겁니다.</Maid_Arondight.description>
+
+  <ArondightCustom.label>아론다이트 인피니티</ArondightCustom.label>
+ <ArondightCustom.description>이 아론다이트 인피니티는 알네리사를 위해 전용으로 개발된 대형 메이스입니다. 별다른 특수 기능은 없지만, 알네리사의 난폭한 전투 스타일에도 버틸 수 있을 정도로 튼튼합니다. 부서지지 않는 것 하나에만 모든 기술력을 쏟아부은, 우주 왕복선을 압축해 만든 야구 방망이라고 할 수 있습니다. 내려칠때마다 주변에 서있는 적의 다리에 피해를 줍니다.</ArondightCustom.description>
+
+  <Maid_Failnot.label>이미나</Maid_Failnot.label>
+  <Maid_Failnot.description>특수 파견 메이드 팀 팀장, 이미나입니다. 콜 사인 마스터 페일노트 = 이미나가 문제아 클럽의 팀장이 된 이유는, 이 걸어다니는 천재지변들 중에서 그나마 말을 잘 듣는 타입이기 때문입니다. 사실, 이미나는 통제를 벗어나지도 않고 폭주한 적도 없습니다. 그럼에도 이미나가 관리대상 리스트에 올라 문제아 클럽에서 한가하게 차를 홀짝이는 것 외에 별 다른 업무를 할당받지 않는 이유는, 초월공학 문명에서 나고 자란 그녀의 판단 기준이 현재 우주에 퍼져있는 인류의 그것과 너무나 다르기 때문입니다. \n\n5101년 7월 12일. 마스터 페일노트에게 제 3 무기고에 침입한 우주해적의 소탕을 지시, 슈팅스타 페일노트에 의해 우주해적 및 무기고가 시원하게 날아감. \n\n5101년 11월 5일. 우주 해적에 납치된 VIP의 구출을 지시. 탈출 과정에서 더플백에 물리적으로 수납되었던 VIP에게 새로운 팔, 다리와 거액의 배상금을 지불. \n\n5102년 3월...제발. 더 이상 떠올리고 싶지 않아요. 기록 종료.</Maid_Failnot.description>
+
+  <Gun_Failnot.label>슈팅스타 페일노트</Gun_Failnot.label>
+ <Gun_Failnot.description>초월공학 자기장 대궁, 슈팅스타 페일노트입니다. 심해 유적속에 구겨진 채로 수몰되어있던 이미나와 함께 구조된 이 병기는 전자기포인지 활인지 알 수 없는 외형을 가지고 있습니다. 별 하나를 통째로 단조해 만들어진 슈팅스타는 전용 특수탄을 적중시킨 금속물질에 대한 절대적인 통제권을 가집니다. \n\n상대가 조잡한 기계 병기라면 문자 그대로 구겨버릴 수 있을겁니다.</Gun_Failnot.description>
+
+  <GalatinCustom.tools.0.label>자루</GalatinCustom.tools.0.label>
+  <GalatinCustom.tools.1.label>찌르기</GalatinCustom.tools.1.label>
+  <GalatinCustom.tools.2.label>날</GalatinCustom.tools.2.label>
+
+  <ArondightCustom.tools.0.label>자루</ArondightCustom.tools.0.label>
+  <ArondightCustom.tools.1.label>스파이크</ArondightCustom.tools.1.label>
+  <ArondightCustom.tools.2.label>해머</ArondightCustom.tools.2.label>
+
+
+  <Mech_Thirtyfox.label>서티폭스</Mech_Thirtyfox.label>
+  <Mech_Thirtyfox.description>서티폭스는 여우 종족 사수 정착민 네이티의 데이터를 바탕으로 제작된 중장갑 메이드입니다. 평시에는 건설 작업을 담당하고, 전투에서는 다양한 중화기를 사용해 적 본대를 제압하는 임무를 맡습니다. \n'서티 폭스'라는 이름은 네이티의 동료 파르바티와 관련된 사건에서 비롯되었습니다. 파르바티는 네이티를 부를 때마다 '서른 먹도록 결혼도 못 한 불쌍한 암여우년'이라고 부르곤 했는데, 동맹 원시 부족의 구성원들이 이를 듣고 네이티의 이름이 대충 '서른 어쩌고 폭스'쯤 되는 줄로 착각해 버린 날 이후 서티 폭스는 네이티를 놀리는 가장 효과적인 별명이 되었습니다.</Mech_Thirtyfox.description>
+
+  <Mech_ThirtyfoxU.label>서티폭스 자율형</Mech_ThirtyfoxU.label>
+  <Mech_ThirtyfoxU.description>서티폭스는 여우 종족 사수 정착민 네이티의 데이터를 바탕으로 제작된 중장갑 메이드입니다. 평시에는 건설 작업을 담당하고, 전투에서는 다양한 중화기를 사용해 적 본대를 제압하는 임무를 맡습니다. \n'서티 폭스'라는 이름은 네이티의 동료 파르바티와 관련된 사건에서 비롯되었습니다. 파르바티는 네이티를 부를 때마다 '서른 먹도록 결혼도 못 한 불쌍한 암여우년'이라고 부르곤 했는데, 동맹 원시 부족의 구성원들이 이를 듣고 네이티의 이름이 대충 '서른 어쩌고 폭스'쯤 되는 줄로 착각해 버린 날 이후 서티 폭스는 네이티를 놀리는 가장 효과적인 별명이 되었습니다.</Mech_ThirtyfoxU.description>
+
+  <Gun_NeityCustomA.label>폭시 미니건</Gun_NeityCustomA.label>
+  <Gun_NeityCustomA.description>서티 폭스의 주력 무장인 미니건입니다. 범용성은 다소 떨어지지만, 화력을 퍼붓는 데 있어서는 이만한 것이 없습니다. 역시 전통적인게 최고죠.</Gun_NeityCustomA.description>
+
+  <Gun_NeityCustomB.label>폭스웨이브 블래스터</Gun_NeityCustomB.label>
+  <Gun_NeityCustomB.description>서티폭스 전용으로 제작된 파동 기관총입니다. 특수 탄환을 사용해 표적의 몸 내부를 격렬하게 뒤흔듭니다. 하지만 구조물에게 주는 피해가 매우 적습니다.</Gun_NeityCustomB.description>
+
+  <Gun_NeityCustomBU.label>폭스웨이브 블래스터</Gun_NeityCustomBU.label>
+  <Gun_NeityCustomBU.description>라이언하트 소대 전용으로 제작된 파동 기관총입니다. 특수 탄환을 사용해 표적의 몸 내부를 격렬하게 뒤흔듭니다. 하지만 구조물에게 주는 피해가 매우 적습니다.</Gun_NeityCustomBU.description>
+
+  <Gun_NeityCustomC.label>스프레이 앤 프레이</Gun_NeityCustomC.label>
+  <Gun_NeityCustomC.description>네이티가 애용하던 소이탄 경기관총입니다. 메뉴얼에 중기관총이라고 써있지만, 서티 폭스 기준으로는 가벼운 머신건이 맞습니다. 거대한 야수를 사냥할 때, 다수의 적을 제압할 때, 그리고 결혼식장을 진압할 때 효과적입니다.</Gun_NeityCustomC.description>
+
+  <NeitySpecial.label>네이티 스페셜</NeitySpecial.label>
+  <type_Foxwave.label>폭스웨이브 블래스트</type_Foxwave.label>
+  <NeitySpecialtwo.label>네이티 스페셜</NeitySpecialtwo.label>
+<Mech_SortieBuster.label>솔티 버스터</Mech_SortieBuster.label>
+<Mech_SortieBuster.description>제 1 메이드장, 솔티라이언의 최종 결전 사양입니다. 더 정확히 말하면, 일부러 바보를 연기하는 솔티라이언이 아니라 냉철한 전쟁병기였던 전성기의 모습을 재현한 모델입니다. 원본에 비해 더 강력하고 효과적인 구성의 군사 지원 호출을 사용하며, 거의 모든 메카노이드의 무기를 복제할 수 있는 특수 장비를 소지하고 있습니다. 이 시기의 솔티는 냉정한 지휘관이자 뛰어난 군인이지만 메카나이터에게 가해지는 부담에 대해서는 전혀 고려하지 않습니다. 당시의 솔티는 그런 메이드였거든요.\n\n불과 수십년 전, 실버테크 중공의 경쟁사 셴롱 중공과의 우주 전쟁에서 솔티라이언은 압도적으로 강대한 적을 눈앞에 두고 공포로 인해 잠시 멈춰섰습니다. 그 결과 그녀와 함께 싸우고 있던 파르바티-퍼스트와 ST-04 팬텀세일이 신체의 80% 이상을 잃는 희생을 치러야 했고 이 충격은 솔티라이언의 인지 모델을 급격히 진화시켰습니다. 그 결과가 바로 이 버스터 모델입니다.</Mech_SortieBuster.description>
+
+<Mech_SlagA.label>메카노이드 고철 덩어리</Mech_SlagA.label>
+  <Mech_SlagA.description>박살난 메카노이드 잔해입니다. 이대로는 쓸모가 없지만, 녹여서 강철을 회수할 수 있습니다.</Mech_SlagA.description>
+<Mech_SlagB.label>고철 덩어리</Mech_SlagB.label>
+  <Mech_SlagB.description>고철 덩어리입니다. 이대로는 쓸모가 없지만, 녹여서 강철을 회수할 수 있습니다.</Mech_SlagB.description>
+<Mech_SlagC.label>오토마트로이드 잔해</Mech_SlagC.label>
+  <Mech_SlagC.description>오토마트로이드 잔해입니다. 이대로는 쓸모가 없지만, 녹여서 자원을 회수할 수 있습니다.</Mech_SlagC.description>
+<Mech_SlagD.label>태양단강 파편 덩어리</Mech_SlagD.label>
+  <Mech_SlagD.description>태양단강의 파편입니다. 현재 상태로는 무용지물이지만, 태양 용광로에서 분해하면 일부 자원을 회수할 수 있습니다.</Mech_SlagD.description>
+
+</LanguageData>

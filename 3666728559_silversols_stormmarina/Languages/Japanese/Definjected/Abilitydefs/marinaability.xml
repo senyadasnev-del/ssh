@@ -1,0 +1,20 @@
+<LanguageData>
+  <Simple_MarineOrder.label>マリンオーダー : 移動</Simple_MarineOrder.label>
+  <Simple_MarineOrder.description>マリナ分隊員を指定した目的地へ移動させます。</Simple_MarineOrder.description>
+  <Marinatune.label>マリナチューニング</Marinatune.label>
+  <Marinatune.description>重力エンジンを調整します。マリナが重力ドライブを調整している間、重力ドライブの再使用待機時間は継続的に減少します。作業はいつでも中断できます。</Marinatune.description>
+  <maidsupply.label>補給官様！</maidsupply.label>
+  <maidsupply.description>アイテムを拾うか、箱を開けます。</maidsupply.description>
+  <maiddropoff.label>アイテム荷下ろし</maiddropoff.label>
+  <maiddropoff.description>携行中のアイテムをすべて下ろします。</maiddropoff.description>
+ <CallMarinaPod.label>ストームマリンポッド</CallMarinaPod.label>
+  <CallMarinaPod.description>長距離強襲用ストームマリンポッドを呼び出します。\n\n「ファントムセイルポッドじゃないんすか？」\n「いや、うん。私のじゃないから。」</CallMarinaPod.description>
+
+  <Ability_Compactbomb.label>コンパクトボマー</Ability_Compactbomb.label>
+  <Ability_Compactbomb.description>補助武装「赤豆」擲弾ピストルを発射します。非常に狭い範囲に凄まじい火力を投射できます。あなたのベッドを吹き飛ばすことなく、室内戦を有利に進められるでしょう。</Ability_Compactbomb.description>
+
+  <Maiddancer.label>幽霊舞踏</Maiddancer.label>
+  <Maiddancer.description>ファントムセイルのシグネチャー機能である撹乱幕です。機体の各部から撹乱用チャフを散布し、周囲の味方の姿をかき消します。</Maiddancer.description>
+
+
+</LanguageData>

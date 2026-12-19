@@ -1,0 +1,57 @@
+<LanguageData>
+  <AT_Mech_FlyAwayReturn.label>作戦：補給</AT_Mech_FlyAwayReturn.label>
+  <AT_Mech_FlyAwayReturn.description>廃墟から使えそうな部品を剥ぎ取り、道の途中で命尽きた旅人の遺品を受け取り、必要とあらば疲れた商人の機嫌を取りつつ物資を集めます。時には希少な品を見つけることもあります。</AT_Mech_FlyAwayReturn.description>
+
+  <AT_Mech_FlyAwayReturn2.label>作戦：誘導</AT_Mech_FlyAwayReturn2.label>
+  <AT_Mech_FlyAwayReturn2.description>交易隊を探し、入植地へ誘導します。商人たちは利益に敏感な集団ですが、長旅で疲れた日には、フライング美女の提案を断りにくいようです。</AT_Mech_FlyAwayReturn2.description>
+
+  <AT_Mech_FlyAwayReturn3.label>作戦：偵察</AT_Mech_FlyAwayReturn3.label>
+  <AT_Mech_FlyAwayReturn3.description>近隣の別の入植地で依頼を集めます。</AT_Mech_FlyAwayReturn3.description>
+
+  <Shurike_miningP.label>目標：プラスチール</Shurike_miningP.label>
+  <Shurike_miningP.description>入植地の外へ出てプラスチールを採掘します。時にはスクラップしか見つからない日もあります。</Shurike_miningP.description>
+
+  <Shurike_miningU.label>目標：ウラン</Shurike_miningU.label>
+  <Shurike_miningU.description>入植地の外へ出てウランを採掘します。時にはスクラップしか見つからない日もあります。</Shurike_miningU.description>
+
+  <RaidravenO1.label>高爆爆撃</RaidravenO1.label>
+  <RaidravenO1.description>高性能爆弾による爆撃作戦を実行します。自動で目標を追尾して爆撃しますが、味方への被害は考慮しません。安全距離を保ってください。\n\n機械作業台で作成できるカートリッジを使ってアビリティを再装填できます。</RaidravenO1.description>
+
+  <RaidravenO2.label>焼夷弾爆撃</RaidravenO2.label>
+  <RaidravenO2.description>レイドレイヴンの得意とする焼夷弾の大規模爆撃です。敵対する生命体と不注意な味方部隊を地図から消し去ります。安全距離を保ってください。\n\n機械作業台で作成できるカートリッジを使ってアビリティを再装填できます。</RaidravenO2.description>
+
+  <RaidravenO3.label>EMP爆撃</RaidravenO3.label>
+  <RaidravenO3.description>電磁弾爆撃を開始します。レイドレイヴンはこの不格好な爆弾を好みませんが、兵士は命令に従わねばなりません。パルス爆撃はしばらくの間、ゆっくり進行します。\n\n機械作業台で作成できるカートリッジを使ってアビリティを再装填できます。</RaidravenO3.description>
+<HoneywingO1.label>採集作戦</HoneywingO1.label>
+<HoneywingO1.description>拠点の近くへ飛んでいき、食べられる果物を探します。高い場所からはかなり多くの宝物が目に入ります。</HoneywingO1.description>
+
+<ShepherdiO1.label>作戦：救助</ShepherdiO1.label>
+<ShepherdiO1.description>入植者または貴重品を回収した後、帰還します。対象が物品である場合は、所持品に収納した状態で着陸します。\n\n - 最大重量制限：150kg</ShepherdiO1.description>
+
+<PhoenixO1.label>作戦：強襲</PhoenixO1.label>
+<PhoenixO1.description>敵対対象を強襲した後、騎兵槍に突き刺したまま帰還します。作戦中に目標対象が破損する可能性があるため、貴重品は直接お持ちください。\n\n - 最大重量制限：150kg</PhoenixO1.description>
+
+
+ <MagellanO3.label>作戦：輸送</MagellanO3.label>
+  <MagellanO3.description>オルカドローンを使用して周囲の味方を対象位置へ輸送します。電力を24%消費します。\n\nオルカドローンは最大600kgまで輸送できます。</MagellanO3.description>
+
+<DARaven_daggershot.label>作戦：追撃</DARaven_daggershot.label>
+<DARaven_daggershot.description>毒が塗られたダガーパネルを7基射出します。敵対対象を自動追尾して攻撃します。</DARaven_daggershot.description>
+
+<Simple_MGRsort.label>指揮：集合</Simple_MGRsort.label>
+<Simple_MGRsort.description>同じ制御グループのメカノイドに集合命令を下します。</Simple_MGRsort.description>
+
+<!--same label and desc-->
+<DARavenO3.label>飛行</DARavenO3.label>
+<DARavenO3.description>目標地点に向かって素早く移動します。電力を10%消費します。</DARavenO3.description>
+<ShepherdiO3.label>飛行</ShepherdiO3.label>
+<ShepherdiO3.description>目標地点に向かって素早く移動します。電力を10%消費します。</ShepherdiO3.description>
+<PhoenixO3.label>飛行</PhoenixO3.label>
+<PhoenixO3.description>目標地点に向かって素早く移動します。電力を10%消費します。</PhoenixO3.description>
+<MagellanO2.label>飛行</MagellanO2.label>
+ <MagellanO2.description>目標地点に向かって素早く移動します。電力を10%消費します。</MagellanO2.description>
+ <RavenOP3.label>飛行</RavenOP3.label>
+  <RavenOP3.description>目標地点に向かって素早く移動します。電力を10%消費します。</RavenOP3.description>
+
+
+</LanguageData>

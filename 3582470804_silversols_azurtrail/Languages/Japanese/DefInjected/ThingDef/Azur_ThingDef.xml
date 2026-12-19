@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <Mech_Azurtrail.label>アズールトレイル</Mech_Azurtrail.label>
+  <Mech_Azurtrail.description>単独飛行作戦に特化したシルバーテック重工の第2メイド長、アズールトレイルです。驚異的な飛行技術と金への執着で固められた、頼れるメイド長の性能をお楽しみください。</Mech_Azurtrail.description>
+
+  <Mech_Shurike.label>シュライク</Mech_Shurike.label>
+  <Mech_Shurike.description>単独採掘に特化した飛行型メイド、シュライクです。入植地の外で採掘作業を行えますが、輸送に特化しているわけではないため、1回の飛行で回収できる鉱物量には限りがあります。</Mech_Shurike.description>
+
+  <Mech_Raidraven.label>レイドレイヴン</Mech_Raidraven.label>
+  <Mech_Raidraven.description>高火力爆撃に特化した爆撃機メイド、レイドレイヴンです。長時間の打撃任務のため、空気抵抗を最小化できる身体として設計されました。……本人の意思ではありませんでしたが。</Mech_Raidraven.description>
+
+  <Mech_Honeywing.label>ハニーウィング</Mech_Honeywing.label>
+<Mech_Honeywing.description>ハニーウィングは、かつて華やかな上流社会の高位層の子女たちの間で流行した、甘い果物を探して持ち帰る小さな飛行メイドです。今回はお嬢様たちのおやつではなく、空腹のあなたの腹を満たすための何かを見つける任務を任されました。</Mech_Honeywing.description>
+
+
+  <SubcoreAzur.label>アズールトレイル・サブコア</SubcoreAzur.label>
+  <SubcoreAzur.description>アズールトレイルの基本骨格は、他のメイドノイドと大きくは変わりません。繊細な飛行技術の結晶――アズール・サブコアを除けば。小さなこのコアには、彼女の誇りと強欲が満ちています。</SubcoreAzur.description>
+
+<HoneybombA.label>ハニーボムりんご</HoneybombA.label>
+  <HoneybombA.description>甘くてシャキッとした黄金色の果実です。口の中に爽やかな香りが残り、食後にも心地よさが続きます。</HoneybombA.description>
+
+<Firekit.label>ファイアミッション・カートリッジ</Firekit.label>
+  <Firekit.description>飛行メイドの砲撃作戦で使用する弾薬を収めたカートリッジです。保管エリアに置いておくと、メイドが自動でアビリティを再装填します。</Firekit.description>
+
+  <AT_RecallStation.label>アズール・アンカー</AT_RecallStation.label>
+  <AT_RecallStation.description>アズールトレイル部隊の着陸を誘導する小型端末です。フライング・メイドたちはこの端末がなくても離着陸に問題はありませんが、安全性を確保し、着陸位置を特定したい時に使用できます。</AT_RecallStation.description>
+
+<AT_FlagStation.label>飛行メイド管制所</AT_FlagStation.label>
+<AT_FlagStation.description>空を飛ぶメイドノイドに休む暇を一切与えないために開発されたひどい装置です。飛行メイドを自動で出撃させ、周囲のアイテムを回収します。</AT_FlagStation.description>
+
+<Mech_Shepherdi.label>シェパーディ</Mech_Shepherdi.label>
+
+<Mech_Shepherdi.description>シェパーディは緊急防護および救助に特化した大型メイドノイドで、突然の襲撃や負傷者の発生といった危機的状況に最も迅速に対応できるよう設計された旧型機を再現したモデルです。 \n\n今から千年前、シルバーテックの空軍部隊の名称は「アズールトレイル」小隊ではなく「002 シェパーディ中隊」でした。そしてシェパーディ中隊長は、アズールトレイルのように個人の技量が突出していたわけではありませんが、温かい心と几帳面な性格でリーダーとしての役割を完璧に果たしていました。 \nある日、森に覆われた辺境の惑星で、惑星開拓企業「メリ・ユニカ」と幼い子どもたちだけで構成された難民グループとの間で衝突が発生し、その仲裁の過程で汎宇宙法に違反したメリ・ユニカ側の集中砲火によって、子どもたちを守っていたシェパーディが完全に破壊される事件が起こります。これが「ダガー・レイヴン」を魂なき殺人機械へと変えてしまった戦争の序幕となりました。</Mech_Shepherdi.description>
+
+
+<ShepherdiCustom.label>シェパーディ・カスタム</ShepherdiCustom.label>
+<ShepherdiCustom.description>シェパーディ専用に改造されたライフルです。シェパーディは飛行技術がそれほど優れたメイドではないため、ダガー・レイヴンのように音速で飛び回りながら敵兵の頭部を正確に狙い撃つようなパフォーマンスはできません。そんなシェパーディのために敵を照準し射撃する一連の過程を補助できる追加演算装置が内蔵されています。簡単に言えば、適当に銃口を向けるだけで自動的に照準して発射してくれる、ライフル型コンピューターです。過熱し銃器自体の温度が75度まで上がるという副作用さえなければ、人間の兵士にも支給できたかもしれません。</ShepherdiCustom.description>
+
+
+<Mech_Phoenixia.label>フェニクシア</Mech_Phoenixia.label>
+<Mech_Phoenixia.description>フェニクシアは高速強襲に特化した大型メイドノイドです。多数の軍勢を相手にするよりは味方に致命的な脅威となる特定個体に対する牽制と暗殺を得意とします。 \n\n惑星開拓企業「メリ・ユニカ」と七年にわたって続いた戦争のさなか、木々が生い茂る森林惑星で最も多くの人間を殺害したその大陸間弾道メイド（ICBM）本人です。しかしその戦争をきっかけにフェニクシアの武装は星間法によって禁止されたため、フェニクシアは新たな装備と役割を与えられ、現在の仕様となりました。 \n\n戦争当時のフェニクシアはまさに「いつ死ぬかわからない」役割を担う特攻メイドだったため、自分が破壊された後のことを気にし他人が簡単に情を移せないよう距離を保つ性格になりました。そのためいつも鋭い表情をしていますが、実はカメとハムスターが好きな、おとなしいメイドです。</Mech_Phoenixia.description>
+
+<PhoenixiaCustom.label>フェニクシア・カスタム</PhoenixiaCustom.label>
+<PhoenixiaCustom.description>フェニクシア専用に改造された高速推進騎兵槍です。後部に推進ロケットが取り付けられており、爆発的な加速で敵へ向かって飛翔します。この高速推進騎兵槍の速度についていけない一般的な騎兵では腕部パーツが分離してしまう危険があります。\n\nもともとフェニクシアは、反物質爆撃兵器「クラスター・アマリリス」を扱う高速爆撃機でしたが、戦争当時この兵器が残虐な形であまりにも多くの命を奪ったため現在は星間法によって禁止されています。フェニクシア本人もこの役割をあまり好んではおらず、「もうこんな恐ろしい兵器は要らない世界になったわ」というビビアンの説明に納得し現在の任務を与えられました。</PhoenixiaCustom.description>
+
+<Mech_Magellan.label>マゼラン</Mech_Magellan.label>
+<Mech_Magellan.description>PA-02マゼランは輸送と広域防御に特化した超重量メイドです。作業モジュールはありませんがオルカドローンを通じて兵力を輸送し、大型シールド生成器を運用することで中核戦力として活躍します。\n\nマゼランはシルバーテックで最も長く活動している最古参メイドの一人です。簡単に言えば、ST-03とマゼランの運用期間を合わせると5,000年を少し超えるぐらいです。彼女は昔流行していた旧式の「母性愛」モデルを今も維持しています。しかし一つ疑問なのは、マゼランが「母性愛」モデルを搭載した時期にはすでに別の「育児」モデルが存在していたという事実です。であれば、この「母性愛」モデルとはいったい何なのでしょうか？\n\n「ウンソル、またネクタイが曲がっているわよ、坊や。」\n「マゼラン、外ではシルバーソルって呼べって言ったよね。シルバーソル・ジェレッタ。」</Mech_Magellan.description>
+
+<Mech_DARaven.label>ダガー・レイヴン</Mech_DARaven.label>
+<Mech_DARaven.description>ナンバリングST-02X、ダガー・レイヴンです。家庭用作業モジュールは搭載されていませんが、超長距離粒子砲と周囲の敵を自動攻撃するダガーコンテナを装備しており単独制圧作戦に特化しています。\n\nダガー・レイヴンはシルバーテック重工が「メリ・ユニカ」とおよそ七年間にわたって続けた戦争を勝利へ導いた立役者であると同時に、その戦争最大の被害者でもあります。\nメリ・ユニカ側が星間法を無視し十字砲火によってシェファーディを完全に破壊した日、ダガー・レイヴンはシルバーテックの制御から放れメリ・ユニカが事業を展開していた青き森の惑星を火の海へと変えました。そして狙撃、毒殺、放火など人命を奪いうるあらゆる手段を一切の躊躇なく行使し最悪の形で戦争を終結させました。</Mech_DARaven.description>
+
+<Gun_RavenCustom.label>レイヴン・カスタム</Gun_RavenCustom.label>
+<Gun_RavenCustom.description>超長距離粒子砲レイヴン・カスタム、またの名を「イミテーション・グラム」と。着弾地点に追加の爆発攻撃を行います。\nST07とST09の共同開発によって生み出された、正確にはアーコテック製エネルギー兵器「グラム」をリバースエンジニアリングして作られた模倣品です。\n\n味方への被害を遮断する自動調整ロジックが搭載されています。</Gun_RavenCustom.description>
+
+<Ravendaggerbox.label>ダガーコンテナ</Ravendaggerbox.label>
+
+<Bullet_RavenGram.label>イミテーション・グラム</Bullet_RavenGram.label>
+<Bullet_DARdagger.label>レイヴン・ダガー</Bullet_DARdagger.label>
+<Bullet_DARdaggerVT.label>レイヴン・ダガー</Bullet_DARdaggerVT.label>
+
+</LanguageData>
+

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Sortie_LetterLabel>drop pod arrived.</Sortie_LetterLabel>
+  <Sortie_LetterText>Guided by the Mechlink signal, an unidentified drop pod has arrived at your colony.</Sortie_LetterText>
+<Sortie_Galatinevanish>{0} has wandered off somewhere again.</Sortie_Galatinevanish>
+<Sortie_ModSettingsCategory>Silversol's Sortielion</Sortie_ModSettingsCategory>
+<Sortie_Setting_AutoGrantOnMechlink>Quick Deployment</Sortie_Setting_AutoGrantOnMechlink>
+<Sortie_Setting_AutoGrantOnMechlink_Desc>When enabled, Sortielion will be granted once when a mechlink is detected.</Sortie_Setting_AutoGrantOnMechlink_Desc>
+<SortieUniqueLetterLabel_Galatin>Special Dispatch Maid: Euphemia</SortieUniqueLetterLabel_Galatin>
+<SortieUniqueLetterDesc_Galatin>Call sign - Master Galatin=Euphemia, The special dispatch maid has joined the expeditionary force on her own. \nThis powerful Archotech maid will follow your command for several days. However, be warned that she may leave again whenever she pleases.</SortieUniqueLetterDesc_Galatin>
+<SortieUniqueLetterLabel_Arondight>Special Dispatch Maid: Alnerisa</SortieUniqueLetterLabel_Arondight>
+<SortieUniqueLetterDesc_Arondight>Call sign - Master Arondight=Alnerisa has secretly joined the dispatch squad.\n\nAlnerisa is equipped with a limiter to keep her aggressive personality under control. Releasing the limiter grants her overwhelming combat power, but her operational time becomes extremely limited, so keep a close eye on her remaining energy.</SortieUniqueLetterDesc_Arondight>
+
+<SortieUniqueLetterLabel_Failnot>Special Dispatch Maid: Yimina</SortieUniqueLetterLabel_Failnot>
+<SortieUniqueLetterDesc_Failnot>Call sign - Master Failnot=Yimina has brazenly abused her authority to join the dispatch squad. Unlike the other troublemakers, she seems to be very fond of you.</SortieUniqueLetterDesc_Failnot>
+
+<Sortielion_GogoArondight_Label>Limiter OFF</Sortielion_GogoArondight_Label>
+<Sortielion_GogoArondight_Desc>Releases Alnerisa's limiter. She will be able to operate at maximum output, but her operational time will be drastically reduced.</Sortielion_GogoArondight_Desc>
+
+
+<SortieUniqueLetterLabel_ThirtyfoxU>Special Dispatch Maid: Thirty Fox</SortieUniqueLetterLabel_ThirtyfoxU>
+<SortieUniqueLetterDesc_ThirtyfoxU>Thirty Fox squad has been dispatched as additional support. This unexpected reinforcement is likely a gift prepared for you by Call sign - Master Fail-not.</SortieUniqueLetterDesc_ThirtyfoxU>
+<Sortie_FireStack>Stored flame size</Sortie_FireStack>
+<Sortie.StoredWeapon>Copied equipment: {0}</Sortie.StoredWeapon>
+</LanguageData>
+

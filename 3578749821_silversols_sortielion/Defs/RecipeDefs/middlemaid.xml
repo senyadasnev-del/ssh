@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+ <RecipeDef ParentName="MediumMechanoidRecipe">
+    <defName>Gestate_Mech_Sortie</defName>
+    <label>Gestate Sortielion</label>
+    <description>Gestate Sortielion. Despite her combat power, the design itself isn’t particularly complex.</description>
+<recipeUsers Inherit="False">
+  <li>LargeMechGestator</li>
+</recipeUsers>
+    <ingredients Inherit="False">
+          <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>200</count>
+      </li>
+ <li>
+        <filter><thingDefs><li>SignalChip</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+
+     <li>
+        <filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Subcorelion</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <Mech_Sortie>1</Mech_Sortie>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>Mech_Sortie</ThingDef>
+    </descriptionHyperlinks>
+<gestationCycles>8</gestationCycles>
+  </RecipeDef>
+
+<RecipeDef ParentName="MediumMechanoidRecipe">
+    <defName>Gestate_Mech_SortieBuster</defName>
+    <label>Gestate SortieLion/Buster</label>
+    <description>Gestate Sortielion Buster Model. It is her proud prime, and the photo she wishes she could hide.</description>
+<recipeUsers Inherit="False">
+  <li>LargeMechGestator</li>
+</recipeUsers>
+    <ingredients Inherit="False">
+          <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>300</count>
+      </li>
+     <li>
+        <filter><thingDefs><li>Hyperweave</li></thingDefs></filter>
+        <count>16</count>
+      </li>
+
+     <li>
+        <filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+        <count>6</count>
+      </li>
+ <li>
+        <filter><thingDefs><li>SignalChip</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+
+      <li>
+        <filter><thingDefs><li>Subcorelion</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <Mech_SortieBuster>1</Mech_SortieBuster>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>Mech_SortieBuster</ThingDef>
+    </descriptionHyperlinks>
+<gestationCycles>12</gestationCycles>
+<researchPrerequisite>UltraMechtech</researchPrerequisite>
+  </RecipeDef>
+
+
+<RecipeDef ParentName="MediumMechanoidRecipe">
+    <defName>Gestate_Mech_Lionetta</defName>
+    <label>gestate Lionetta</label>
+    <description>Gestate the custom medium mechanoid Lionetta.</description>
+<recipeUsers Inherit="False">
+  <li>LargeMechGestator</li>
+</recipeUsers>
+    <ingredients Inherit="False">
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>250</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>125</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreHigh</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <Mech_Lionetta>1</Mech_Lionetta>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>Mech_Lionetta</ThingDef>
+    </descriptionHyperlinks>
+<gestationCycles>4</gestationCycles>
+  </RecipeDef>
+
+<RecipeDef ParentName="HeavyMechanoidRecipe">
+    <defName>Gestate_Mech_Thirtyfox</defName>
+    <label>gestate Thirtyfox</label>
+    <description>Gestate the Maid Heavy arms Thirtyfox.</description>
+<recipeUsers Inherit="False">
+  <li>LargeMechGestator</li>
+</recipeUsers>
+    <ingredients Inherit="False">
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>255</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>255</count>
+      </li>
+<li>
+<filter>
+<thingDefs>
+<li>ComponentIndustrial</li>
+</thingDefs>
+</filter>
+<count>8</count>
+</li>
+      <li>
+        <filter><thingDefs><li>SubcoreHigh</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <Mech_Thirtyfox>1</Mech_Thirtyfox>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>Mech_Thirtyfox</ThingDef>
+    </descriptionHyperlinks>
+<gestationCycles>6</gestationCycles>
+<researchPrerequisite>HighMechtech</researchPrerequisite>
+  </RecipeDef>
+
+</Defs>

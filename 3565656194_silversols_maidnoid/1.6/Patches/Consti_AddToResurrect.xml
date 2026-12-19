@@ -1,0 +1,49 @@
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="ResurrectLightMech"]/fixedIngredientFilter/thingDefs</xpath>
+    <value>
+<li>Corpse_Mech_Consti</li>
+<li>Corpse_Mech_Sweepy</li>
+<li>Corpse_Mech_Mayumi</li>
+<li>Corpse_Mech_Tiki</li>
+<li>Corpse_Mech_Vaniya</li>
+</value>
+  </Operation>
+
+
+<Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="ResurrectMediumMech"]/fixedIngredientFilter/thingDefs</xpath>
+    <value>
+<li>Corpse_Mech_ALisa</li>
+<li>Corpse_Mech_Artemis</li>
+<li>Corpse_Mech_Iskorka</li>
+<li>Corpse_Mech_Primera</li>
+<li>Corpse_Mech_Parvati</li>
+<li>Corpse_Mech_Sisti</li>
+<li>Corpse_Mech_Lenoire</li>
+<li>Corpse_Mech_Harvester</li>
+</value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="ResurrectHeavyMech"]/fixedIngredientFilter/thingDefs</xpath>
+    <value>
+<li>Corpse_Mech_Linlin</li>
+<li>Corpse_Mech_Fulmina</li>
+<li>Corpse_Mech_Porterline</li>
+<li>Corpse_Mech_Misti</li>
+</value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="ResurrectUltraheavyMech"]/fixedIngredientFilter/thingDefs</xpath>
+    <value>
+<li>Corpse_Mech_TriSera</li>
+<li>Corpse_Mech_TechRegina</li>
+</value>
+  </Operation>
+
+
+
+
+</Patch>

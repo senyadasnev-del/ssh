@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <Seraph_Implant_Aegis.label>эгидовый подслой</Seraph_Implant_Aegis.label>
-  <Seraph_Implant_Aegis.description>Решётка из аттомашин, вплетённая под кожу серафима. Рассеивает входящие удары и помогает уклоняться, делая его гораздо труднее ранить.</Seraph_Implant_Aegis.description>
-  <Seraph_Implant_Battle.label>боевое ядро</Seraph_Implant_Battle.label>
-  <Seraph_Implant_Battle.description>Пикомашинный боевой сопроцессор, связанный с мозгом серафима. Ускоряет прицеливание и заметно усиливает удары в ближнем бою.</Seraph_Implant_Battle.description>
-  <Seraph_Implant_Vigor.label>источник жизни</Seraph_Implant_Vigor.label>
-  <Seraph_Implant_Vigor.description>Резервуар наномашин, связанный с сердцем серафима. Наполняет тело ремонтными роями, которые регенерируют плоть, борются с инфекцией и притупляют боль.</Seraph_Implant_Vigor.description>
-</LanguageData>

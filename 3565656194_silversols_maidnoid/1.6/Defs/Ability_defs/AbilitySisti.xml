@@ -1,0 +1,30 @@
+<Defs>  
+<AbilityDef>
+    <defName>Ability_Sistismoke</defName>
+    <label>smoke launcher</label>
+    <iconPath>UI/Abilities/SistiSmoke</iconPath>
+    <description>Fire a single smoke round.</description>
+    <cooldownTicksRange>4500~4500</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>0.25</warmupTime>
+      <range>16</range>
+       <noiseRadius>4</noiseRadius>
+<soundCast>Shot_IncendiaryLauncher</soundCast>
+<soundCastTail>GunTail_Medium</soundCastTail>
+        <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+      <li Class="RimWorld.CompProperties_AbilityLaunchProjectile">
+               <projectileDef>Bullet_SmokeLauncher</projectileDef>
+      </li>
+    </comps>
+
+    <hotKey>MaidgoE</hotKey>
+  </AbilityDef>
+</Defs>

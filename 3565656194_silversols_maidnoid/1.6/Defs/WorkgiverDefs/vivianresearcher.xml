@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Research -->
+  <WorkGiverDef>
+    <defName>SteelVivianResearch</defName>
+    <label>do research</label>
+    <giverClass>SteelVivian.WorkGiver_SteelVivianResearch</giverClass>
+    <workType>Research</workType>
+    <verb>research at</verb>
+    <gerund>researching at</gerund>
+    <priorityInType>100</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>true</canBeDoneByMechs>
+  </WorkGiverDef>
+
+  <!-- Long range scan -->
+  <WorkGiverDef>
+    <defName>SteelVivianLongRangeScan</defName>
+    <label>operate long range scanner</label>
+    <giverClass>SteelVivian.WorkGiver_SteelVivianLongRangeScan</giverClass>
+    <workType>Research</workType>
+    <priorityInType>50</priorityInType>
+    <verb>scan at</verb>
+    <gerund>scanning at</gerund>
+    <scannerDef>LongRangeMineralScanner</scannerDef>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>true</canBeDoneByMechs>
+  </WorkGiverDef>
+
+  <!-- Ground penetrating scan -->
+  <WorkGiverDef>
+    <defName>SteelVivianGroundPenetratingScan</defName>
+    <label>operate ground penetrating scanner</label>
+    <giverClass>SteelVivian.WorkGiver_SteelVivianGroundPenetratingScan</giverClass>
+    <workType>Research</workType>
+    <priorityInType>50</priorityInType>
+    <verb>scan at</verb>
+    <gerund>scanning at</gerund>
+    <scannerDef>GroundPenetratingScanner</scannerDef>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>true</canBeDoneByMechs>
+  </WorkGiverDef>
+
+  <!-- Hack -->
+  <WorkGiverDef>
+    <defName>SteelVivianHack</defName>
+    <label>hack buildings</label>
+    <giverClass>SteelVivian.WorkGiver_SteelVivianHack</giverClass>
+    <workType>Research</workType>
+    <priorityInType>130</priorityInType>
+    <canBeDoneWhileDrafted>true</canBeDoneWhileDrafted>
+    <verb>hack</verb>
+    <gerund>hacking</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>true</canBeDoneByMechs>
+  </WorkGiverDef>
+
+</Defs>

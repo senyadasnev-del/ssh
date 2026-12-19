@@ -1,0 +1,76 @@
+<Defs>
+<DamageDef>
+  <defName>Damage_PrimeraburstPulse</defName>
+  <label>primeraburst pulse</label>
+  <workerClass>DamageWorker_Blunt</workerClass>
+  <externalViolence>false</externalViolence>
+  <hediff>Bruise</hediff>
+  <armorCategory>Blunt</armorCategory>
+ </DamageDef>
+
+<FleckDef ParentName="FleckBase_Thrown">
+  <defName>Smoke_GreenLight</defName>
+  <graphicData>
+    <texPath>Things/Mote/Smoke</texPath>
+    <renderInstanced>true</renderInstanced>
+      <color>(0.6, 1.0, 0.6, 1.0)</color>
+  </graphicData>
+  <altitudeLayer>MoteOverhead</altitudeLayer>
+  <fadeInTime>1.0</fadeInTime>
+  <solidTime>0.7</solidTime>
+  <fadeOutTime>1.6</fadeOutTime>
+  <growthRate>0.2</growthRate>
+</FleckDef>
+
+<ThingDef ParentName="BaseBullet">
+  <defName>Bullet_Primeraburst</defName>
+  <label>primeraburst pulse</label>
+  <thingClass>Projectile_Explosive</thingClass>
+  <graphicData>
+    <texPath>Things/Projectile/Rocket_Big</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+  </graphicData>
+  <projectile>
+    <damageDef>Damage_PrimeraburstPulse</damageDef>
+    <damageAmountBase>0</damageAmountBase>  
+  <explosionRadius>5</explosionRadius>
+    <speed>68</speed>            
+    <flyOverhead>false</flyOverhead>
+ <soundExplode>Explosion_Smoke</soundExplode>
+  </projectile>
+ <comps>
+    <li Class="SwanixMod.CompProperties_ApplyHediffOnDestroy">
+      <hediffDef>Hediff_RapidHealingBoost</hediffDef>
+      <radius>5</radius>
+      <affectMechanoids>false</affectMechanoids>
+    </li>
+  </comps>
+</ThingDef>
+
+<AbilityDef>
+  <defName>Ability_Primeraburst</defName>
+  <label>healing ROCKET</label>
+  <description>Fires a healing pulse ROCKET. Grants exceptional healing, high pain tolerance, and a brief bleed-stop effect. It’ll sting a bit.</description>
+<cooldownTicksRange>60000~60000</cooldownTicksRange>
+  <abilityClass>Ability</abilityClass>
+  <iconPath>UI/Abilities/Primeraboost</iconPath>
+
+  <verbProperties>
+    <verbClass>Verb_CastAbility</verbClass>
+<warmupTime>1.6</warmupTime>
+    <targetParams>
+      <canTargetSelf>false</canTargetSelf>
+      <canTargetPawns>false</canTargetPawns>
+      <canTargetLocations>true</canTargetLocations>
+    </targetParams>
+    <range>41</range>
+  </verbProperties>
+
+  <comps>
+    <li Class="CompProperties_AbilityLaunchProjectile">
+      <projectileDef>Bullet_Primeraburst</projectileDef>
+       </li>
+  </comps>
+<hotKey>MaidgoE</hotKey>
+</AbilityDef>
+</Defs>

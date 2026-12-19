@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef>
+    <defName>Ability_Iskorka_Rocket</defName>
+    <label>Rocket One</label>
+    <iconPath>UI/Abilities/IskorkaRocket</iconPath>
+    <description>Fire the Single Custom Rocket. Can be reloaded “immediately” by consuming a High Explosive shell.</description>
+
+    <cooldownTicksRange>300000</cooldownTicksRange>
+    <targetRequired>true</targetRequired>
+
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>1.8</warmupTime>
+      <range>55</range>   
+<soundCastTail>GunTail_Heavy</soundCastTail>
+      <noiseRadius>4</noiseRadius>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="RimWorld.CompProperties_AbilityLaunchProjectile">
+        <projectileDef>Bullet_IskorkaR</projectileDef>
+      </li>
+ <li Class="SwanixMod.CompProperties_AbilityReloadFromStockpile">
+      <ammoDef>Shell_HighExplosive</ammoDef>
+      <ammoCountRequired>1</ammoCountRequired>
+      <minRemainingTicks>1000</minRemainingTicks>
+    </li>
+    </comps>
+<hotKey>MaidgoE</hotKey>
+  </AbilityDef>
+
+<AbilityDef>
+    <defName>Ability_Iskorka_Rocket2</defName>
+    <label>Rocket Two</label>
+    <iconPath>UI/Abilities/IskorkaRocket</iconPath>
+    <description>Fire the Single Custom Rocket. Can be reloaded “immediately” by consuming a High Explosive shell.</description>
+
+    <cooldownTicksRange>300000</cooldownTicksRange>
+    <targetRequired>true</targetRequired>
+
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>1.8</warmupTime>
+      <range>55</range>   
+<soundCastTail>GunTail_Heavy</soundCastTail>
+      <noiseRadius>4</noiseRadius>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="RimWorld.CompProperties_AbilityLaunchProjectile">
+        <projectileDef>Bullet_IskorkaR</projectileDef>
+      </li>
+ <li Class="SwanixMod.CompProperties_AbilityReloadFromStockpile">
+      <ammoDef>Shell_HighExplosive</ammoDef>
+      <ammoCountRequired>1</ammoCountRequired>
+      <minRemainingTicks>1000</minRemainingTicks>
+    </li>
+    </comps>
+<hotKey>MaidgoV</hotKey>
+  </AbilityDef>
+
+
+<ThingDef ParentName="BaseBullet">
+<defName>Bullet_IskorkaR</defName>
+<label>Iskorka custom Rocket</label>
+<graphicData>
+<texPath>Things/Projectile/Rocket_Big</texPath>
+<graphicClass>Graphic_Single</graphicClass>
+<shaderType>TransparentPostLight</shaderType>
+</graphicData>
+<thingClass>Projectile_Explosive</thingClass>
+<projectile>
+<damageDef>Bomb</damageDef>
+<explosionRadius>4.5</explosionRadius>
+<speed>200</speed>
+</projectile>
+</ThingDef>
+
+</Defs>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <AT_Mech_FlyAwayReturn.label>작전 : 보급</AT_Mech_FlyAwayReturn.label>
+  <AT_Mech_FlyAwayReturn.description>폐허에서 쓸만한 부품을 벗겨내고, 길 위에서 끝을 맞이한 여행자의 유품을 건네받으며, 필요할 땐 지친 상인의 비위를 맞추며 보급품을 수집합니다. 가끔 희귀한 물건을 발견하는 일도 있습니다.</AT_Mech_FlyAwayReturn.description>
+
+  <AT_Mech_FlyAwayReturn2.label>작전 : 유도</AT_Mech_FlyAwayReturn2.label>
+  <AT_Mech_FlyAwayReturn2.description>무역 상단을 찾아 정착지로 유도합니다. 상인들은 이익에 민감한 집단이지만, 긴 여행으로 피곤한 날에는 플라잉-미녀의 제안을 거절하기 힘든 모양입니다.</AT_Mech_FlyAwayReturn2.description>
+
+  <AT_Mech_FlyAwayReturn3.label>작전 : 정찰</AT_Mech_FlyAwayReturn3.label>
+  <AT_Mech_FlyAwayReturn3.description>근처의 다른 정착지에서 의뢰를 수집합니다.</AT_Mech_FlyAwayReturn3.description>
+
+  <Shurike_miningP.label>목표 : 플라스틸</Shurike_miningP.label>
+  <Shurike_miningP.description>정착지 밖으로 나가 플라스틸을 채굴합니다. 가끔은 고철밖에 보이지 않는 날도 있습니다.</Shurike_miningP.description>
+
+  <Shurike_miningU.label>목표 : 우라늄</Shurike_miningU.label>
+  <Shurike_miningU.description>정착지 밖으로 나가 우라늄을 채굴합니다. 가끔은 고철밖에 보이지 않는 날도 있습니다.</Shurike_miningU.description>
+
+  <RaidravenO1.label>고폭탄 폭격</RaidravenO1.label>
+  <RaidravenO1.description>고폭탄 폭격 작전을 수행합니다. 자동으로 목표를 추적해 폭격하지만 아군 피해를 신경쓰지 않습니다. 안전거리를 유지해주세요.\n\n기계 작업대에서 생산한 카트리지로 어빌리티를 재장전 할 수 있습니다.</RaidravenO1.description>
+
+  <RaidravenO2.label>소이탄 폭격</RaidravenO2.label>
+  <RaidravenO2.description>레이드레이븐의 특기인 소이탄 대폭격입니다. 적대 생명체와 부주의한 아군 병력을 지도에서 지워버립니다. 안전거리를 유지해주세요.\n\n기계 작업대에서 생산한 카트리지로 어빌리티를 재장전 할 수 있습니다.</RaidravenO2.description>
+
+  <RaidravenO3.label>EMP 폭격</RaidravenO3.label>
+  <RaidravenO3.description>전자기탄 폭격을 개시합니다. 레이드레이븐은 이 못생긴 폭탄을 달가워하지 않지만, 군인은 명령을 지켜야 합니다. 펄스 폭격은 잠시 동안 천천히 진행됩니다.\n\n기계 작업대에서 생산한 카트리지로 어빌리티를 재장전 할 수 있습니다.</RaidravenO3.description>
+
+ <HoneywingO1.label>작전 : 채집</HoneywingO1.label>
+  <HoneywingO1.description>정착지 근처로 날아가 먹을 수 있는 과일을 찾습니다. 높은 곳에서는 꽤 많은 보물이 눈에 들어옵니다.</HoneywingO1.description>
+
+ <ShepherdiO1.label>작전 : 구조</ShepherdiO1.label>
+  <ShepherdiO1.description>정착민 또는 귀중품을 회수한 후 복귀합니다. 대상이 물건이라면 소지품에 넣은 채 착륙합니다.\n\n - 최대 중량 제한 : 150kg</ShepherdiO1.description>
+
+ <PhoenixO1.label>작전 : 강습</PhoenixO1.label>
+  <PhoenixO1.description>적대적인 대상을 강습 후, 기병창에 꽂은 채 복귀합니다. 작전 중 목표 대상이 파손될 수 있으니 귀중품은 직접 가져오시기 바랍니다.  \n\n - 최대 중량 제한 : 150kg</PhoenixO1.description>
+
+<!--same label and desc-->
+ <DARavenO3.label>비행</DARavenO3.label>
+  <DARavenO3.description>목표 지점을 향해 빠르게 이동합니다. 전력을 10% 소모합니다.</DARavenO3.description>
+ <ShepherdiO3.label>비행</ShepherdiO3.label>
+  <ShepherdiO3.description>목표 지점을 향해 빠르게 이동합니다. 전력을 10% 소모합니다.</ShepherdiO3.description>
+ <PhoenixO3.label>비행</PhoenixO3.label>
+  <PhoenixO3.description>목표 지점을 향해 빠르게 이동합니다. 전력을 10% 소모합니다.</PhoenixO3.description>
+ <MagellanO2.label>비행</MagellanO2.label>
+  <MagellanO2.description>목표 지점을 향해 빠르게 이동합니다. 전력을 10% 소모합니다.</MagellanO2.description>
+ <RavenOP3.label>비행</RavenOP3.label>
+  <RavenOP3.description>목표 지점을 향해 빠르게 이동합니다. 전력을 10% 소모합니다.</RavenOP3.description>
+
+
+ <MagellanO3.label>작전 : 수송</MagellanO3.label>
+  <MagellanO3.description>오르카 드론을 사용해 주변의 아군을 대상 위치로 수송합니다. 전력을 24% 소모하며, 너무 무거운 대상은 옮길 수 없습니다. \n\n오르카 드론은 최대 600kg까지 수송할 수 있습니다.</MagellanO3.description>
+
+ <Simple_MGRsort.label>지휘 : 집결</Simple_MGRsort.label>
+  <Simple_MGRsort.description>같은 제어 그룹의 메카노이드에게 집결 명령을 내립니다.</Simple_MGRsort.description>
+
+<DARaven_daggershot.label>작전 : 추격</DARaven_daggershot.label>
+  <DARaven_daggershot.description>독이 발린 대거 판넬을 7개 사출합니다. 적대적인 대상을 자동으로 추적해 공격합니다.</DARaven_daggershot.description>
+
+
+
+</LanguageData>

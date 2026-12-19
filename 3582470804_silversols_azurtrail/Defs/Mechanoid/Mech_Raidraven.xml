@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Raidraven</defName>
+    <label>Raidraven</label>
+    <description>Raidraven—bomber-class maid. Specialized in free flight and bombing ops. Low-drag airframe for long-duration strike runs… not that she wanted it.</description>
+    <statBases>
+      <Mass>48</Mass>
+      <MoveSpeed>3.8</MoveSpeed>       
+<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.33</ArmorRating_Sharp>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">5</BandwidthCost>   
+</statBases>
+
+    <race>
+      <baseBodySize>1</baseBodySize>
+      <baseHealthScale>0.9</baseHealthScale>
+ <mechWeightClass>Light</mechWeightClass> 
+      <mechEnabledWorkTypes>
+<li>Firefighter</li>
+      </mechEnabledWorkTypes>
+    </race>
+<comps>
+  <li Class="Azurtrail.CompProperties_FlyReturnPayload">
+    <clearAfterUse>true</clearAfterUse>
+  </li>
+</comps>
+  </ThingDef>
+
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Raidraven</defName>
+    <label>Raidraven</label>
+    <race>Mech_Raidraven</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>96</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Raidraven/Raidraven</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.5</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+ <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Raidraven/Raidraven</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.5</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+          </lifeStages>
+<abilities>
+  <li>RaidravenO1</li>
+  <li>RaidravenO2</li>
+  <li>RaidravenO3</li>
+</abilities>
+   </PawnKindDef>
+
+
+</Defs>

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <Seraph_Conclave.label>конклав серафимов</Seraph_Conclave.label>
-  <Seraph_Conclave.description>Замкнутый конклав боевых ангелов. Серафимы держатся своих высоких чертогов, торгуя редкими архотек-товарами с теми, кому доверяют, и отвечая на угрозы ужасающей крылатой силой. Они уважают силу и честь и не имеют терпения к мелочным распрям базового человечества.</Seraph_Conclave.description>
-  <Seraph_Conclave.pawnSingular>серафим</Seraph_Conclave.pawnSingular>
-  <Seraph_Conclave.pawnsPlural>серафимы</Seraph_Conclave.pawnsPlural>
-  <Seraph_Conclave.leaderTitle>первый серафим</Seraph_Conclave.leaderTitle>
-</LanguageData>

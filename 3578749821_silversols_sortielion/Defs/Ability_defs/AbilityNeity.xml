@@ -1,0 +1,83 @@
+<Defs>
+<AbilityDef>
+<defName>ChangeroverD</defName>
+<label>Foxie Minigun</label>
+<description>Switch the weapon to the standard Minigun. traditional is best.</description>
+<iconPath>Things/Item/Equipment/NeityCustom/NeityCustomA_UI</iconPath>
+<cooldownTicksRange>600</cooldownTicksRange>
+<targetRequired>false</targetRequired>
+<hostile>false</hostile>
+<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+<verbProperties>
+<verbClass>Verb_CastAbility</verbClass>
+<warmupTime>1</warmupTime>
+<range>0.1</range>
+<drawAimPie>false</drawAimPie>
+<targetParams>
+<canTargetSelf>true</canTargetSelf>
+</targetParams>
+</verbProperties>
+<comps>
+<li Class="proj.vivian.CompProperties_AbilityEffectSwitchWeapon">
+  <weaponDefName>Gun_NeityCustomA</weaponDefName>
+</li>
+</comps>
+<hotKey>MaidgoE</hotKey>
+<groupAbility>true</groupAbility>
+</AbilityDef>
+
+
+<AbilityDef>
+<defName>ChangeroverE</defName>
+<label>Foxwave Blaster</label>
+<description>Switch the weapon to the Pulsewave rifle. powerful but minimized damage to structures.</description>
+<iconPath>Things/Item/Equipment/NeityCustom/NeityCustomB_UI</iconPath>
+<cooldownTicksRange>600</cooldownTicksRange>
+<targetRequired>false</targetRequired>
+<hostile>false</hostile>
+<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+<verbProperties>
+<verbClass>Verb_CastAbility</verbClass>
+<warmupTime>1</warmupTime>
+<range>0.1</range>
+<drawAimPie>false</drawAimPie>
+<targetParams>
+<canTargetSelf>true</canTargetSelf>
+</targetParams>
+</verbProperties>
+<comps>
+<li Class="proj.vivian.CompProperties_AbilityEffectSwitchWeapon">
+  <weaponDefName>Gun_NeityCustomB</weaponDefName>
+</li>
+</comps>
+<hotKey>MaidgoV</hotKey>
+<groupAbility>true</groupAbility>
+</AbilityDef>
+
+<AbilityDef>
+<defName>ChangeroverF</defName>
+<label>Spray n Pray</label>
+<description>Switch the weapon to the incendiary LMG. The manual may call it a heavy machinegun, but by Thirtyfox’s standards, it is indeed a light machinegun.</description>
+<iconPath>Things/Item/Equipment/NeityCustom/NeityCustomC_UI</iconPath>
+<cooldownTicksRange>600</cooldownTicksRange>
+<targetRequired>false</targetRequired>
+<hostile>false</hostile>
+<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+<verbProperties>
+<verbClass>Verb_CastAbility</verbClass>
+<warmupTime>1</warmupTime>
+<range>0.1</range>
+<drawAimPie>false</drawAimPie>
+<targetParams>
+<canTargetSelf>true</canTargetSelf>
+</targetParams>
+</verbProperties>
+<comps>
+<li Class="proj.vivian.CompProperties_AbilityEffectSwitchWeapon">
+  <weaponDefName>Gun_NeityCustomC</weaponDefName>
+</li>
+</comps>
+<hotKey>MaidgoY</hotKey>
+<groupAbility>true</groupAbility>
+</AbilityDef>
+</Defs>

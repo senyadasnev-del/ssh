@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Primera</defName>
+    <label>Primera</label>
+    <description>Primera is a medium-sized housekeeping maid who performs cooking, tailoring, and medical tasks. She is equipped with a rifle that has low firepower but is useful for pinning down enemies.\nEquipped a nanite rocket that can provide swift and rapid medical services over a wide area.</description>
+    <statBases>
+      <Mass>63</Mass>
+      <MoveSpeed>4.5</MoveSpeed> 
+<CookSpeed>1.5</CookSpeed>      
+<FoodPoisonChance>0</FoodPoisonChance>
+<WorkSpeedGlobal>1</WorkSpeedGlobal>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">1</BandwidthCost>
+    </statBases>
+    <race>
+      <baseBodySize>0.9</baseBodySize>
+<mechEnabledWorkTypes>
+    <li>Doctor</li>
+  <li>Childcare</li>
+<li>Cooking</li>
+<li>Tailoring</li>
+<li>Firefighter</li>
+  </mechEnabledWorkTypes>
+<mechWorkTypePriorities>
+<Firefighter>2</Firefighter>
+<Doctor>1</Doctor>
+<Childcare>1</Childcare>
+</mechWorkTypePriorities>
+    <mechFixedSkillLevel>16</mechFixedSkillLevel>
+    </race>
+
+  </ThingDef>
+<DamageDef ParentName="Bullet">
+  <defName>type_Primera</defName>
+  <label>bullet Primera</label>
+   <buildingDamageFactor>0.7</buildingDamageFactor>
+</DamageDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_Primera</defName>
+    <label>Primera custom</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>1.5</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>type_Primera</damageDef>
+      <damageAmountBase>10</damageAmountBase>             
+      <speed>130</speed>
+<stoppingPower>3.5</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+ 
+  <ThingDef ParentName="BaseGun">
+    <defName>Gun_PrimeraCustom</defName>
+    <label>Primera Custom</label>
+<destroyOnDrop>true</destroyOnDrop>
+<tradeability>None</tradeability>
+  <relicChance>0</relicChance>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>Things/Item/Equipment/PrimeraCustom/PrimeraCustom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.8</drawSize>
+    </graphicData>
+<statBases>
+<MarketValue>480</MarketValue>
+<Mass>3.5</Mass>
+<AccuracyTouch>0.78</AccuracyTouch>
+<AccuracyShort>0.84</AccuracyShort>
+<AccuracyMedium>0.7</AccuracyMedium>
+<AccuracyLong>0.54</AccuracyLong>
+<RangedWeapon_Cooldown>1.7</RangedWeapon_Cooldown>
+</statBases>
+    <uiIconPath>Things/Item/Equipment/PrimeraCustom/PrimeraCustom_UI</uiIconPath>
+  <weaponTags>
+     <li>Mech_PrimeraGun_Custom</li>
+</weaponTags>
+
+    <verbs Inherit="False">
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_Primera</defaultProjectile>
+        <warmupTime>1.5</warmupTime>
+        <range>30</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+   
+        <muzzleFlashScale>9</muzzleFlashScale>
+         <soundCast>Shot_AssaultRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+
+        <requireLineOfSight>true</requireLineOfSight>
+        <stopBurstWithoutLos>true</stopBurstWithoutLos>
+        <targetParams>
+          <canTargetPawns>true</canTargetPawns>
+          <canTargetBuildings>true</canTargetBuildings>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Primera</defName>
+    <label>Primera</label>
+    <race>Mech_Primera</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>110</combatPower>
+    <weaponMoney>9999~9999</weaponMoney>
+    <weaponTags>
+      <li>Mech_PrimeraGun_Custom</li>
+    </weaponTags>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Primera/Primera</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.7</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Primera/Primera</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.7</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <abilities>
+       <li>Ability_Primeraburst</li>
+    </abilities>
+  </PawnKindDef>
+</Defs>

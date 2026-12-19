@@ -1,0 +1,59 @@
+<Defs>
+<HediffDef>
+  <defName>MaidOverheat_Breakdown</defName>
+  <label>Overheat collapse</label>
+  <description>Overheated, causing a total system shutdown.</description>
+  <hediffClass>HediffWithComps</hediffClass>
+  <isBad>false</isBad>
+  <initialSeverity>1</initialSeverity>
+  <stages>
+    <li>
+      <capMods>
+        <li>
+          <capacity>Consciousness</capacity>
+          <postFactor>0.1</postFactor>
+        </li>
+      </capMods>
+      <painOffset>0</painOffset>
+    </li>
+  </stages>
+ <comps>
+    <li Class="HediffCompProperties_Disappears">
+      <disappearsAfterTicks>30000</disappearsAfterTicks>
+    </li>
+  </comps>
+</HediffDef>
+
+
+  <HediffDef>
+    <defName>Hediff_ReginaPowerload</defName>
+    <label>Regina Powerload</label>
+    <description>Held and suppressed by TechRegina.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <tendable>false</tendable>
+    <isBad>true</isBad>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-1.0</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="Techi.HediffCompProperties_TechReginaSuppress">
+        <damageIntervalTicks>15</damageIntervalTicks>
+        <escapeCheckIntervalTicks>60</escapeCheckIntervalTicks>
+        <damageAmount>10</damageAmount>
+        <armorPenetration>2.0</armorPenetration>
+
+        <damageDef>Stab</damageDef>
+        <sourceWeaponDefName>ReginaCustom</sourceWeaponDefName>
+      </li>
+    </comps>
+
+  </HediffDef>
+
+</Defs>

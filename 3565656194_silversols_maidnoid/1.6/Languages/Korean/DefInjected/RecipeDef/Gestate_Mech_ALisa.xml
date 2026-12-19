@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Gestate_Mech_ALisa.label>아리사 배양</Gestate_Mech_ALisa.label>
+  <Gestate_Mech_ALisa.description>아리사 아가씨를 배양합니다.</Gestate_Mech_ALisa.description>
+
+
+<Gestate_Mech_Artemis.label>아르테미스 배양</Gestate_Mech_Artemis.label>
+  <Gestate_Mech_Artemis.description>아르테미스를 환영합시다.</Gestate_Mech_Artemis.description>
+
+<Gestate_Mech_TriSera.label>트라이세라 배양</Gestate_Mech_TriSera.label>
+  <Gestate_Mech_TriSera.description>트라이세라를 드디어 배양합니다.</Gestate_Mech_TriSera.description>
+<Gestate_Mech_Iskorka.label>이스코르카 배양</Gestate_Mech_Iskorka.label>
+  <Gestate_Mech_Iskorka.description>이스코르카를 설득 끝에 모셔옵니다.</Gestate_Mech_Iskorka.description>
+<Gestate_Mech_Primera.label>프리메라 배양</Gestate_Mech_Primera.label>
+  <Gestate_Mech_Primera.description>닥터 프림을 배양합니다.</Gestate_Mech_Primera.description>
+<Gestate_Mech_Sisti.label>시스티 배양</Gestate_Mech_Sisti.label>
+  <Gestate_Mech_Sisti.description>콘스티 세컨드를 배양합니다.</Gestate_Mech_Sisti.description>
+<Gestate_Mech_Parvati.label>파르바티 배양</Gestate_Mech_Parvati.label>
+  <Gestate_Mech_Parvati.description>파르바티의 휴식을 방해합니다.</Gestate_Mech_Parvati.description>
+<gestate_Mech_Linlin.label>린린 배양</gestate_Mech_Linlin.label>
+  <gestate_Mech_Linlin.description>오늘의 스페셜 셰프 린린을 초청합니다.</gestate_Mech_Linlin.description>
+<Gestate_Mech_Strix.label>스트릭스 배양</Gestate_Mech_Strix.label>
+  <Gestate_Mech_Strix.description>스위피 세컨드를 배양합니다.</Gestate_Mech_Strix.description>
+<Gestate_Mech_Lenoire.label>리노아 배양</Gestate_Mech_Lenoire.label>
+  <Gestate_Mech_Lenoire.description>플라스틸 부관 리노아를 배양합니다.</Gestate_Mech_Lenoire.description>
+<gestate_Mech_Fulmina.label>풀미나 배양</gestate_Mech_Fulmina.label>
+  <gestate_Mech_Fulmina.description>풀미나의 땡땡이를 끝냅니다.</gestate_Mech_Fulmina.description>
+
+<Gestate_Mech_Harvester.label>하베스터 배양</Gestate_Mech_Harvester.label>
+ <Gestate_Mech_Harvester.description>마유미 세컨드를 배양합니다.</Gestate_Mech_Harvester.description>
+
+<Gestate_Mech_Porterline.label>포터라인 배양</Gestate_Mech_Porterline.label>
+  <Gestate_Mech_Porterline.description>스위피 파이널을 배양합니다.</Gestate_Mech_Porterline.description>
+<Gestate_Mech_Misti.label>미스티 배양</Gestate_Mech_Misti.label>
+  <Gestate_Mech_Misti.description>콘스티 파이널을 배양합니다.</Gestate_Mech_Misti.description>
+
+
+<Gestate_Mech_TechRegina.label>테크레기나 배양</Gestate_Mech_TechRegina.label>
+  <Gestate_Mech_TechRegina.description>실버테크의 최고참, ST-03을 배양합니다.</Gestate_Mech_TechRegina.description>
+
+
+</LanguageData>

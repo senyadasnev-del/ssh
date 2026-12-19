@@ -1,0 +1,76 @@
+<Defs>
+  <AbilityDef>
+    <defName>Ability_Lenoirebuff1</defName>
+    <label>Computation Offloading</label>
+    <description>Assists with computation by linking to the Overseer’s Mechlink. The terminal must be directly connected once for the initial link.</description>
+    <iconPath>Things/Pawn/Mechanoid/Lenoire/Lenoire_west</iconPath>
+<cooldownTicksRange>30000~30000</cooldownTicksRange>
+<jobDef>CastAbilityOnThingMelee</jobDef>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <hotKey>MaidgoE</hotKey>
+<comps>
+<li Class="CompProperties_AbilityGiveHediff">
+<compClass>CompAbilityEffect_GiveHediff</compClass>
+<hediffDef>LenoireMechBoost</hediffDef>
+<applicableToMechs>False</applicableToMechs>
+</li>
+</comps> 
+  <warmupSound>PsycastCastLoop</warmupSound>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <drawAimPie>false</drawAimPie>
+      <warmupTime>0.5</warmupTime>
+      <range>25</range>
+  <requireLineOfSight>false</requireLineOfSight>
+   <targetParams>
+      <canTargetPawns>true</canTargetPawns>
+      <canTargetSelf>false</canTargetSelf>
+      <canTargetMechs>false</canTargetMechs>
+      <onlyTargetColonists>true</onlyTargetColonists>
+    </targetParams>
+    </verbProperties>
+  </AbilityDef>
+
+ <AbilityDef>
+  <defName>Ability_Lenoirebuff2</defName>
+  <label>Hemostatic Injection</label>
+  <description>Injection to a target ally. Temporarily stops bleeding, slightly dulls pain, and sharpens consciousness.</description>
+  <iconPath>UI/Abilities/LNinject</iconPath>
+
+  <cooldownTicksRange>22500~22500</cooldownTicksRange>
+  <jobDef>CastAbilityOnThingMelee</jobDef>
+ <statBases>
+    <Ability_Duration>125</Ability_Duration>
+  </statBases>
+  <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+  <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+  <hotKey>MaidgoV</hotKey>
+
+ <comps>
+<li Class="CompProperties_AbilityGiveHediff">
+<compClass>CompAbilityEffect_GiveHediff</compClass>
+<hediffDef>Hediff_RapidHealingBoost</hediffDef>
+<applicableToMechs>False</applicableToMechs>
+</li>
+</comps> 
+
+
+  <warmupSound>PsycastCastLoop</warmupSound>
+
+  <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <drawAimPie>false</drawAimPie>
+      <range>25</range>
+  <requireLineOfSight>false</requireLineOfSight>
+   <targetParams>
+      <canTargetPawns>true</canTargetPawns>
+      <canTargetSelf>false</canTargetSelf>
+      <canTargetMechs>false</canTargetMechs>
+      <onlyTargetColonists>true</onlyTargetColonists>
+    </targetParams>
+    </verbProperties>
+
+</AbilityDef>
+
+</Defs>

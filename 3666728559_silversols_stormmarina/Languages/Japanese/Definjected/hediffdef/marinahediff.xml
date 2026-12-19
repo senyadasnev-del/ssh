@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ST05connect.label>接続 : STー05</ST05connect.label>
+  <ST05connect.description>軌道上の開拓船、ST-05ストームマリナと演算回路が同期された状態です。 \n同時に1人のメイドにのみ維持されます。</ST05connect.description>
+  <ST05connect.stages.0.label>同期化</ST05connect.stages.0.label>
+  <SeirenCircuit.label>回路接続 : 重力浮揚船</SeirenCircuit.label>
+  <SeirenCircuit.description>回路を重力駆動機に直接接続した状態です。メカ二ターにかかる負担を軽減します。 \n同時に1人のメイドにのみ維持されます。</SeirenCircuit.description>
+ <SeirenCircuit.stages.0.label>同期化</SeirenCircuit.stages.0.label>
+ <Gravboost.label>重力場加速</Gravboost.label>
+  <Gravboost.description>活性化された重力浮揚船フィールド内部で機動性と近接戦闘能力が大幅に強化されます。</Gravboost.description>
+  <Gravboostlower.label>下位重力場加速</Gravboostlower.label>
+  <Gravboostlower.description>活性化された重力浮揚船フィールド内部で機動性が強化されます。</Gravboostlower.description>
+</LanguageData>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Shurike</defName>
+    <label>Shurike</label>
+    <description>Shurike—flight-capable maid specialized in solo mining ops. can range outside the outpost solo and RTB, but she’s not a hauler, so each run’s payload is limited.</description>
+    <statBases>
+      <Mass>62</Mass>
+      <MoveSpeed>4.2</MoveSpeed>       
+<ArmorRating_Blunt>0.22</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.45</ArmorRating_Sharp>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">1</BandwidthCost>
+    </statBases>
+
+    <race>
+      <baseBodySize>1.4</baseBodySize>
+      <baseHealthScale>0.8</baseHealthScale>
+<mechEnabledWorkTypes>
+<li>Mining</li>
+<li>Firefighter</li>
+</mechEnabledWorkTypes>
+    </race>
+<comps>
+  <li Class="Azurtrail.CompProperties_FlyReturnPayload">
+    <clearAfterUse>true</clearAfterUse>
+  </li>
+</comps>
+  </ThingDef>
+
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Shurike</defName>
+    <label>Shurike</label>
+    <race>Mech_Shurike</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>30</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Shurike/Shurike</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.6</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+ <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Shurike/Shurike</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.6</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+
+          </lifeStages>
+<abilities>
+  <li>Shurike_miningP</li>
+<li>Shurike_miningU</li>
+</abilities>
+   </PawnKindDef>
+</Defs>

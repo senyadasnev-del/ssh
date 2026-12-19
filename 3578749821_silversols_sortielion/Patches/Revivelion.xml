@@ -1,0 +1,25 @@
+<Patch>
+<Operation Class="PatchOperationAdd">
+<xpath>Defs/RecipeDef[defName="ResurrectLightMech"]/fixedIngredientFilter/thingDefs</xpath>
+<value>
+<li>Corpse_Mech_LionSpawn</li>
+</value>
+</Operation>
+
+
+<Operation Class="PatchOperationAdd">
+  <xpath>Defs/RecipeDef[defName="ResurrectMediumMech"]/fixedIngredientFilter/thingDefs</xpath>
+  <value>
+    <li>Corpse_Mech_Sortie</li>
+    <li>Corpse_Mech_Lionetta</li>
+    <li>Corpse_Mech_SortieBuster</li>
+    <li>Corpse_Maid_Arondight</li>
+  </value>
+</Operation>
+<Operation Class="PatchOperationAdd">
+<xpath>Defs/RecipeDef[defName="ResurrectHeavyMech"]/fixedIngredientFilter/thingDefs</xpath>
+<value>
+<li>Corpse_Mech_Thirtyfox</li>
+</value>
+</Operation>
+</Patch>

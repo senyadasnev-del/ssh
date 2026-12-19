@@ -1,0 +1,219 @@
+<Defs>
+<RecipeDef ParentName="MediumMechanoidRecipe">
+    <defName>Gestate_Mech_Vivian</defName>
+    <label>Gestate Steelvivian</label>
+    <description>Gestate a clone of Steelvivian, SilverTech’s Vice President.</description>
+<recipeUsers Inherit="False">
+  <li>LargeMechGestator</li>
+</recipeUsers>
+    <ingredients Inherit="False">
+          <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>160</count>
+      </li>
+ <li>
+        <filter><thingDefs><li>Cloth</li></thingDefs></filter>
+        <count>150</count>
+      </li>
+
+     <li>
+        <filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Subcorevivian</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <Mech_Steelvivian>1</Mech_Steelvivian>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>Mech_Steelvivian</ThingDef>
+    </descriptionHyperlinks>
+<gestationCycles>6</gestationCycles>
+<researchPrerequisite>HighMechtech</researchPrerequisite>
+  </RecipeDef>
+
+<RecipeDef ParentName="MediumMechanoidRecipe">
+    <defName>Gestate_Mech_Aurora</defName>
+    <label>Gestate Aurora</label>
+    <description>Gestate 'Project kingmaker'-Aurora.</description>
+<recipeUsers Inherit="False">
+  <li>LargeMechGestator</li>
+</recipeUsers>
+    <ingredients Inherit="False">
+          <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>75</count>
+      </li>
+ <li>
+        <filter><thingDefs><li>Jade</li></thingDefs></filter>
+        <count>150</count>
+      </li>
+
+     <li>
+        <filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreHigh</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <Mech_Aurora>1</Mech_Aurora>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>Mech_Aurora</ThingDef>
+    </descriptionHyperlinks>
+<gestationCycles>4</gestationCycles>
+<researchPrerequisite>UltraMechtech</researchPrerequisite>
+  </RecipeDef>
+
+
+
+<RecipeDef ParentName="LightMechanoidRecipe">
+<defName>Vivianspawn</defName>
+<label>gestate Vivianspawn</label>
+<description>Gestate a Vivianspawn.</description>
+<recipeUsers Inherit="False">
+<li>MechGestator</li>
+</recipeUsers>
+<products>
+<Mech_Vivianspawn>1</Mech_Vivianspawn>
+</products>
+<ingredients Inherit="False">
+<li>
+<filter>
+<thingDefs>
+<li>Steel</li>
+</thingDefs>
+</filter>
+<count>150</count>
+</li>
+<li>
+<filter>
+<thingDefs>
+<li>SubcoreRegular</li>
+</thingDefs>
+</filter>
+<count>1</count>
+</li>
+</ingredients>
+<descriptionHyperlinks>
+<ThingDef>Mech_Vivianspawn</ThingDef>
+</descriptionHyperlinks>
+<researchPrerequisite>StandardMechtech</researchPrerequisite>
+</RecipeDef>
+
+
+
+<RecipeDef ParentName="LightMechanoidRecipe">
+<defName>Gestate_Grace</defName>
+<label>gestate Grace Ridge</label>
+<description>Gestate sleepy cutie genius Grace ridge.</description>
+<recipeUsers Inherit="False">
+<li>MechGestator</li>
+</recipeUsers>
+<products>
+<Mech_Grace>1</Mech_Grace>
+</products>
+<ingredients Inherit="False">
+<li>
+<filter>
+<thingDefs>
+<li>Steel</li>
+</thingDefs>
+</filter>
+<count>150</count>
+</li>
+<li>
+<filter>
+<thingDefs>
+<li>Gold</li>
+</thingDefs>
+</filter>
+<count>1</count>
+</li>
+<li>
+<filter>
+<thingDefs>
+<li>ComponentSpacer</li>
+</thingDefs>
+</filter>
+<count>1</count>
+</li>
+<li>
+<filter>
+<thingDefs>
+<li>SubcoreRegular</li>
+</thingDefs>
+</filter>
+<count>1</count>
+</li>
+</ingredients>
+<descriptionHyperlinks>
+<ThingDef>Mech_Grace</ThingDef>
+</descriptionHyperlinks>
+<researchPrerequisite>StandardMechtech</researchPrerequisite>
+</RecipeDef>
+
+
+<RecipeDef ParentName="HeavyMechanoidRecipe">
+<defName>Gestate_Mech_CChariot</defName>
+<label>Gestate Cinder Chariot</label>
+<description>Gestates Heavy class Security maid 'Cinder Chariot'.</description>
+<recipeUsers Inherit="False">
+<li>LargeMechGestator</li>
+</recipeUsers>
+<gestationCycles>5</gestationCycles>
+  <researchPrerequisites>
+    <li>HighMechtech</li>
+  </researchPrerequisites>
+<ingredients Inherit="False">
+<li>
+<filter>
+<thingDefs>
+<li>Steel</li>
+</thingDefs>
+</filter>
+<count>450</count>
+</li>
+<li>
+<filter>
+<thingDefs>
+<li>Plasteel</li>
+</thingDefs>
+</filter>
+<count>30</count>
+</li>
+<li>
+<filter>
+<thingDefs>
+<li>PowerfocusChip</li>
+</thingDefs>
+</filter>
+<count>1</count>
+</li>
+<li>
+<filter>
+<thingDefs>
+<li>SubcoreHigh</li>
+</thingDefs>
+</filter>
+<count>1</count>
+</li>
+</ingredients>
+<products>
+<Mech_CChariot>1</Mech_CChariot>
+</products>
+<descriptionHyperlinks>
+<ThingDef>Mech_CChariot</ThingDef>
+</descriptionHyperlinks>
+</RecipeDef>
+
+
+
+
+</Defs>

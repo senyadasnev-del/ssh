@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Ability_Viviancharge.label>전력 충전</Ability_Viviancharge.label>
+  <Ability_Viviancharge.description>메카노이드 에너지를 전송합니다. 주변의 충전가능한 메카노이드를 찾아 자동으로 시전합니다.</Ability_Viviancharge.description>
+  <Ability_Viviantune.label>비비안 튜닝</Ability_Viviantune.label>
+  <Ability_Viviantune.description>대상 메카노이드를 비비안이 직접 튜닝합니다. 전력 효율을 희생해 각종 보너스를 얻습니다. 튜닝 직후 잠시동안 메카노이드가 강제로 정지됩니다.\n튜닝된 대상이 비비안과 다른 지역으로 이동할 경우 튜닝이 해제될 수 있습니다.</Ability_Viviantune.description>
+  <Ability_Gracetune.label>원 포 원</Ability_Gracetune.label>
+  <Ability_Gracetune.description>대상 메카노이드를 튜닝합니다. 대역폭 비용이 정확히 1 일때만 사용할 수 있습니다. 대상의 대역폭을 1 감소시키고, 이동속도와 작업속도를 대폭 개선시킵니다. \n그레이스가 통제관과 연결되어있지 않으면 수 일 내로 해제됩니다.\n\n* ! ! 사용 시 그레이스가 재장전을 위해 고급 부품을 소모하므로 신중히 결정하시기 바랍니다! ! ! *</Ability_Gracetune.description>
+
+
+  <SV_GRtwo.label>소방거품 수류탄</SV_GRtwo.label>
+  <SV_GRtwo.description>소방 거품 수류탄을 투척합니다. 피해는 주지 않지만 화재 진압에 매우 효과적입니다.</SV_GRtwo.description>
+
+  <SV_GRone.label>신더블룸 수류탄</SV_GRone.label>
+  <SV_GRone.description>즉시 기폭하는 수류탄을 투척합니다. 아군 오폭에 주의하십시오.</SV_GRone.description>
+
+
+
+
+</LanguageData>

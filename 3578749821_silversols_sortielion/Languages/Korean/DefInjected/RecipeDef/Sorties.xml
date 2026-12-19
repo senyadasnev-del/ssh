@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- RecipeDef: Consti -->
+  <gestate_Mech_LionSpawn.label>댄디라이언 배양</gestate_Mech_LionSpawn.label>
+  <gestate_Mech_LionSpawn.description>댄디뭐시기를 배양합니다.</gestate_Mech_LionSpawn.description>
+  <gestate_Mech_LionSpawn.jobString>댄디어쩌고를 배양하는 중…</gestate_Mech_LionSpawn.jobString>
+  <Gestate_Mech_Sortie.jobString>솔티를 배양하는 중…</Gestate_Mech_Sortie.jobString>
+<Gestate_Mech_Lionetta.label>라이오네타 배양</Gestate_Mech_Lionetta.label>
+  <Gestate_Mech_Lionetta.description>라이오네타를 납치합니다.</Gestate_Mech_Lionetta.description>
+  <Gestate_Mech_Lionetta.jobString>라이오네타를 슬쩍해오는 중…</Gestate_Mech_Lionetta.jobString>
+
+
+ <Gestate_Mech_Sortie.label>솔티라이언 배양</Gestate_Mech_Sortie.label>
+  <Gestate_Mech_Sortie.description>솔티라이언을 배양합니다. 전투력에 비해 설계 자체는 그리 복잡하지 않습니다.</Gestate_Mech_Sortie.description>
+
+  <Gestate_Mech_SortieBuster.label>솔티라이언/버스터 배양</Gestate_Mech_SortieBuster.label>
+  <Gestate_Mech_SortieBuster.description>솔티라이언 버스터 모델을 배양합니다. 그녀의 자랑스러운 전성기이자, 감추고 싶은 졸업 사진입니다.</Gestate_Mech_SortieBuster.description>
+
+  <Gestate_Mech_Thirtyfox.label>서티폭스 배양</Gestate_Mech_Thirtyfox.label>
+  <Gestate_Mech_Thirtyfox.description>메이드 헤비암즈 서티폭스를 배양합니다.</Gestate_Mech_Thirtyfox.description>
+
+</LanguageData>

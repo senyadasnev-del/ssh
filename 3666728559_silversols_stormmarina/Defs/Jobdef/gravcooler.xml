@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+<JobDef>
+  <defName>Stormmarina_ReduceGravCooldownAtEngine</defName>
+  <driverClass>StormMarina.JobDriver_ReduceGravCooldownAtEngine</driverClass>
+  <reportString>Tuning GravEngine.</reportString>
+  <casualInterruptible>true</casualInterruptible>
+  <playerInterruptible>true</playerInterruptible>
+  <alwaysShowWeapon>false</alwaysShowWeapon>
+  <collideWithPawns>true</collideWithPawns>
+</JobDef>
+
+
+</Defs>

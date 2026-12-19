@@ -1,0 +1,41 @@
+<Defs>
+<AbilityDef>
+  <defName>Ability_TechReginaPowerloader</defName>
+  <label>Regina Powerloader</label>
+  <description>After pinning the target down with sheer force, it lifts them up and dismantles them on the spot. Targets with exceptional strength may be able to break free.</description>
+  <iconPath>Things/Pawn/Mechanoid/TechRegina/TechRegina_east</iconPath>
+  <cooldownTicksRange>480~480</cooldownTicksRange>
+  <jobDef>CastAbilityOnThingMelee</jobDef>
+  <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+  <disableGizmoWhileUndrafted>true</disableGizmoWhileUndrafted>
+  <hostile>true</hostile>
+ <comps>
+<li Class="Techi.CompProperties_AbilityEffectTechReginaLift">
+  <suppressHediffDefName>Hediff_ReginaPowerload</suppressHediffDefName>
+  <carryJobDefName>CarryDownedPawnDrafted</carryJobDefName>
+</li>
+
+</comps>
+
+
+
+  <warmupSound>PsycastCastLoop</warmupSound>
+  <verbProperties>
+    <verbClass>Verb_CastAbility</verbClass>
+    <drawAimPie>false</drawAimPie>
+    <warmupTime>1.5</warmupTime>
+    <range>25</range>
+    <requireLineOfSight>false</requireLineOfSight>
+    <targetParams>
+      <canTargetPawns>true</canTargetPawns>
+      <canTargetSelf>false</canTargetSelf>
+
+      <canTargetHumans>true</canTargetHumans>
+      <canTargetAnimals>true</canTargetAnimals>
+      <canTargetMechs>true</canTargetMechs>
+      <canTargetBuildings>false</canTargetBuildings>
+    </targetParams>
+  </verbProperties>
+<hotKey>MaidgoE</hotKey>
+</AbilityDef>
+</Defs>

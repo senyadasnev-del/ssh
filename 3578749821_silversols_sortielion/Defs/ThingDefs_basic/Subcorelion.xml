@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="SubcoreBase">
+    <defName>Subcorelion</defName>
+    <label>Lionheart subcore</label>
+    <description>This is a sub-core authorized to connect with the main body of ST-01 Sortielion.\nSoltie suffered a crushingly brutal defeat in a wager with the vice president—so awful it was hard to watch—and to repay the massive debt it left her with, she had to sell off her pride and subcore for a cheap price. Most of them were later recovered, but a Lionheart core that slipped into a remote backwater planet is likely still lying dormant somewhere even now.</description>
+
+    <graphicData>
+      <texPath>Things/Item/Subcorelion</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+
+
+ <stackLimit>5</stackLimit>
+<statBases>
+   <MarketValue>1080</MarketValue>
+     <MaxHitPoints>240</MaxHitPoints>
+<Flammability>0</Flammability>
+<DeteriorationRate>20</DeteriorationRate>
+</statBases>
+<thingSetMakerTags>
+<li>RewardStandardCore</li>
+</thingSetMakerTags>
+<allowedArchonexusCount>1</allowedArchonexusCount>
+<tradeTags>
+  <li>ExoticMisc</li>
+</tradeTags>
+
+  </ThingDef>
+
+
+</Defs>

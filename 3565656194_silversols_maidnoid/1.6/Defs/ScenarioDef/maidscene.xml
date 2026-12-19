@@ -1,0 +1,110 @@
+<Defs>
+<ScenarioDef ParentName="ScenarioBase">
+<defName>MaidScene</defName>
+<label>my Favorite maid</label>
+<description>You’re a mid-level manager, the kind you see everywhere in interstellar trading companies. A woman dressed like something between a witch and a maid, offering zero explanation, practically stuffs you into a small pod… no, “escorts” you. That pod, packed tight with you and tiny maid robots, is soon dropped onto a remote planet. Now, whether for the company’s profits or your own personal dreams, you’ll have to carve out a life here and build many things on this new land.</description>
+<scenario>
+<summary>One mechanitor and a few servant maids.</summary>
+<parts>
+<!--  Game start dialog  -->
+<!--  Config pages  -->
+<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+<def>ConfigurePawnsKindDefs</def>
+<pawnChoiceCount>8</pawnChoiceCount>
+<leftBehindPawnKind>Mechanitor</leftBehindPawnKind>
+<kindCounts>
+<li>
+<kindDef>Mechanitor</kindDef>
+<count>1</count>
+<requiredAtStart>true</requiredAtStart>
+</li>
+</kindCounts>
+</li>
+<!--  Player starting stuff spawn method -->
+<li Class="ScenPart_PlayerPawnsArriveMethod">
+<def>PlayerPawnsArriveMethod</def>
+<visible>false</visible>
+<method>DropPods</method>
+</li>
+<!--  Starting research  -->
+<li Class="ScenPart_StartingResearch">
+<def>StartingResearch</def>
+<project>MicroelectronicsBasics</project>
+</li>
+<li Class="ScenPart_StartingResearch">
+<def>StartingResearch</def>
+<project>BasicMechtech</project>
+</li>
+<li Class="ScenPart_StartingResearch">
+<def>StartingResearch</def>
+<project>Batteries</project>
+</li>
+<!--  Starting mechs  -->
+<li Class="ScenPart_StartingMech">
+<def>StartingMech</def>
+<mechKind>Mech_Consti</mechKind>
+<overseenByPlayerPawnChance>1</overseenByPlayerPawnChance>
+</li>
+<li Class="ScenPart_StartingMech">
+<def>StartingMech</def>
+<mechKind>Mech_Sweepy</mechKind>
+<overseenByPlayerPawnChance>1</overseenByPlayerPawnChance>
+</li>
+<li Class="ScenPart_StartingMech">
+<def>StartingMech</def>
+<mechKind>Mech_Mayumi</mechKind>
+<overseenByPlayerPawnChance>1</overseenByPlayerPawnChance>
+</li>
+<li Class="ScenPart_StartingMech">
+<def>StartingMech</def>
+<mechKind>Mech_Tiki</mechKind>
+<overseenByPlayerPawnChance>1</overseenByPlayerPawnChance>
+</li>
+<!--  Player starting things  -->
+<li Class="ScenPart_StartingThing_Defined">
+<def>StartingThing_Defined</def>
+<thingDef>Silver</thingDef>
+<count>1500</count>
+</li>
+<li Class="ScenPart_StartingThing_Defined">
+<def>StartingThing_Defined</def>
+<thingDef>MealSurvivalPack</thingDef>
+<count>60</count>
+</li>
+<li Class="ScenPart_StartingThing_Defined">
+<def>StartingThing_Defined</def>
+<thingDef>MedicineIndustrial</thingDef>
+<count>10</count>
+</li>
+<li Class="ScenPart_StartingThing_Defined">
+<def>StartingThing_Defined</def>
+<thingDef>ComponentIndustrial</thingDef>
+<count>55</count>
+</li>
+<li Class="ScenPart_StartingThing_Defined">
+<def>StartingThing_Defined</def>
+<thingDef>Steel</thingDef>
+<count>750</count>
+</li>
+<li Class="ScenPart_StartingThing_Defined">
+<def>StartingThing_Defined</def>
+<thingDef>Plasteel</thingDef>
+<count>150</count>
+</li>
+<li Class="ScenPart_StartingThing_Defined">
+<def>StartingThing_Defined</def>
+<thingDef>SubcoreBasic</thingDef>
+<count>3</count>
+</li>
+<li Class="ScenPart_StartingThing_Defined">
+<def>StartingThing_Defined</def>
+<thingDef>Vivian_Custom</thingDef>
+<count>1</count>
+</li>
+<li Class="ScenPart_DisableMapGen">
+<def>DisableExostriderRemains</def>
+</li>
+</parts>
+</scenario>
+</ScenarioDef>
+</Defs>

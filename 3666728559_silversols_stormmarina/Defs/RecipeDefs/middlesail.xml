@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+ <RecipeDef ParentName="MediumMechanoidRecipe">
+    <defName>Gestate_Mech_Marina</defName>
+    <label>Gestate Stormmarina</label>
+    <description>Gestate Stormmarina. Average combat power but possess a wide variety of skills.</description>
+<recipeUsers Inherit="False">
+  <li>LargeMechGestator</li>
+</recipeUsers>
+    <ingredients Inherit="False">
+          <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>150</count>
+      </li>
+ <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>150</count>
+      </li>
+   <li>
+<filter>
+<thingDefs>
+<li>GravlitePanel</li>
+</thingDefs>
+</filter>
+<count>25</count>
+</li>
+     <li>
+        <filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreMarina</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <Mech_Marina>1</Mech_Marina>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>Mech_Marina</ThingDef>
+    </descriptionHyperlinks>
+<gestationCycles>5</gestationCycles>
+  </RecipeDef>
+
+ <RecipeDef ParentName="MediumMechanoidRecipe">
+    <defName>Gestate_Mech_Phanti</defName>
+    <label>Gestate Phantomsail</label>
+    <description>Gestate Phantomsail. Phantomsail’s main body stays right next to Marina, so it uses the StormMarine Subcore for the connection.</description>
+<recipeUsers Inherit="False">
+  <li>LargeMechGestator</li>
+</recipeUsers>
+    <ingredients Inherit="False">
+          <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>150</count>
+      </li>
+ <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>150</count>
+      </li>
+   <li>
+<filter>
+<thingDefs>
+<li>GravlitePanel</li>
+</thingDefs>
+</filter>
+<count>25</count>
+</li>
+     <li>
+        <filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreMarina</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <Mech_Phantomsail>1</Mech_Phantomsail>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>Mech_Phantomsail</ThingDef>
+    </descriptionHyperlinks>
+<gestationCycles>5</gestationCycles>
+  </RecipeDef>
+
+
+<RecipeDef ParentName="HeavyMechanoidRecipe">
+    <defName>Gestate_Mech_Seiren</defName>
+    <label>gestate Seiren</label>
+    <description>Gestate the custom Heavy mechanoid Seiren.</description>
+<recipeUsers Inherit="False">
+  <li>LargeMechGestator</li>
+</recipeUsers>
+    <ingredients Inherit="False">
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>150</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>75</count>
+      </li>
+   <li>
+<filter>
+<thingDefs>
+<li>GravlitePanel</li>
+</thingDefs>
+</filter>
+<count>15</count>
+</li>
+      <li>
+        <filter><thingDefs><li>SubcoreRegular</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <Mech_Seiren>1</Mech_Seiren>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>Mech_Seiren</ThingDef>
+    </descriptionHyperlinks>
+<gestationCycles>4</gestationCycles>
+<researchPrerequisites>
+<li>HighMechtech</li>
+</researchPrerequisites>
+  </RecipeDef>
+
+</Defs>

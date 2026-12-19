@@ -1,0 +1,14 @@
+<Defs>
+  <HediffDef>
+    <defName>Ravenchecker</defName>
+    <label>check shooting</label>
+    <description>todo</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+
+    <comps>
+      <li Class="Azurtrail.HediffCompProperties_ShootPunish" />
+    </comps>
+  </HediffDef>
+</Defs>

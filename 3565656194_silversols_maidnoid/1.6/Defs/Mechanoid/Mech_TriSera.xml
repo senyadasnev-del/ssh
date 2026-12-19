@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  
+  <ThingDef Name="Mech_TriSera" ParentName="SuperHeavyMechanoid">
+    <defName>Mech_TriSera</defName>
+    <label>TriSera</label>
+    <description>TriSera, an Ultraheavy-class Maidnoid lady specialized in holding the line and projecting firepower in place of having no work modules. Equipped with a container housing micro mechanoids and three miniguns, she takes on a central role in combat.\n\nDon't talk about her Weight. have risk of accidental fire.</description>
+    <statBases>
+      <MoveSpeed>3</MoveSpeed>
+      <EMPResistance>0.8</EMPResistance>       
+      <BandwidthCost>5</BandwidthCost>
+<ArmorRating_Blunt>0.68</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.43</ArmorRating_Sharp>
+    </statBases>
+    <race>
+      <body>Lancer</body>
+      <baseBodySize>3.1</baseBodySize>
+      <lifeStageAges>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Warqueen_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Warqueen_Death</soundDeath>
+          <soundCall>Pawn_Mech_Warqueen_Call</soundCall>
+        </li>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_Warqueen_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Warqueen_Death</soundDeath>
+          <soundCall>Pawn_Mech_Warqueen_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <baseHealthScale>3.6</baseHealthScale>
+          </race>
+    <tools>
+      <li>
+        <label>head</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>4</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+        <chanceFactor>0.2</chanceFactor>
+      </li>
+    </tools>
+    <comps>
+      <li Class="CompProperties_MechCarrier">
+        <spawnPawnKind>Mech_ShieldUrchin</spawnPawnKind>
+        <fixedIngredient>Steel</fixedIngredient>
+        <costPerPawn>25</costPerPawn>
+        <startingIngredientCount>450</startingIngredientCount>
+        <maxIngredientCount>450</maxIngredientCount>
+        <spawnEffecter>WarqueenWarUrchinsSpawned</spawnEffecter>
+        <spawnedMechEffecter>WarUrchinSpawned</spawnedMechEffecter>
+        <attachSpawnedEffecter>true</attachSpawnedEffecter>
+        <attachSpawnedMechEffecter>true</attachSpawnedMechEffecter>
+      </li>
+ 
+<!--turret one-->
+<li Class="CompProperties_TurretGun">
+        <turretDef>Gun_TriSeraturret</turretDef>
+        <angleOffset>-90</angleOffset>
+        <autoAttack>false</autoAttack>
+        <renderNodeProperties>
+          <li>
+            <nodeClass>PawnRenderNode_TurretGun</nodeClass>
+            <workerClass>PawnRenderNodeWorker_TurretGun</workerClass>
+            <overrideMeshSize>(2, 2)</overrideMeshSize>
+            <parentTagDef>Body</parentTagDef>
+            <baseLayer>20</baseLayer>
+            <pawnType>Any</pawnType>
+            <drawData> 
+                  <dataEast>
+                        <offset>(-0.7,0.1,0.1)</offset>
+                  </dataEast>
+                  <dataSouth>
+                        <offset>(0.7,0.1,0.2)</offset>
+                  </dataSouth>
+                  <dataWest> 
+                         <offset>(0.7,0.1,0.15)</offset>
+                       <rotationOffset>180</rotationOffset>                               
+                  </dataWest>
+                  <dataNorth>
+                        <offset>(-0.6,-0.1,0.2)</offset>
+                  </dataNorth>
+            </drawData>
+          </li>
+        </renderNodeProperties>
+      </li>   
+             </comps>
+  </ThingDef>
+
+  <PawnKindDef Name="MechTriSeraKind" ParentName="HeavyMechanoidKind">
+    <defName>Mech_TriSera</defName>
+    <label>TriSera</label>
+    <race>Mech_TriSera</race>
+<defaultFactionType>PlayerColony</defaultFactionType>
+    <combatPower>480</combatPower>
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/TriSera/TriSera</texPath>
+           <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3.2</drawSize>
+          <shadowData>
+            <volume>(0.7, 0.8, 0.7)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/TriSera/TriSera</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3.2</drawSize>
+          <shadowData>
+            <volume>(0.7, 0.8, 0.7)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>    
+
+<abilities>
+<li>Ability_TriSera_boost</li>
+</abilities>
+   <weaponTags Inherit="False">
+ <li>TriSeraGun</li>
+</weaponTags>
+    <controlGroupPortraitZoom>0.8</controlGroupPortraitZoom>  
+  </PawnKindDef>
+
+
+  <ThingDef ParentName="LightMechanoid">
+      <defName>Mech_ShieldUrchin</defName>
+      <label>Shield Urchin</label>
+      <description>A small, deployable combat mechanoid usually manufactured inside an ultra-heavy maiden. Shield urchins are expendable fighters designed to field-line defense. They are mounted with a Sheild and have a non-rechargeable power source.</description>
+      <statBases>
+  <MoveSpeed>4.55</MoveSpeed>
+  <ArmorRating_Sharp>0.44</ArmorRating_Sharp>
+  <ArmorRating_Blunt>0.57</ArmorRating_Blunt>
+      </statBases>
+      <race>
+        <deathAction Class="DeathActionProperties_Vanish">
+          <workerClass>DeathActionWorker_Vanish</workerClass>
+          <filth>Filth_MachineBits</filth>
+          <filthCountRange>1~2</filthCountRange>
+        </deathAction>
+        <lifeStageAges>
+          <li>
+            <def>MechanoidFullyFormed</def>
+            <minAge>0</minAge>
+            <soundWounded>Pawn_Mech_WarUrchin_Wounded</soundWounded>
+            <soundDeath>Pawn_Mech_WarUrchin_Death</soundDeath>
+            <soundCall>Pawn_Mech_WarUrchin_Call</soundCall>
+          </li>
+          <li>
+            <def>MechanoidFullyFormed</def>
+            <minAge>100</minAge>
+            <soundWounded>Pawn_Mech_WarUrchin_Wounded</soundWounded>
+            <soundDeath>Pawn_Mech_WarUrchin_Death</soundDeath>
+            <soundCall>Pawn_Mech_WarUrchin_Call</soundCall>
+          </li>
+        </lifeStageAges>
+        <thinkTreeConstant>WarUrchinConstant</thinkTreeConstant>
+        <baseHealthScale>1.6</baseHealthScale>
+      </race>
+      <comps Inherit="False">
+        <li Class="CompProperties_CanBeDormant" />
+        <li Class="CompProperties_WakeUpDormant">
+          <wakeUpOnDamage>true</wakeUpOnDamage>
+          <wakeUpCheckRadius>30</wakeUpCheckRadius>
+          <wakeUpSound>MechanoidsWakeUp</wakeUpSound>
+        </li>
+        <li Class="CompProperties_MechPowerCell">
+          <totalPowerTicks>15000</totalPowerTicks>
+        </li>
+ <li Class="proj.vivian.CompProperties_KillOwnerGizmo" />
+          </comps>
+    <killedLeavings>
+      <Steel>10</Steel>
+    </killedLeavings>
+    </ThingDef>
+    
+    <PawnKindDef ParentName="LightMechanoidKind">
+      <defName>Mech_ShieldUrchin</defName>
+      <label>Shield urchin</label>
+      <labelPlural>Shield urchins</labelPlural>
+      <race>Mech_ShieldUrchin</race>
+      <allowInMechClusters>false</allowInMechClusters>
+      <forceNoDeathNotification>true</forceNoDeathNotification>
+      <lifeStages>
+        <li>
+          <bodyGraphicData>
+            <texPath>Things/Pawn/Mechanoid/TriSera/SU</texPath>
+            <shaderType>CutoutComplex</shaderType>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>1.1</drawSize>
+            <shadowData>
+              <volume>(0.2, 0.3, 0.2)</volume>
+            </shadowData>
+          </bodyGraphicData>
+        </li>
+        <li>
+        <bodyGraphicData>
+            <texPath>Things/Pawn/Mechanoid/TriSera/SU</texPath>
+            <shaderType>CutoutComplex</shaderType>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>1.1</drawSize>
+            <shadowData>
+              <volume>(0.2, 0.3, 0.2)</volume>
+            </shadowData>
+          </bodyGraphicData>
+        </li>
+      </lifeStages>   
+
+   
+   <weaponTags Inherit="False"/>
+  <weaponMoney>9999~9999</weaponMoney>
+    </PawnKindDef>
+
+  
+
+
+</Defs>

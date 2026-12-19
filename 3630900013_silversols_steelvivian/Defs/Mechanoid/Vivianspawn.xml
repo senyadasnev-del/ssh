@@ -1,0 +1,65 @@
+<Defs>
+<ThingDef ParentName="LightMechanoid">
+<defName>Mech_Vivianspawn</defName>
+<label>Vivianspawn</label>
+<description>Vivianspawn is both one of the countless communication terminals that Steel Vivian can access at any time and a loyal labor unit that works in her stead. Capable of performing simple smithing tasks and possesses the ability to supply power to other mechanoids.\n\nMany swindlers have attempted to pry secrets about Vivian from this small, youthful-looking Spawn, but unfortunately for them.... everything spawn sees and hears is relayed to Vivian in real time. As such, making such reckless attempts is strongly discouraged.</description>
+<statBases>
+<Mass>47</Mass>
+<MoveSpeed>4.5</MoveSpeed>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">1</BandwidthCost>
+<WastepacksPerRecharge>0</WastepacksPerRecharge>
+<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.16</ArmorRating_Sharp>
+<WorkSpeedGlobal>1.2</WorkSpeedGlobal>
+</statBases>
+<race>
+<baseBodySize>1</baseBodySize>
+<baseHealthScale>1.4</baseHealthScale>
+<mechEnabledWorkTypes>
+<li>Smithing</li>
+</mechEnabledWorkTypes>
+<lifeStageAges>
+<li>
+<def>MechanoidFullyFormed</def>
+<minAge>0</minAge>
+</li>
+</lifeStageAges>
+<mechFixedSkillLevel>10</mechFixedSkillLevel>
+</race>
+ <comps>
+    <li Class="CompProperties_AutoVivianCharger">
+      <intervalTicks>600</intervalTicks>
+      <searchRadius>30</searchRadius>
+      <minCaster>15</minCaster>
+      <targetMax>88</targetMax>
+      <abilityDefName>Ability_Viviancharge</abilityDefName>
+    </li>
+<li Class="CompProperties_Autocharger" />
+  </comps>
+</ThingDef>
+
+<PawnKindDef ParentName="NonCombatLightMechanoidKind">
+<defName>Mech_Vivianspawn</defName>
+<label>Vivianspawn</label>
+<race>Mech_Vivianspawn</race>
+<defaultFactionType>PlayerColony</defaultFactionType>
+<allowInMechClusters>false</allowInMechClusters>
+<combatPower>10</combatPower>
+<lifeStages>
+<li>
+<bodyGraphicData>
+<texPath>Things/Pawn/Mechanoid/Vivianspawn/Vivianspawn</texPath>
+<shaderType>CutoutComplex</shaderType>
+<graphicClass>Graphic_Multi</graphicClass>
+<drawSize>1.5</drawSize>
+<shadowData>
+<volume>(0.4, 0.8, 0.4)</volume>
+</shadowData>
+</bodyGraphicData>
+</li>
+</lifeStages>
+<abilities>
+<li>Ability_Viviancharge</li>
+</abilities>
+</PawnKindDef>
+</Defs>

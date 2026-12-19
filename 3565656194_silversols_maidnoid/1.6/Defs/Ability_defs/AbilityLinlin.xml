@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef>
+    <defName>Ability_Linlinharpoon</defName>
+    <label>Hellfire Harpoon</label>
+    <iconPath>UI/Abilities/Linlinharpoon</iconPath>
+    <description>Firing the Hellfire Harpoon. Compared to previous models, it can be launched at a much faster speed, but its range is reduced, and it may overheat; consecutive firing can cause a system shutdown.</description>
+<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+    <cooldownTicksRange>0~0</cooldownTicksRange>
+    <targetRequired>true</targetRequired>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>4</warmupTime>
+      <range>21</range>   
+<soundCast>Shot_HellsphereCannonGun</soundCast>
+<soundCastTail>GunTail_Heavy</soundCastTail>
+      <minRange>4.5</minRange>
+      <targetParams>
+      <canTargetLocations>true</canTargetLocations>
+<canTargetPawns>false</canTargetPawns>
+      </targetParams>
+
+<aimingLineMote>Mote_HellsphereCannon_Aim</aimingLineMote>
+<aimingChargeMote>Mote_HellsphereCannon_Charge</aimingChargeMote>
+<aimingChargeMoteOffset>1.07</aimingChargeMoteOffset>
+<aimingLineMoteFixedLength>15.9</aimingLineMoteFixedLength>
+<aimingTargetMote>Mote_HellsphereCannon_Target</aimingTargetMote>
+<burstShotCount>1</burstShotCount>
+<beamTargetsGround>true</beamTargetsGround>
+<soundAiming>HellsphereCannon_Aiming</soundAiming>
+<canGoWild>false</canGoWild>
+    </verbProperties>
+
+<comps>
+  <li Class="RimWorld.CompProperties_AbilityLaunchProjectile">
+    <projectileDef>Bullet_HellsphereCannonGun</projectileDef>
+  </li>
+
+  <li Class="LinlinHarpoon.CompProperties_AbilityGiveSelfHediffDelayed">
+    <hediffDef>MaidOverheat</hediffDef>
+    <replaceWithOnMax>MaidOverheat_Breakdown</replaceWithOnMax> 
+    <perUseSeverity>0.36</perUseSeverity>
+    <maxSeverity>1</maxSeverity>
+    <delayTicks>1</delayTicks>
+  </li>
+</comps>
+<hotKey>MaidgoE</hotKey>
+  </AbilityDef>
+<HediffDef>
+  <defName>MaidOverheat</defName>
+  <label>Overheat</label>
+  <description>It has overheated. No further action is required, but it will need time to cool down.</description>
+  <hediffClass>HediffWithComps</hediffClass>
+  <defaultLabelColor>(1, 0.45, 0.25)</defaultLabelColor>
+  <isBad>false</isBad>
+  <maxSeverity>1</maxSeverity>
+  <alwaysShowSeverity>true</alwaysShowSeverity>
+
+  <stages>
+    <!-- light: 0 ~ 0.31 -->
+    <li>
+      <label>light</label>
+      <minSeverity>0</minSeverity>
+      <capMods>
+        <li><capacity>Moving</capacity><postFactor>0.9</postFactor></li>
+        <li><capacity>Manipulation</capacity><postFactor>0.9</postFactor></li>
+      </capMods>
+    </li>
+
+    <!-- middle: 0.31 ~ 0.61 -->
+    <li>
+      <label>heavy</label>
+      <minSeverity>0.32</minSeverity>
+      <capMods>
+        <li><capacity>Moving</capacity><postFactor>0.85</postFactor></li>
+        <li><capacity>Manipulation</capacity><postFactor>0.85</postFactor></li>
+      </capMods>
+    </li>
+
+    <!-- heavy: 0.61 ~ 1.0 -->
+    <li>
+      <label>A L E R T ! !</label>
+      <minSeverity>0.64</minSeverity>
+      <capMods>
+        <li><capacity>Moving</capacity><postFactor>0.75</postFactor></li>
+        <li><capacity>Manipulation</capacity><postFactor>0.75</postFactor></li>
+      </capMods>
+    </li>
+  </stages>
+
+  <comps>
+    <li Class="HediffCompProperties_SeverityPerDay">
+          <severityPerDay>-4.0</severityPerDay>
+      <showHoursToRecover>true</showHoursToRecover>
+    </li>
+  </comps>
+</HediffDef>
+</Defs>

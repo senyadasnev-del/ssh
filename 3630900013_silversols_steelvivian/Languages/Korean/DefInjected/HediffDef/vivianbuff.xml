@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Hediff_Viviantune.label>비비안 튠</Hediff_Viviantune.label>
+  <Hediff_Viviantune.description>비비안에 의해 튜닝된 기체입니다. 전력 효율을 희생해 각종 보너스를 얻습니다.</Hediff_Viviantune.description>
+  <Hediff_Gracetune.label>원 포 원</Hediff_Gracetune.label>
+  <Hediff_Gracetune.description>그레이스에 의해 튜닝된 기체입니다. 조건을 만족한 기체에 한해 각종 보너스를 얻습니다.</Hediff_Gracetune.description>
+ <Hediff_Gracedritune.label>원 바이 원</Hediff_Gracedritune.label>
+  <Hediff_Gracedritune.description>그레이스에 의해 튜닝된 기체입니다. '실버테크 제 대형 지원기'에 한해 추가 특별개조가 진행되었습니다.</Hediff_Gracedritune.description>
+</LanguageData>

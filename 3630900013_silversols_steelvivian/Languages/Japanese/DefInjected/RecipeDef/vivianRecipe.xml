@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Gestate_Mech_Vivian.label>スチールビビアンの培養</Gestate_Mech_Vivian.label>
+  <Gestate_Mech_Vivian.description>シルバーテック副社長兼技術顧問兼…「あの長い役職」のスチールビビアンを培養します。</Gestate_Mech_Vivian.description>
+
+  <Gestate_Mech_Aurora.label>アウロラの培養</Gestate_Mech_Aurora.label>
+  <Gestate_Mech_Aurora.description>「プロジェクト・キングメーカー」アウロラを培養します。</Gestate_Mech_Aurora.description>
+
+  <Vivianspawn.label>ビビアンスポーンの培養</Vivianspawn.label>
+  <Vivianspawn.description>ビビアンの小さなスポーンを培養します。</Vivianspawn.description>
+
+<Gestate_Grace.label>グレース・リッジ培養</Gestate_Grace.label>
+<Gestate_Grace.description>スリーピー・キューティー・ジーニアス「グレース・リッジ」を培養します。</Gestate_Grace.description>
+
+<Gestate_Mech_CChariot.label>シンダー・チャリオット培養</Gestate_Mech_CChariot.label>
+<Gestate_Mech_CChariot.description>大型警護メイド「シンダー・チャリオット」を培養します。</Gestate_Mech_CChariot.description>
+
+</LanguageData>

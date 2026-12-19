@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Mech_Steelvivian.label>스틸비비안</Mech_Steelvivian.label>
+  <Mech_Steelvivian.description>넘버링 ST-00 스틸비비안입니다. 제련, 예술, 연구 작업을 수행하며, 동시에 두 기의 메카노이드를 튜닝해 강화할 수 있습니다. 스틸 비비안은 실버테크의 설립과 동시에 기술개발고문 겸 부사장으로 취임해 메이드노이드 시리즈의 개발을 진행해온 실버테크의 실질적인 두뇌입니다. 바지사장인 실버솔의 기분을 적당히 주무르며 지금 이 순간도 자신의 영향력을 넓힐 수 있는 방법을 끊임없이 탐구하고 있습니다.\n\n전투적인 기능은 갖추고 있지 않으나 ST-03 테크 레기나와 ST-09 신더 채리엇을 필두로 한 비비안 사단이 항상 엄중히 경비하고 있기 때문에 실버테크 사 내에 그녀의 권위에 감히 도전하는 이는 이천 년 동안 단 한번도...아, 딱 한번밖에 없었습니다. 불쌍한 솔티.\n\n*흑점 폭발에 반응해 자동으로 발동하는 방어 시스템을 장비하고 있습니다.*</Mech_Steelvivian.description>
+   <Mech_Vivianspawn.label>비비안스폰</Mech_Vivianspawn.label>
+  <Mech_Vivianspawn.description>비비안 스폰은 스틸비비안이 언제든지 접속할 수 있는 수많은 통신단말 중 하나인 동시에 그녀를 대신해 일하는 충성스러운 노동력입니다. 간단한 제련 작업을 수행할 수 있으며, 다른 메카노이드에게 전력을 공급하는 기능을 가지고 있습니다. 주위의 아군 메카노이드에게 자동으로 전력을 공급하므로 충전기만 준비되어 있다면 딱히 스폰을 관리해줄 필요는 없습니다.\n\n많은 사기꾼들이 이 앳되어보이는 작은 스폰에게서 비비안에 대한 비밀을 캐내려고 시도했지만, 아쉽게도 이 스폰이 보고 듣는 모든 내용은 항상 비비안에게 실시간으로 보고되고 있으므로 그런 무모한 시도는 하지 않는 것이 좋을 것 같네요.</Mech_Vivianspawn.description>
+
+
+ <Subcorevivian.label>스틸비비안 서브코어</Subcorevivian.label>
+  <Subcorevivian.description>우주를 누비는 과학선 'ST-00 스틸 비비안'에 직접 접속할 수 있는 권한이 담긴 서브코어입니다. 그녀의 자아가 깃든 메이드노이드를 제작하는 데 사용할 수 있습니다. 이 작은 코어는 비비안의 호기심과 지배욕으로 가득 차 있습니다.</Subcorevivian.description>
+<Mech_Aurora.label>아우로라</Mech_Aurora.label>
+  <Mech_Aurora.description>조립, 제련, 그리고 메카노이드 수리에 특화된 메이드노이드 아우로라입니다. 메이드노이드 시리즈 중 가장 판매량이 높았던 바냐의 프레임을 기반으로 스틸 비비안의 주도하에 만들어졌습니다.</Mech_Aurora.description>
+
+  
+  <Mech_Grace.label>그레이스</Mech_Grace.label>
+  <Mech_Grace.description>넘버링 ST-07, 그레이스 "핸들러" 릿지 입니다. 제련, 가공 작업을 담당합니다. 메카노이드 수리를 할 수 있지만, 당신이 직접 지시하지 않으면 일하지 않고 도망갈겁니다. 그레이스는 원래 비비안스폰 모델이었으나 전력 공급 기능은 제거되어 있습니다.\n실버테크 본사의 이곳 저곳에 배치되어 있는 소형 장치들에서는 "핸들러"의 서명을 쉽게 발견할 수 있는데, 이는 그 제품이 그레이스의 발명품이라는 뜻입니다. 어쩌면 당신의 정착지에서도 이 작은 천재의 발명품을 찾아볼 수 있을지도 모릅니다.\n\n평소에는 스틸비비안의 집무실 구석에서 쿠션에 파묻힌 채 정지해있지만, 혹시라도 그녀가 당신의 정착지에 방문하게 되는 날이 온다면 그 날이 바로 당신의 기술 혁명이 될 것입니다.</Mech_Grace.description>
+  
+  <Mech_CChariot.label>신더 채리엇</Mech_CChariot.label>
+  <Mech_CChariot.description>넘버링 ST-09 신더 채리엇입니다. 근접 격투 및 메카노이드 정비 작업을 담당합니다. \n\n스틸비비안이 가장 처음 창조한 비비안스폰은 극히 기본적인 기능만을 탑재한 통신단말이었으며, 종이 더미를 나르거나 복사기를 다루는 등의 작업을 담당했습니다. 벌써 2천년도 더 된 일이네요. 어찌됐든, 그 최초의 비비안스폰은 지금은 신더 채리엇이라는 이름을 가지고 스틸비비안 직속 경호실의 리더를 맡고 있습니다.\n\n채리어트의 단일 전투력은 그렇게 뛰어나지 않지만 다양한 상황에 대응하는 범용성과 전투 지속력, 그리고 흔들리지않는 충성심을 경험하게 된다면 당신도 그녀에게 추가 상여금을 쥐어주지 않을 수 없을겁니다.\n\n전력을 소모해 스스로를 자동으로 수리합니다.\n조종 범위 밖에서 자유롭게 행동할 수 있습니다.\n수동으로 해킹 지시를 내릴 수 있습니다.</Mech_CChariot.description>
+  
+ <ChariotCustom.label>채리엇 커스텀</ChariotCustom.label>
+  <ChariotCustom.description>"신더 커스텀이 아니고요?"\n"그 이름은 안돼. 헷갈리거든."\n\n"신더라는 이름의 개체가 또 있나요?"\n"개체는 아니고...아무튼 안 돼."\n\n비비안은 항상 그런 식이거든요. 제대로 설명하는 꼴을 본 적이 없어요.</ChariotCustom.description>
+
+
+ <VivianAppend.label>비비안 어펜드</VivianAppend.label>
+  <VivianAppend.description>메카나이터의 작전을 보조하는 지휘봉입니다. 이 비비안 어펜드에는 인간의 언어를 기계 언어로 직접 치환하는 기능이 탑재되어 있으며, 스틸 비비안을 모방한 간단한 소통형 AI가 내장되어 있습니다.\n\n“이거요? 마리나가 기계 천사의 둥지에서 슬쩍해온 ‘태양 수정’이라는 물질을 사용한 테스트 장비예요. 자, 겁먹지 마세요. 터지기라도 하겠어요, 그렇죠?”\n\n폭발할 위험이 있으므로 충격에 주의해 주시기 바랍니다.</VivianAppend.description>
+
+  <Gun_VivianSpecial.label>비비안 스페셜</Gun_VivianSpecial.label>
+  <Gun_VivianSpecial.description>드물게도 그 스틸 비비안이 시키지도 않았는데 스스로 개발한 특제 저격소총입니다. 착탄지점에 소규모 EMP 폭발을 일으키는 '마유미 스페셜' 탄을 사용합니다.\n아마 당신도 저와 같은 생각일 겁니다. 이 저격총은 군인 장교에게는 어울리지 않을 정도로 예쁘고 깜찍하죠...하지만 절대로 불평해서는 안 됩니다. 비비안이 이런 장난이 당신에게 효과적이라는 걸 알게 된다면, 다음에는 저격총이 아니라 당신의 침실을 핑크빛 바다로 만들어버릴테니까요.</Gun_VivianSpecial.description>
+
+
+  <SV_projGRone.label>신더블룸 수류탄</SV_projGRone.label>
+  <SV_projGRtwo.label>소방거품 수류탄</SV_projGRtwo.label>
+  <ChariotCustom.tools.0.label>샤프트</ChariotCustom.tools.0.label>
+  <ChariotCustom.tools.1.label>헤드</ChariotCustom.tools.1.label>
+
+</LanguageData>

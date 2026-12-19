@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Magellan</defName>
+    <label>Magellan</label>
+    <description>PA-02 Magellan is a Superheavy maidnoid specialized in transport and wide defense. Although it lacks a work module, it serves as a key asset on the battlefield by transporting troops via Orca drones and utilizing a large-scale shield generator.\n\nMagellan is one of SilverTech’s most senior maids. Simply put, if you combine the operational periods of ST-03 and Magellan, it would amount to just over 5,000 years. She equipped with an outdated emotion module and still retains the once-popular 'high maternal instinct' model from that era. However, one puzzling detail is that, at the time Magellan was equipped with the 'maternal instinct' model, there was already a separate 'childcare' model available. So what exactly is this 'maternal instinct' model?\n\n“Eunsol, your tie is crooked again, dear.”\n“Magellan, I told you to call me Silversol when we’re outside. Silversol Jeretta.”</description>
+    <statBases>
+      <Mass>120</Mass>
+      <MoveSpeed>3.5</MoveSpeed>       
+<ArmorRating_Blunt>0.42</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.57</ArmorRating_Sharp>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">6</BandwidthCost>
+<WastepacksPerRecharge>0</WastepacksPerRecharge>
+    </statBases>
+
+    <race>
+      <baseBodySize>3.0</baseBodySize>
+      <baseHealthScale>2.0</baseHealthScale>
+      <mechEnabledWorkTypes>
+<li>Firefighter</li>
+      </mechEnabledWorkTypes>
+<mechWeightClass>UltraHeavy</mechWeightClass>
+    </race>
+<comps>
+<li Class="CompProperties_ProjectileInterceptor">
+<radius>5.1</radius>
+<interceptGroundProjectiles>true</interceptGroundProjectiles>
+<color>(0.4, 0.4, 0.4)</color>
+<reactivateEffect>BulletShieldGenerator_Reactivate</reactivateEffect>
+<activeSound>BulletShield_Ambience</activeSound>
+<hitPoints>1200</hitPoints>
+<hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
+<chargeDurationTicks>2400</chargeDurationTicks>
+<!--  30s  -->
+<rechargeHitPointsIntervalTicks>60</rechargeHitPointsIntervalTicks>
+<minIdleAlpha>0.2</minIdleAlpha>
+<drawWithNoSelection>True</drawWithNoSelection>
+<disarmedByEmpForTicks>1500</disarmedByEmpForTicks>
+<gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+</li>
+</comps>
+  </ThingDef>
+
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Magellan</defName>
+    <label>Magellan</label>
+    <race>Mech_Magellan</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>310</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Magellan/Magellan</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.2</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+ <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Magellan/Magellan</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.2</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+
+          </lifeStages>
+<abilities>
+<li>MagellanO3</li>
+<li>Simple_MGRsort</li>
+<li>MagellanO2</li>
+</abilities>
+   </PawnKindDef>
+</Defs>

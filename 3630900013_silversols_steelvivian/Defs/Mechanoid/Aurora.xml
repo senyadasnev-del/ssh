@@ -1,0 +1,59 @@
+<Defs>
+<ThingDef ParentName="LancerMechanoidWalker">
+<defName>Mech_Aurora</defName>
+<label>Aurora</label>
+<description>Aurora, A maidnoid specialized in assembly, smelting, and repair Mechanoids. Built under SteelVivian’s direction-she is based on the frame of Vaniya, the best-selling model in the Maidnoid series.\n\n*Items crafted by Aurora gain +1 quality grade.*</description>
+<statBases>
+<Mass>60</Mass>
+<MoveSpeed>4.0</MoveSpeed>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">2</BandwidthCost>
+<WastepacksPerRecharge>5</WastepacksPerRecharge>
+<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.16</ArmorRating_Sharp>
+<WorkSpeedGlobal>0.8</WorkSpeedGlobal>
+  <MechRepairSpeed>1.85</MechRepairSpeed>
+</statBases>
+<race>
+<baseBodySize>1</baseBodySize>
+<baseHealthScale>1.7</baseHealthScale>
+<mechEnabledWorkTypes>
+<li>Smithing</li>
+<li>Tailoring</li>
+</mechEnabledWorkTypes>
+<mechFixedSkillLevel>18</mechFixedSkillLevel>
+</race>
+</ThingDef>
+
+<PawnKindDef ParentName="BaseMechanoidKind">
+<defName>Mech_Aurora</defName>
+<label>Aurora</label>
+<race>Mech_Aurora</race>
+<defaultFactionType>PlayerColony</defaultFactionType>
+<allowInMechClusters>false</allowInMechClusters>
+<combatPower>30</combatPower>
+<lifeStages>
+<li>
+<bodyGraphicData>
+<texPath>Things/Pawn/Mechanoid/Aurora/Aurora</texPath>
+<shaderType>CutoutComplex</shaderType>
+<graphicClass>Graphic_Multi</graphicClass>
+<drawSize>2.0</drawSize>
+<shadowData>
+<volume>(0.4, 0.8, 0.4)</volume>
+</shadowData>
+</bodyGraphicData>
+</li>
+<li>
+<bodyGraphicData>
+<texPath>Things/Pawn/Mechanoid/Aurora/Aurora</texPath>
+<shaderType>CutoutComplex</shaderType>
+<graphicClass>Graphic_Multi</graphicClass>
+<drawSize>2.0</drawSize>
+<shadowData>
+<volume>(0.4, 0.8, 0.4)</volume>
+</shadowData>
+</bodyGraphicData>
+</li>
+</lifeStages>
+</PawnKindDef>
+</Defs>

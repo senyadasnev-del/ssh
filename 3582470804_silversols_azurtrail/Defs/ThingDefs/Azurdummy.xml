@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+  <defName>AT_FlyVisualProjectile</defName>
+  <label>Flying Azurtrail</label>
+  <thingClass>Azurtrail.Projectile_FlyVisual</thingClass>
+  <graphicData>
+    <shaderType>Transparent</shaderType>
+    <texPath>Things/Pawn/Mechanoid/Azurtrail/Azurtrail_north</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <drawSize>1.6</drawSize>  
+    <shadowData><volume>(0.3, 0.3, 0.3)</volume></shadowData>
+  </graphicData>
+  <projectile>
+    <speed>70</speed>
+    <flyOverhead>true</flyOverhead>
+    <damageDef>Blunt</damageDef>
+    <damageAmountBase>0</damageAmountBase>
+    <armorPenetrationBase>0</armorPenetrationBase>
+     <stoppingPower>0</stoppingPower>
+  </projectile>
+</ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+  <defName>AT_FlyVisualProjectiletwo</defName>
+  <label>Landing Azurtrail</label>
+  <thingClass>Azurtrail.Projectile_FlyVisual_Return</thingClass>
+  <graphicData>
+    <shaderType>Transparent</shaderType>
+    <texPath>Things/Pawn/Mechanoid/Azurtrail/Azurtrail_north</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <drawSize>1.6</drawSize>    
+ <shadowData><volume>(0.3, 0.3, 0.3)</volume></shadowData>
+  </graphicData>
+  <projectile>
+    <speed>70</speed>
+    <flyOverhead>true</flyOverhead>
+    <damageDef>Blunt</damageDef>
+    <damageAmountBase>0</damageAmountBase>
+    <armorPenetrationBase>0</armorPenetrationBase>
+     <stoppingPower>0</stoppingPower>
+  </projectile>
+</ThingDef>
+
+
+
+<ThingDef ParentName="BaseBullet">
+  <defName>ShurikeProjectile</defName>
+  <label>Flying Shurike</label>
+  <thingClass>Azurtrail.Projectile_FlyVisual</thingClass>
+  <graphicData>
+    <shaderType>Transparent</shaderType>
+    <texPath>Things/Pawn/Mechanoid/Shurike/Shurike_north</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <drawSize>1.6</drawSize> 
+    <shadowData><volume>(0.3, 0.3, 0.3)</volume></shadowData>
+  </graphicData>
+  <projectile>
+    <speed>70</speed>
+    <flyOverhead>true</flyOverhead>
+    <damageDef>Blunt</damageDef>
+    <damageAmountBase>0</damageAmountBase>
+    <armorPenetrationBase>0</armorPenetrationBase>
+     <stoppingPower>0</stoppingPower>
+  </projectile>
+</ThingDef>
+
+<ThingDef ParentName="BaseBullet">
+  <defName>ShurikeProjectiletwo</defName>
+  <label>Landing Shurike</label>
+  <thingClass>Azurtrail.Projectile_FlyVisual_Return</thingClass>
+  <graphicData>
+    <shaderType>Transparent</shaderType>
+    <texPath>Things/Pawn/Mechanoid/Shurike/Shurike_north</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <drawSize>1.6</drawSize> 
+    <shadowData><volume>(0.3, 0.3, 0.3)</volume></shadowData>
+  </graphicData>
+  <projectile>
+    <speed>70</speed>
+    <flyOverhead>true</flyOverhead>
+    <damageDef>Blunt</damageDef>
+    <damageAmountBase>0</damageAmountBase>
+    <armorPenetrationBase>0</armorPenetrationBase>
+     <stoppingPower>0</stoppingPower>
+  </projectile>
+</ThingDef>
+
+<ThingDef ParentName="BaseBullet">
+  <defName>RaidravenProjectile</defName>
+  <label>Flying Raidraven</label>
+  <thingClass>Azurtrail.Projectile_FlyVisual</thingClass>
+  <graphicData>
+    <shaderType>Transparent</shaderType>
+    <texPath>Things/Pawn/Mechanoid/Raidraven/Raidraven_north</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <drawSize>1.5</drawSize> 
+    <shadowData><volume>(0.3, 0.3, 0.3)</volume></shadowData>
+  </graphicData>
+  <projectile>
+    <speed>70</speed>
+    <flyOverhead>true</flyOverhead>
+    <damageDef>Blunt</damageDef>
+    <damageAmountBase>0</damageAmountBase>
+    <armorPenetrationBase>0</armorPenetrationBase>
+     <stoppingPower>0</stoppingPower>
+  </projectile>
+</ThingDef>
+
+<ThingDef ParentName="BaseBullet">
+  <defName>RaidravenProjectiletwo</defName>
+  <label>Landing Raidraven</label>
+  <thingClass>Azurtrail.Projectile_FlyVisual_Return</thingClass>
+  <graphicData>
+    <shaderType>Transparent</shaderType>
+    <texPath>Things/Pawn/Mechanoid/Raidraven/Raidraven_north</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <drawSize>1.5</drawSize> 
+    <shadowData><volume>(0.3, 0.3, 0.3)</volume></shadowData>
+  </graphicData>
+  <projectile>
+    <speed>70</speed>
+    <flyOverhead>true</flyOverhead>
+    <damageDef>Blunt</damageDef>
+    <damageAmountBase>0</damageAmountBase>
+    <armorPenetrationBase>0</armorPenetrationBase>
+     <stoppingPower>0</stoppingPower>
+  </projectile>
+</ThingDef>
+
+<ThingDef ParentName="BaseBullet">
+  <defName>HoneywingProjectile</defName>
+  <label>Flying Honeywing</label>
+  <thingClass>Azurtrail.Projectile_FlyVisual</thingClass>
+  <graphicData>
+    <shaderType>Transparent</shaderType>
+    <texPath>Things/Pawn/Mechanoid/Honeywing/Honeywing_north</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <drawSize>1.5</drawSize> 
+    <shadowData><volume>(0.3, 0.3, 0.3)</volume></shadowData>
+  </graphicData>
+  <projectile>
+    <speed>70</speed>
+    <flyOverhead>true</flyOverhead>
+    <damageDef>Blunt</damageDef>
+    <damageAmountBase>0</damageAmountBase>
+    <armorPenetrationBase>0</armorPenetrationBase>
+     <stoppingPower>0</stoppingPower>
+  </projectile>
+</ThingDef>
+
+<ThingDef ParentName="BaseBullet">
+  <defName>HoneywingProjectiletwo</defName>
+  <label>Landing Honeywing</label>
+  <thingClass>Azurtrail.Projectile_FlyVisual_Return</thingClass>
+  <graphicData>
+    <shaderType>Transparent</shaderType>
+    <texPath>Things/Pawn/Mechanoid/Honeywing/Honeywing_north</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <drawSize>1.5</drawSize> 
+    <shadowData><volume>(0.3, 0.3, 0.3)</volume></shadowData>
+  </graphicData>
+  <projectile>
+    <speed>70</speed>
+    <flyOverhead>true</flyOverhead>
+    <damageDef>Blunt</damageDef>
+    <damageAmountBase>0</damageAmountBase>
+    <armorPenetrationBase>0</armorPenetrationBase>
+     <stoppingPower>0</stoppingPower>
+  </projectile>
+</ThingDef>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <ThingDef ParentName="BaseBullet">
+    <defName>AzurHE</defName>
+    <label>Azurtrail HE shell</label>
+    <graphicData>
+      <texPath>Things/Projectile/ShellHighExplosive</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <!-- damage amount is the damage def default -->
+      <speed>120</speed>
+      <explosionRadius>6</explosionRadius>
+      <flyOverhead>true</flyOverhead>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+    </projectile>
+  </ThingDef>
+
+<ThingDef ParentName="BaseBullet">
+    <defName>AzurIN</defName>
+    <label>incendiary shell</label>
+    <graphicData>
+      <texPath>Things/Projectile/ShellIncendiary</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
+    <projectile>
+      <damageDef>Flame</damageDef>
+      <speed>150</speed>
+      <explosionRadius>8</explosionRadius>
+      <preExplosionSpawnThingDef>Filth_Fuel</preExplosionSpawnThingDef>
+      <preExplosionSpawnChance>0.4</preExplosionSpawnChance>
+      <flyOverhead>true</flyOverhead>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundExplode>MortarIncendiary_Explode</soundExplode>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+    </projectile>
+  </ThingDef>
+
+ <ThingDef ParentName="BaseBullet">
+    <defName>AzurEMP</defName>
+    <label>EMP shell</label>
+    <graphicData>
+      <texPath>Things/Projectile/ShellEMP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
+    <projectile>
+      <damageDef>EMP</damageDef>
+        <speed>120</speed>
+      <explosionRadius>3</explosionRadius>
+      <flyOverhead>true</flyOverhead>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundExplode>Explosion_EMP</soundExplode>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+    </projectile>
+  </ThingDef>
+
+
+ <ThingDef ParentName="BaseBullet">
+    <defName>AzurAG</defName>
+    <label>Azurtrail AG shell</label>
+    <graphicData>
+      <texPath>Things/Projectile/ShellAntigrainWarhead</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
+    <projectile>
+      <damageDef>BombSuper</damageDef>
+      <!-- damage amount is the damage def default -->
+      <speed>375</speed>
+      <explosionRadius>17</explosionRadius>
+      <flyOverhead>true</flyOverhead>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+    </projectile>
+  </ThingDef>
+
+
+</Defs>
+

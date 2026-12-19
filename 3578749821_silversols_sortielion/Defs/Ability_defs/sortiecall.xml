@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <AbilityDef>
+    <defName>Sortiecallone</defName>
+    <label>squad call</label>
+    <description>Call small Lionheart squad. Let them handle the grunt work—Captain, take a seat.</description>
+<iconPath>UI/Abilities/LC1</iconPath>
+<cooldownTicksRange>75000~75000</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>RimWorld.Verb_CastAbility</verbClass>
+      <range>30</range>
+<warmupTime>1.5</warmupTime>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+      <li Class="Silversol.Sortielion.CompProperties_AbilitySortiecall">
+        <pawnKindDef>Mech_LionSpawnU</pawnKindDef>
+        <weaponDef>Gun_ChainShotgun</weaponDef>
+        <count>4</count>
+    <mechPowerTicks>30000</mechPowerTicks>
+      </li>
+    </comps>
+<hotKey>MaidgoE</hotKey>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>Sortiecalltwo</defName>
+    <label>knight call</label>
+    <description>Call Lionetta.</description>
+ <iconPath>UI/Abilities/LC2</iconPath>
+
+<cooldownTicksRange>240000~240000</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>RimWorld.Verb_CastAbility</verbClass>
+<warmupTime>1.5</warmupTime>
+      <range>75</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+      <li Class="Silversol.Sortielion.CompProperties_AbilitySortiecall">
+        <pawnKindDef>Mech_LionettaU</pawnKindDef>
+        <weaponDef>Gun_LionettaCustom</weaponDef>
+        <count>3</count>
+  <mechPowerTicks>30000</mechPowerTicks>
+<Uniquecall>false</Uniquecall>
+      </li>
+    </comps>
+<hotKey>MaidgoV</hotKey>
+  </AbilityDef>
+
+
+ <AbilityDef>
+    <defName>Sortiecallthree</defName>
+    <label>Lion call</label>
+    <description>Assemble one company. Numbers are violence.\n**Only 'Maid directly linked to ST-01 in orbit' can use this.**</description>
+ <iconPath>UI/Abilities/LC3</iconPath>
+
+<cooldownTicksRange>960000~960000</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>RimWorld.Verb_CastAbility</verbClass>
+<warmupTime>1.5</warmupTime>
+      <range>75</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+      <li Class="Silversol.Sortielion.CompProperties_AbilitySortiecall">
+        <pawnKindDef>Mech_LionSpawnU</pawnKindDef>
+        <weaponDef>Gun_AssaultRifle</weaponDef>
+        <count>12</count>
+   <mechPowerTicks>30000</mechPowerTicks>
+<Uniquecall>true</Uniquecall>
+      </li>
+    </comps>
+  </AbilityDef>
+
+
+ <AbilityDef>
+    <defName>Sortiecallfour</defName>
+    <label>Light Armed Squad</label>
+    <description>Calls in support from a small unit. Effective for flanking the enemy or putting down minor disturbances.</description>
+ <iconPath>UI/Abilities/LC1</iconPath>
+
+<cooldownTicksRange>48000</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>RimWorld.Verb_CastAbility</verbClass>
+<warmupTime>1.5</warmupTime>
+      <range>75</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+    <li Class="Silversol.Sortielion.CompProperties_AbilitySortiecall">
+    <pawnKindDef>Mech_LionSpawnU</pawnKindDef>
+    <weaponDef>Gun_ChainShotgun</weaponDef>
+    <count>5</count>
+     <pawnKindDef2>Mech_LionettaU</pawnKindDef2>
+        <weaponDef2>Gun_LionettaCustom</weaponDef2>
+        <count2>1</count2>
+    <mechPowerTicks>30000</mechPowerTicks>
+<Uniquecall>true</Uniquecall>  
+</li>
+    </comps>
+<hotKey>MaidgoE</hotKey>
+  </AbilityDef>
+
+ <AbilityDef>
+    <defName>Sortiecallfive</defName>
+    <label>Maid Heavy Arms</label>
+    <description>Calls in a maid heavy arms. Laying suppressive fire!</description>
+ <iconPath>UI/Abilities/LC2</iconPath>
+
+<cooldownTicksRange>180000</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>RimWorld.Verb_CastAbility</verbClass>
+<warmupTime>1.5</warmupTime>
+      <range>24</range>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+    <li Class="Silversol.Sortielion.CompProperties_AbilitySortiecall">
+    <pawnKindDef>Mech_LionettaU</pawnKindDef>
+    <weaponDef>Gun_NeityCustomBU</weaponDef>
+    <count>2</count>
+     <pawnKindDef2>Mech_ThirtyfoxU</pawnKindDef2>
+        <weaponDef2>Gun_NeityCustomA</weaponDef2>
+        <count2>3</count2>
+    <mechPowerTicks>30000</mechPowerTicks>
+<Uniquecall>true</Uniquecall>
+  </li>
+    </comps>
+<hotKey>MaidgoV</hotKey>
+  </AbilityDef>
+
+
+
+</Defs>

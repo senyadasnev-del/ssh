@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Vivian_MechlinkPrompt_LetterLabel>メカノイド通信</Vivian_MechlinkPrompt_LetterLabel>
+
+  <Vivian_MechlinkPrompt_LetterText>少し変わったメカノイド信号の通信が届きました。</Vivian_MechlinkPrompt_LetterText>
+
+  <Vivian_MechlinkPrompt_Title>ST-00 スチール・ビビアンからの通信</Vivian_MechlinkPrompt_Title>
+
+  <Vivian_MechlinkPrompt_Text>軌道上の艦船「スチールビビアン号」からの通信です。若い女性の声は穏やかで、あなたと『協力関係』を結びたいと言っています。</Vivian_MechlinkPrompt_Text>
+
+  <Vivian_MechlinkPrompt_Option1_Label>顔も知らない相手の言葉は信じられない。</Vivian_MechlinkPrompt_Option1_Label>
+
+  <Vivian_MechlinkPrompt_Option2_Label>まずは誠意を見せてほしい。</Vivian_MechlinkPrompt_Option2_Label>
+
+  <Vivian_MechlinkPrompt_Option3_Label>え…なんて？</Vivian_MechlinkPrompt_Option3_Label>
+
+  <Vivian_MechlinkPrompt_Option4_Postpone_Label>少し考える時間をくれ。</Vivian_MechlinkPrompt_Option4_Postpone_Label>
+
+  <Vivian_MechlinkPrompt_Result_Title>通信終了</Vivian_MechlinkPrompt_Result_Title>
+
+  <Vivian_MechlinkPrompt_Option1_ResultText>通信の向こうの声は苛立ったようにぶつぶつ言いますが、あなたの返答を受け入れたようです。 \n\nスチール・ビビアンがコロニーに加わりました。</Vivian_MechlinkPrompt_Option1_ResultText>
+
+  <Vivian_MechlinkPrompt_Option2_ResultText>通信の向こうの声は少し考えたあと、小さく笑います。\n\n「いいわ。海賊だってよだれを垂らすような誠意を見せてあげる。」\n\n輝くサブコアを携えたメカノイドがコロニーに到着しました。</Vivian_MechlinkPrompt_Option2_ResultText>
+
+  <Vivian_MechlinkPrompt_Option3_ResultText>「なんでもない。これだけ受け取って。」\n\nそっけない返事とともに通信が切れ、その後輸送ポッドが1基コロニーに到着しました。</Vivian_MechlinkPrompt_Option3_ResultText>
+
+  <Vivian_MechlinkPrompt_Result_Close>OK</Vivian_MechlinkPrompt_Result_Close>
+
+  <Vivian_MechlinkPrompt_Option1_DisabledReason>社交スキルが必要 {0}（現在のコロニーで最高の社交レベル：{1}）</Vivian_MechlinkPrompt_Option1_DisabledReason>
+
+  <Vivian_MechlinkPrompt_Option2_DisabledReason>社交スキルが必要 {0}（現在のコロニーで最高の研究レベル：{1}）</Vivian_MechlinkPrompt_Option2_DisabledReason>
+
+  <Vivian_MechlinkPrompt_Option4_DisabledReason>これ以上返答を先延ばしにできない。</Vivian_MechlinkPrompt_Option4_DisabledReason>
+
+</LanguageData>

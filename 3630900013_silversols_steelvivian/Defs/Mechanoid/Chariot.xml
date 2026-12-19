@@ -1,0 +1,150 @@
+<Defs>
+<ThingDef ParentName="LancerMechanoidWalker">
+<defName>Mech_CChariot</defName>
+<label>Cinder Chariot</label>
+<description>Numbering ST-09 Cinder Chariot. Responsible for close-combat and mech maintenance.\n\nThe very first Vivianspawn was a communication terminal equipped with only the most basic functions, tasked with carrying stacks of paper and operating copy machines. That was already more than two thousand years ago... In any case, that first Vivianspawn now bears the name 'Cinder Chariot' and serves as the leader of Steel Vivian's security division.\n\nChariot's combat power is not especially outstanding, but once you witness her versatility, endurance, and her unwavering loyalty, you too may find yourself unable to resist giving her an extra bonus.\n\nAutomatically repairs herself using power.\nCan act freely outside the control range.\nCan be assigned to hacking operations manually.</description>
+
+<statBases>
+<Mass>92</Mass>
+<MoveSpeed>5.4</MoveSpeed>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">4</BandwidthCost>
+<WastepacksPerRecharge>5</WastepacksPerRecharge>
+<ArmorRating_Sharp>0.78</ArmorRating_Sharp>
+<ArmorRating_Blunt>0.44</ArmorRating_Blunt>
+<WorkSpeedGlobal>1.1</WorkSpeedGlobal>
+  <HackingSpeed>1.4</HackingSpeed>
+  <MechRepairSpeed>1.15</MechRepairSpeed>
+</statBases>
+<race>
+<baseBodySize>1.8</baseBodySize>
+<baseHealthScale>3.1</baseHealthScale>
+<mechEnabledWorkTypes>
+<li>Smithing</li>
+<li>Construction</li>
+<li>Firefighter</li>
+</mechEnabledWorkTypes>
+<mechWorkTypePriorities>
+<Firefighter>1</Firefighter>
+<Construction>2</Construction>
+</mechWorkTypePriorities>
+<mechFixedSkillLevel>12</mechFixedSkillLevel>
+   <mechWeightClass>Heavy</mechWeightClass> 
+</race>
+<comps>
+  <li Class="Steelvivian.CompProperties_CinderFortress">
+    <checkIntervalTicks>90</checkIntervalTicks>
+    <failCheckDelayTicks>360</failCheckDelayTicks>
+    <repairAmount>2</repairAmount>
+    <energyCostFactor>1.5</energyCostFactor>
+    <minEnergyPercent>0.2</minEnergyPercent>
+    <soundEffecter>Broadshield_Burnout</soundEffecter>
+  </li>
+   <li Class="proj.vivian.CompProperties_MaidAlone"/>
+</comps>
+</ThingDef>
+
+<PawnKindDef ParentName="BaseMechanoidKind">
+<defName>Mech_CChariot</defName>
+<label>Cinder Chariot</label>
+<race>Mech_CChariot</race>
+<defaultFactionType>PlayerColony</defaultFactionType>
+<allowInMechClusters>false</allowInMechClusters>
+<combatPower>190</combatPower>
+    <weaponMoney>9999~9999</weaponMoney>
+  <weaponTags>
+      <li>Maid_Chariot</li>
+  </weaponTags>
+<lifeStages>
+<li>
+<bodyGraphicData>
+<texPath>Things/Pawn/Mechanoid/Chariot/Chariot</texPath>
+<shaderType>CutoutComplex</shaderType>
+<graphicClass>Graphic_Multi</graphicClass>
+<drawSize>1.7</drawSize>
+<shadowData>
+<volume>(0.4, 0.8, 0.4)</volume>
+</shadowData>
+</bodyGraphicData>
+</li>
+<li>
+<bodyGraphicData>
+<texPath>Things/Pawn/Mechanoid/Chariot/Chariot</texPath>
+<shaderType>CutoutComplex</shaderType>
+<graphicClass>Graphic_Multi</graphicClass>
+<drawSize>1.7</drawSize>
+<shadowData>
+<volume>(0.4, 0.8, 0.4)</volume>
+</shadowData>
+</bodyGraphicData>
+</li>
+</lifeStages>
+<abilities>
+<li>SV_GRone</li>
+<li>SV_GRtwo</li>
+<li>StrixJump2</li>
+</abilities>
+</PawnKindDef>
+
+
+<ThingDef ParentName="BaseMeleeWeapon_Blunt">
+  <defName>ChariotCustom</defName>
+  <label>Chariot Custom</label>
+<description>"Shouldn't it be called Cinder Custom?"\n"That name's not good. It's confusing."\n\n"Is there another individual named Cinder?"\n"Not an individual... anyway, no."\n\nVivian is always like that. I've never seen her explain things properly.</description>
+  <destroyOnDrop>true</destroyOnDrop>
+  <tradeability>None</tradeability>
+  <relicChance>0</relicChance>
+  <smeltable>false</smeltable>
+<recipeMaker IsNull="True" />
+  <graphicData>
+    <texPath>Things/Pawn/Mechanoid/Chariot/ChariotCustom</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <drawSize>1.9</drawSize>
+  </graphicData>
+<uiIconPath>Things/Pawn/Mechanoid/Chariot/ChariotCustom</uiIconPath>
+
+  <statBases>
+    <MarketValue>750</MarketValue>
+    <Mass>10</Mass>
+  </statBases>
+  <weaponTags>
+      <li>Maid_Chariot</li>
+  </weaponTags>
+<tools>
+<li>
+<label>shaft</label>
+<capacities>
+<li>Blunt</li>
+<li>Poke</li>
+</capacities>
+<power>10</power>
+<extraMeleeDamages>
+<li>
+<def>Flame</def>
+<amount>8</amount>
+<armorPenetration>0</armorPenetration>
+</li>
+</extraMeleeDamages>
+<cooldownTime>0.8</cooldownTime>
+</li>
+<li>
+<label>head</label>
+<capacities>
+<li>Blunt</li>
+</capacities>
+<power>20</power>
+<armorPenetration>0.72</armorPenetration>
+<extraMeleeDamages>
+<li>
+<def>EMP</def>
+<amount>60</amount>
+<armorPenetration>0</armorPenetration>
+</li>
+</extraMeleeDamages>
+<cooldownTime>1.9</cooldownTime>
+</li>
+</tools>
+
+</ThingDef>
+
+
+</Defs>

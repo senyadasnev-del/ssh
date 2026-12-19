@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="LightMechanoid">
+    <defName>Mech_LionSpawn</defName>
+    <label>Dandylion</label>
+    <description>A compact combat maid, Dandylion. It is equipped with a simple firing module and construction capabilities.\nThis cheap and adorable maid is a model designed with mass production and overwhelming numbers in mind. It was built using the least expensive components possible, with only the bare minimum cognition module needed to pull a shotgun’s trigger and the ability to construct a chair and table so it can sit gracefully and drink tea. \n\nFrom a space pirate’s point of view, this Dandylion is what you might call a 'booby prize', containing not a single valuable high-end component worth money. Even so, because they come pouring in carrying shotguns as large as their own bodies and blow the pirates’ Door apart, seasoned pirates generally do not bother provoking Sortielion.</description>
+    <statBases>
+      <Mass>50</Mass>
+      <MoveSpeed>5.2</MoveSpeed>      
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">1</BandwidthCost>
+ <WastepacksPerRecharge>0</WastepacksPerRecharge>
+    </statBases>
+    <race>
+      <baseBodySize>1.1</baseBodySize>
+      <baseHealthScale>1.6</baseHealthScale>
+<lifeStageAges>
+<li>
+<def>MechanoidFullyFormed</def>
+<minAge>0</minAge>
+</li>
+</lifeStageAges>
+<mechWeightClass>Light</mechWeightClass>
+<mechEnabledWorkTypes>
+ <li>Construction</li>
+  </mechEnabledWorkTypes>
+    </race>
+
+  </ThingDef>
+
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_LionSpawn</defName>
+    <label>Dandylion</label>
+    <race>Mech_LionSpawn</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>54</combatPower>
+    <weaponMoney>9999~9999</weaponMoney>
+   <weaponTags>
+<li>Mech_Dandylion_Custom</li>
+</weaponTags>
+
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Dandylion/Dandylion</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.4</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+          </lifeStages>
+
+<abilities>
+<li>dychangeover</li>
+</abilities>
+   </PawnKindDef>
+
+  
+<ThingDef ParentName="BaseGun">
+<defName>Gun_dandyCustom</defName>
+<label>Dandylion custom</label>
+<destroyOnDrop>true</destroyOnDrop>
+<tradeability>None</tradeability>
+<relicChance>0</relicChance>
+<smeltable>false</smeltable>
+<graphicData>
+<texPath>Things/Item/Equipment/WeaponRanged/ChainShotgun</texPath>
+<graphicClass>Graphic_Single</graphicClass>
+<drawSize>1</drawSize>
+</graphicData>
+<statBases>
+<MarketValue>200</MarketValue>
+<Mass>4.5</Mass>
+<AccuracyTouch>0.77</AccuracyTouch>
+<AccuracyShort>0.84</AccuracyShort>
+<AccuracyMedium>0.75</AccuracyMedium>
+<AccuracyLong>0.65</AccuracyLong>
+<RangedWeapon_Cooldown>1.35</RangedWeapon_Cooldown></statBases>
+<weaponTags>
+<li>Mech_Dandylion_Custom</li>
+</weaponTags>
+<tools>
+<li>
+<label>barrel</label>
+<capacities>
+<li>Blunt</li>
+<li>Poke</li>
+</capacities>
+<power>9</power>
+<cooldownTime>0.9</cooldownTime>
+</li>
+</tools>
+<verbs>
+<li>
+<verbClass>Verb_Shoot</verbClass>
+<hasStandardCommand>true</hasStandardCommand>
+<defaultProjectile>Bullet_Shotgun</defaultProjectile>
+<warmupTime>1.1</warmupTime>
+<range>13</range>
+<burstShotCount>2</burstShotCount>
+<ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+<soundCast>Shot_Shotgun</soundCast>
+<soundCastTail>GunTail_Heavy</soundCastTail>
+<muzzleFlashScale>9</muzzleFlashScale>
+</li>
+</verbs></ThingDef>
+
+ 
+<ThingDef ParentName="BaseGun">
+<defName>Gun_dandyAppend</defName>
+<label>Dandylion Append</label>
+<destroyOnDrop>true</destroyOnDrop>
+<tradeability>None</tradeability>
+<relicChance>0</relicChance>
+<smeltable>false</smeltable>
+<graphicData>
+<texPath>Things/Item/Equipment/WeaponRanged/IncendiaryLauncher</texPath>
+<graphicClass>Graphic_Single</graphicClass>
+<drawSize>1</drawSize>
+</graphicData>
+<statBases>
+<MarketValue>200</MarketValue>
+   <Mass>1.5</Mass>
+      <AccuracyTouch>0.40</AccuracyTouch>
+      <AccuracyShort>0.48</AccuracyShort>
+      <AccuracyMedium>0.35</AccuracyMedium>
+      <AccuracyLong>0.26</AccuracyLong>
+      <RangedWeapon_Cooldown>3.1</RangedWeapon_Cooldown>     
+</statBases>
+<weaponTags>
+<li>Mech_Dandylion_Custom</li>
+</weaponTags>
+<tools>
+<li>
+<label>barrel</label>
+<capacities>
+<li>Blunt</li>
+<li>Poke</li>
+</capacities>
+<power>9</power>
+<cooldownTime>0.9</cooldownTime>
+</li>
+</tools>
+  <verbs>
+      <li>
+        <verbClass>Verb_SpewFire</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+  <targetParams>
+    <canTargetLocations>true</canTargetLocations>
+    <canTargetPawns>true</canTargetPawns>
+  </targetParams>
+        <warmupTime>0</warmupTime>
+        <range>6.9</range>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <burstShotCount>10</burstShotCount>
+        <soundCast>Shot_MiniFlameblaster</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+
+</ThingDef>
+
+
+ <ThingDef ParentName="LionMechanoid">
+    <defName>Mech_LionSpawnU</defName>
+    <label>Dandylion Auto</label>
+    <description>Mass-produced walking unit—DandyLion.</description>
+    <statBases>
+      <Mass>50</Mass>
+      <MoveSpeed>5.2</MoveSpeed>  
+    </statBases>
+    <race>
+      <baseBodySize>1.1</baseBodySize>
+      <baseHealthScale>1.6</baseHealthScale>
+<thinkTreeConstant>WarUrchinConstant</thinkTreeConstant>
+<lifeStageAges>
+<li>
+<def>MechanoidFullyFormed</def>
+<minAge>0</minAge>
+</li>
+</lifeStageAges>
+<mechWeightClass>Light</mechWeightClass>
+<deathAction Class="DeathActionProperties_Vanish">
+<workerClass>DeathActionWorker_Vanish</workerClass>
+<filth>Filth_MachineBits</filth>
+<filthCountRange>1~2</filthCountRange>
+</deathAction>
+    </race>
+<killedLeavings>
+<Steel>10</Steel>
+</killedLeavings>
+  </ThingDef>
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_LionSpawnU</defName>
+    <label>Dandylion</label>
+    <race>Mech_LionSpawnU</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+<forceNoDeathNotification>true</forceNoDeathNotification>
+    <combatPower>54</combatPower>
+    <weaponMoney>9999~9999</weaponMoney>
+   <weaponTags>
+<li>Mech_Dandylion_Custom</li>
+</weaponTags>
+
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Dandylion/Dandylion</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.4</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+          </lifeStages>
+
+   </PawnKindDef>
+
+
+
+
+
+
+
+</Defs>

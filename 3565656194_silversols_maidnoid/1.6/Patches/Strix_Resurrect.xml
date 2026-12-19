@@ -1,0 +1,18 @@
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="ResurrectMediumMech"]/fixedIngredientFilter/thingDefs</xpath>
+    <value>
+      <li>Corpse_Mech_Strix</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="ResurrectMediumMech"]/defaultIngredientFilter/thingDefs</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="ResurrectMediumMech"]/defaultIngredientFilter/thingDefs</xpath>
+      <value>
+        <li>Corpse_Mech_Strix</li>
+      </value>
+    </match>
+  </Operation>
+</Patch>

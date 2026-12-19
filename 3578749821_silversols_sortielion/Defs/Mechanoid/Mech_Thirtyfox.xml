@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Thirtyfox</defName>
+    <label>Thirtyfox</label>
+    <description>Thirtyfox is a Heavy Armored Maidnoid created from the data of 'Neity', the fox-eared Ranger. In peacetime Thirtyfox handles construction work, and in battle she uses a wide range of heavy weapons to suppress the enemy’s main force. \n\nThe name 'Thirty Fox' originates from an incident involving Parvati, a fox mercenary and Neity’s companion-who would refer to Neity as 'thirty years old but still unmarried pitiful B*TCH fox' whenever she spoke to her. Members of an allied primitive tribe later overheard this and mistakenly assumed Neity’s name was something like 'Thirty-whatever Fox'.</description>
+    <statBases>
+      <Mass>56</Mass>
+      <MoveSpeed>3.8</MoveSpeed>   
+  <ShootingAccuracyPawn>0.925</ShootingAccuracyPawn>    
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">4</BandwidthCost>
+<ArmorRating_Blunt>0.53</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.84</ArmorRating_Sharp>
+<ShootingAccuracyPawn>0.948</ShootingAccuracyPawn>
+     </statBases>
+    <race>
+      <baseBodySize>2.5</baseBodySize>
+      <baseHealthScale>3</baseHealthScale>
+
+<mechEnabledWorkTypes>
+  <li>Construction</li>
+  <li>Firefighter</li>
+</mechEnabledWorkTypes>
+<mechWorkTypePriorities>
+  <Firefighter>1</Firefighter>
+ <Construction>2</Construction>
+</mechWorkTypePriorities>
+<mechWeightClass>Heavy</mechWeightClass>
+<mechFixedSkillLevel>15</mechFixedSkillLevel>
+    </race>
+
+  </ThingDef>
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Thirtyfox</defName>
+    <label>Thirtyfox</label>
+    <race>Mech_Thirtyfox</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>285</combatPower>
+    <weaponMoney>9999~9999</weaponMoney>
+    <weaponTags>
+    <li>Mech_Neity_Custom</li>
+    </weaponTags>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Thirtyfox/Thirtyfox</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.2</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Thirtyfox/Thirtyfox</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.2</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+<abilities>
+<li>ChangeroverD</li>
+<li>ChangeroverE</li>
+<li>ChangeroverF</li>
+</abilities>
+  </PawnKindDef>
+
+
+
+  <ThingDef ParentName="LionMechanoid">
+    <defName>Mech_ThirtyfoxU</defName>
+    <label>Thirtyfox Auto</label>
+    <description>Thirtyfox is a Heavy Armored Maidnoid created from the data of 'Neity', the fox-eared Ranger. In peacetime Thirtyfox handles construction work, and in battle she uses a wide range of heavy weapons to suppress the enemy’s main force. \n\nThe name 'Thirty Fox' originates from an incident involving Parvati, a fox mercenary and Neity’s companion-who would refer to Neity as 'thirty years old but still unmarried pitiful B*TCH fox' whenever she spoke to her. Members of an allied primitive tribe later overheard this and mistakenly assumed Neity’s name was something like 'Thirty-whatever Fox'.</description>
+    <statBases>
+      <Mass>56</Mass>
+      <MoveSpeed>3.8</MoveSpeed>   
+  <ShootingAccuracyPawn>0.925</ShootingAccuracyPawn>    
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">4</BandwidthCost>
+<ArmorRating_Blunt>0.53</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.84</ArmorRating_Sharp>
+     </statBases>
+    <race>
+      <baseBodySize>2.5</baseBodySize>
+      <baseHealthScale>3.2</baseHealthScale>
+<thinkTreeConstant>WarUrchinConstant</thinkTreeConstant>
+<mechEnabledWorkTypes>
+  <li>Construction</li>
+  <li>Firefighter</li>
+</mechEnabledWorkTypes>
+<mechWorkTypePriorities>
+  <Firefighter>1</Firefighter>
+ <Construction>2</Construction>
+</mechWorkTypePriorities>
+<mechWeightClass>Heavy</mechWeightClass>
+<mechFixedSkillLevel>15</mechFixedSkillLevel>
+<lifeStageAges>
+<li>
+<def>MechanoidFullyFormed</def>
+<minAge>0</minAge>
+</li>
+</lifeStageAges>
+<lifeStageAges>
+<li>
+<def>MechanoidFullyFormed</def>
+<minAge>100</minAge>
+</li>
+</lifeStageAges>
+<deathAction Class="DeathActionProperties_Vanish">
+<workerClass>DeathActionWorker_Vanish</workerClass>
+<filth>Filth_MachineBits</filth>
+<filthCountRange>1~2</filthCountRange>
+</deathAction>
+    </race>
+<killedLeavings>
+<Steel>10</Steel>
+</killedLeavings>
+  </ThingDef>
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_ThirtyfoxU</defName>
+    <label>Thirtyfox Auto</label>
+    <race>Mech_ThirtyfoxU</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+<forceNoDeathNotification>true</forceNoDeathNotification>
+    <combatPower>350</combatPower>
+    <weaponMoney>9999~9999</weaponMoney>
+    <weaponTags>
+    <li>Mech_Neity_CustomA</li>
+    </weaponTags>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Thirtyfox/Thirtyfox</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.9</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Thirtyfox/Thirtyfox</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.9</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+
+</Defs>

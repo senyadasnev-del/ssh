@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Mech_Consti.label>コンスティ</Mech_Consti.label>
+  <Mech_Sweepy.label>スイーピー</Mech_Sweepy.label>
+<Mech_Mayumi.label>マユミ</Mech_Mayumi.label>
+  <Mech_Tiki.label>ティキ</Mech_Tiki.label>
+ <Mech_Vaniya.label>バーニャ</Mech_Vaniya.label>
+<!--もともとはヴァーニャー-->
+<Mech_ALisa.label>アーリサ</Mech_ALisa.label>
+  <Mech_Iskorka.label>イスコルカ</Mech_Iskorka.label>
+<Mech_Artemis.label>アルテミス</Mech_Artemis.label>
+<Mech_Primera.label>プリメラ</Mech_Primera.label>
+<Mech_TriSera.label>トライセラ</Mech_TriSera.label>
+<Mech_Sisti.label>システィ</Mech_Sisti.label>
+<Mech_Parvati.label>パールヴァティー</Mech_Parvati.label>
+<Mech_Linlin.label>リンリン</Mech_Linlin.label>
+<Mech_Lenoire.label>リノワール</Mech_Lenoire.label>
+<Mech_Strix.label>ストリックス</Mech_Strix.label>
+<Mech_Fulmina.label>フルミナ</Mech_Fulmina.label>
+<Mech_Harvester.label>ハーベスター</Mech_Harvester.label>
+<Mech_TechRegina.label>テックレギナ</Mech_TechRegina.label>
+<Mech_Porterline.label>ポーターライン</Mech_Porterline.label>
+<Mech_Misti.label>ミスティ</Mech_Misti.label>
+
+<Mech_LifterU.label>スウィーフター</Mech_LifterU.label>
+<Mech_LifterU.labelPlural>スウィーフター</Mech_LifterU.labelPlural>
+
+<Mech_ShieldUrchin.label>シールドアッチン</Mech_ShieldUrchin.label>
+<Mech_ShieldUrchin.labelPlural>シールドアッチン</Mech_ShieldUrchin.labelPlural>
+<Mech_TRUrchin.label>ドリル・アーチン</Mech_TRUrchin.label>
+<Mech_TRUrchin.labelPlural>ドリル・アーチン</Mech_TRUrchin.labelPlural>
+</LanguageData>

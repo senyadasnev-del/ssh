@@ -1,0 +1,82 @@
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>MarinaTransportPod</defName>
+    <label>Stormmarine pod</label>
+    <description>An cargo pod capable of carrying people, animals, and items.</description>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Building/Marinapod/Marinapod</texPath>
+      <drawSize>(1.8,1.8)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <Mass>75</Mass>
+      <MarketValue>800</MarketValue>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <rotatable>false</rotatable>
+    <fillPercent>0.5</fillPercent>
+    <uiIconScale>0.65</uiIconScale>
+    <tickerType>Normal</tickerType>
+    <passability>PassThroughOnly</passability>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <building>
+      <claimable>false</claimable>
+      <deconstructible>false</deconstructible>
+      <repairable>true</repairable>
+      <isInert>true</isInert>
+    </building>
+    <comps>
+      <li Class="CompProperties_Transporter">
+        <massCapacity>360</massCapacity>
+        <restEffectiveness>0.8</restEffectiveness>
+        <canChangeAssignedThingsAfterStarting>true</canChangeAssignedThingsAfterStarting>
+        <max1PerGroup>true</max1PerGroup>
+      </li>
+      <li Class="CompProperties_Launchable_TransportPod">
+        <skyfallerLeaving>DropPodLeavingMarina</skyfallerLeaving>
+        <requiresFuelingPort>false</requiresFuelingPort>
+        <fixedLaunchDistanceMax>64</fixedLaunchDistanceMax>
+      </li>
+    </comps>
+    <inspectorTabs>
+      <li>ITab_ContentsTransporter</li>
+    </inspectorTabs>
+    <dropPodActive>ActiveDropPodMarina</dropPodActive>
+    <dropPodFaller>DropPodIncomingMarina</dropPodFaller>
+  </ThingDef>
+
+  <ThingDef ParentName="ActiveDropPod">
+    <defName>ActiveDropPodMarina</defName>
+    <label>Stormmarine pod</label>
+    <graphicData>
+      <texPath>Things/Building/Marinapod/Marinapod</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.8,1.8)</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="DropPodLeaving">
+    <defName>DropPodLeavingMarina</defName>
+    <label>Stormmarine pod (leaving)</label>
+    <graphicData>
+      <texPath>Things/Building/Marinapod/Marinapod</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutFlying</shaderType>
+      <drawSize>(1.8,1.8)</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="DropPodIncoming">
+    <defName>DropPodIncomingMarina</defName>
+    <label>Stormmarine drop pod (incoming)</label>
+    <graphicData>
+      <texPath>Things/Building/Marinapod/Marinapod</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutFlying</shaderType>
+      <drawSize>(1.8,1.8)</drawSize>
+    </graphicData>
+  </ThingDef>
+
+
+</Defs>

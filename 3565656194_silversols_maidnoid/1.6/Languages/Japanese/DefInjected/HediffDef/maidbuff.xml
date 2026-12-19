@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+  <MaidOverheat.label>オーバーヒート</MaidOverheat.label>
+  <MaidOverheat.description>システムが過熱しています。一時的な性能ダウンが予想されます。</MaidOverheat.description>
+
+  <MaidOverheat.stages.0.label>初期</MaidOverheat.stages.0.label>
+ <MaidOverheat.stages.1.label>深化</MaidOverheat.stages.1.label>
+ <MaidOverheat.stages.2.label>A L E R T ! !</MaidOverheat.stages.2.label>
+
+
+  <MaidOverheat_Breakdown.label>ヒートダウン</MaidOverheat_Breakdown.label>
+  <MaidOverheat_Breakdown.description>システムがオーバーヒートして一時的に機能停止しています。</MaidOverheat_Breakdown.description>
+
+
+  <Hediff_Artemis_Focus.label>防御管制</Hediff_Artemis_Focus.label>
+  <Hediff_Artemis_Focus.description>防御管制を作動します。 防弾性能と視力が向上します。</Hediff_Artemis_Focus.description>
+
+  <Hediff_Artemis_Focus.stages.0.label>防衛管制稼働中</Hediff_Artemis_Focus.stages.0.label>
+
+<Hediff_TriSera_boost.label>緊急推進</Hediff_TriSera_boost.label>
+<Hediff_TriSera_boost.description>緊急推進し移動速度が上昇します。</Hediff_TriSera_boost.description>
+<LenoireMechBoost.label>演算分割</LenoireMechBoost.label>
+<LenoireMechBoost.description>管制官の演算負荷を軽減するため、リノアの演算回路と接続します。初回のみ端末を直接接続する必要があります。</LenoireMechBoost.description>
+  <Hediff_ReginaPowerload.label>レギナ・パワーロード</Hediff_ReginaPowerload.label>
+  <Hediff_ReginaPowerload.description>ST-03によって物理的に制圧されました。</Hediff_ReginaPowerload.description>
+
+
+</LanguageData>

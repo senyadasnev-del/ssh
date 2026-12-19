@@ -1,0 +1,31 @@
+<Defs>
+  <KeyBindingCategoryDef>
+    <defName>Maidcommand</defName>
+    <label>Maidcommand</label>
+  </KeyBindingCategoryDef>
+
+  <KeyBindingDef>
+    <defName>MaidgoV</defName>
+    <label>MaidgoV</label>
+    <category>Maidcommand</category>
+    <defaultKeyCodeA>V</defaultKeyCodeA>     
+  </KeyBindingDef>
+
+ 
+   <KeyBindingDef>
+    <defName>MaidgoE</defName>
+    <label>MaidgoE</label>
+    <category>Maidcommand</category>
+    <defaultKeyCodeA>E</defaultKeyCodeA>     
+  </KeyBindingDef>
+
+   <KeyBindingDef>
+    <defName>MaidgoY</defName>
+    <label>MaidgoY</label>
+    <category>Maidcommand</category>
+    <defaultKeyCodeA>Y</defaultKeyCodeA>     
+  </KeyBindingDef>
+
+
+
+</Defs>

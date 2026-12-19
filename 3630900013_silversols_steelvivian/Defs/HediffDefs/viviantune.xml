@@ -1,0 +1,76 @@
+<Defs>
+<HediffDef>
+  <defName>Hediff_Viviantune</defName>
+  <label>Vivian tune</label>
+  <description>It’s a mechanoid tuned by Vivian. It gains various bonuses at the cost of power efficiency.</description>
+
+  <hediffClass>HediffWithComps</hediffClass>
+  <isBad>false</isBad>
+  <maxSeverity>1.0</maxSeverity>
+
+    <comps>
+      <li Class="proj.vivian.HediffCompProperties_ViviantuneDuration">
+        <baseDurationTicks>150000</baseDurationTicks>
+        <checkIntervalTicks>2500</checkIntervalTicks>
+      </li>
+    </comps>
+  <stages>
+    <li>
+      <minSeverity>0.0</minSeverity>
+      <capMods>
+        <li><capacity>Sight</capacity><offset>0.30</offset></li>
+        </capMods>
+      <statOffsets>
+        <MoveSpeed>0.8</MoveSpeed>
+        <BandwidthCost>-3</BandwidthCost>
+        <MechEnergyUsageFactor>0.36</MechEnergyUsageFactor>
+  <WorkSpeedGlobal>0.36</WorkSpeedGlobal> 
+      </statOffsets>
+    </li>
+  </stages>
+</HediffDef>
+
+<HediffDef>
+  <defName>Hediff_Gracetune</defName>
+  <label>One for One</label>
+  <description>Tuned by Grace. Units that meet the required conditions receive various bonuses.</description>
+  <isBad>false</isBad>
+  <maxSeverity>1.0</maxSeverity>
+<hediffClass>HediffWithComps</hediffClass>
+<comps>
+  <li Class="Steelvivian.HediffCompProperties_GraceOneforOne"/>
+</comps>
+  <stages>
+    <li>
+      <minSeverity>0.0</minSeverity>
+      <statOffsets>
+        <MoveSpeed>1.2</MoveSpeed>
+        <BandwidthCost>-1</BandwidthCost>
+  <WorkSpeedGlobal>0.32</WorkSpeedGlobal> 
+      </statOffsets>
+    </li>
+  </stages>
+</HediffDef>
+
+<HediffDef>
+  <defName>Hediff_Gracedritune</defName>
+  <label>One by One</label>
+  <description>Tuned by Grace. Special tuning is applied exclusively to the 'SilverTech Heavy-class Support Unit'.</description>
+  <isBad>false</isBad>
+  <maxSeverity>1.0</maxSeverity>
+<hediffClass>HediffWithComps</hediffClass>
+<comps>
+  <li Class="Steelvivian.HediffCompProperties_GraceOneforOne"/>
+</comps>
+  <stages>
+    <li>
+      <minSeverity>0.0</minSeverity>
+      <statOffsets>
+        <MoveSpeed>-1.2</MoveSpeed>
+        <BandwidthCost>-3</BandwidthCost>
+      </statOffsets>
+    </li>
+  </stages>
+</HediffDef>
+
+</Defs>

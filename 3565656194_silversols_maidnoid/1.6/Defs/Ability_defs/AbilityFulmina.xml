@@ -1,0 +1,231 @@
+<Defs>
+<AbilityDef>
+<defName>Ability_FulHE</defName>
+<label>Launch HE Shell</label>
+<iconPath>UI/Abilities/HEshell</iconPath>
+<description>Launch High Explosive Shell. Can be reloaded “immediately” by consuming 4 High Explosive shells.</description>
+<cooldownTicksRange>600000~600000</cooldownTicksRange>
+<verbProperties>
+<verbClass>Verb_CastAbility</verbClass>
+<warmupTime>6</warmupTime>
+<minRange>36</minRange>
+<range>250</range>
+<requireLineOfSight>false</requireLineOfSight>
+<noiseRadius>6</noiseRadius>
+<soundCast>Mortar_LaunchA</soundCast>
+<targetParams>
+<canTargetLocations>true</canTargetLocations>
+<canTargetPawns>true</canTargetPawns>
+<canTargetBuildings>true</canTargetBuildings>
+</targetParams>
+</verbProperties>
+<comps>
+ <li Class="SwanixMod.CompProperties_AbilityLaunchProjectileMultiNoRoof">
+    <projectileDef>Fulgor_HighExplosive</projectileDef>
+    <shotCount>4</shotCount>    
+  <shotIntervalTicks>7</shotIntervalTicks>     
+    <disallowUnderRoof>true</disallowUnderRoof>  
+ <forcedMissRadius>6</forcedMissRadius>
+  </li>
+
+ <li Class="SwanixMod.CompProperties_AbilityReloadFromStockpile">
+      <ammoDef>Shell_HighExplosive</ammoDef>
+      <ammoCountRequired>4</ammoCountRequired>
+      <minRemainingTicks>2000</minRemainingTicks>
+    </li>
+</comps>
+<hotKey>MaidgoE</hotKey>
+</AbilityDef>
+
+<AbilityDef>
+<defName>Ability_FulHE2</defName>
+<label>Launch HE Shell</label>
+<iconPath>UI/Abilities/HEshell</iconPath>
+<description>Launch High Explosive Shell. Can be reloaded “immediately” by consuming 4 High Explosive shells.</description>
+<cooldownTicksRange>600000~600000</cooldownTicksRange>
+<verbProperties>
+<verbClass>Verb_CastAbility</verbClass>
+<warmupTime>6</warmupTime>
+<minRange>36</minRange>
+<range>250</range>
+<requireLineOfSight>false</requireLineOfSight>
+<noiseRadius>6</noiseRadius>
+<soundCast>Mortar_LaunchA</soundCast>
+<targetParams>
+<canTargetLocations>true</canTargetLocations>
+<canTargetPawns>true</canTargetPawns>
+<canTargetBuildings>true</canTargetBuildings>
+</targetParams>
+</verbProperties>
+<comps>
+ <li Class="SwanixMod.CompProperties_AbilityLaunchProjectileMultiNoRoof">
+    <projectileDef>Fulgor_HighExplosive</projectileDef>
+    <shotCount>4</shotCount>    
+  <shotIntervalTicks>7</shotIntervalTicks>     
+    <disallowUnderRoof>true</disallowUnderRoof>  
+ <forcedMissRadius>6</forcedMissRadius>
+  </li>
+
+ <li Class="SwanixMod.CompProperties_AbilityReloadFromStockpile">
+      <ammoDef>Shell_HighExplosive</ammoDef>
+      <ammoCountRequired>4</ammoCountRequired>
+      <minRemainingTicks>2000</minRemainingTicks>
+    </li>
+</comps>
+<hotKey>MaidgoV</hotKey>
+</AbilityDef>
+
+<AbilityDef>
+<defName>Ability_FulEMP</defName>
+<label>Launch EMP Shell</label>
+<iconPath>UI/Abilities/EMPshell</iconPath>
+<description>Launch EMP Shell. Can be reloaded “immediately” by consuming a EMP shell.</description>
+<cooldownTicksRange>600000~600000</cooldownTicksRange>
+<verbProperties>
+<verbClass>Verb_CastAbility</verbClass>
+<warmupTime>6</warmupTime>
+<minRange>36</minRange>
+<range>250</range>
+<requireLineOfSight>false</requireLineOfSight>
+<noiseRadius>4</noiseRadius>
+<soundCast>Mortar_LaunchA</soundCast>
+<targetParams>
+<canTargetLocations>true</canTargetLocations>
+<canTargetPawns>true</canTargetPawns>
+<canTargetBuildings>true</canTargetBuildings>
+</targetParams>
+</verbProperties>
+<comps>
+ <li Class="SwanixMod.CompProperties_AbilityLaunchProjectileMultiNoRoof">
+    <projectileDef>Fulgor_EMP</projectileDef>
+    <shotCount>1</shotCount>    
+  <shotIntervalTicks>1</shotIntervalTicks>     
+    <disallowUnderRoof>true</disallowUnderRoof>  
+ <forcedMissRadius>2</forcedMissRadius>
+  </li>
+
+ <li Class="SwanixMod.CompProperties_AbilityReloadFromStockpile">
+      <ammoDef>Shell_EMP</ammoDef>
+      <ammoCountRequired>1</ammoCountRequired>
+      <minRemainingTicks>6000</minRemainingTicks>
+    </li>
+</comps>
+<hotKey>MaidgoY</hotKey>
+</AbilityDef>
+
+<AbilityDef>
+<defName>Ability_FulFF</defName>
+<label>Launch Firefoam Shell</label>
+<iconPath>UI/Abilities/FFshell</iconPath>
+<description>Launch Firefoam Shell. Can be reloaded “immediately” by consuming a Firefoam shell.</description>
+<cooldownTicksRange>600000~600000</cooldownTicksRange>
+<verbProperties>
+<verbClass>Verb_CastAbility</verbClass>
+<warmupTime>6</warmupTime>
+<minRange>25</minRange>
+<range>250</range>
+<requireLineOfSight>false</requireLineOfSight>
+<noiseRadius>5</noiseRadius>
+<soundCast>Mortar_LaunchA</soundCast>
+<targetParams>
+<canTargetLocations>true</canTargetLocations>
+<canTargetPawns>true</canTargetPawns>
+<canTargetBuildings>true</canTargetBuildings>
+</targetParams>
+</verbProperties>
+<comps>
+ <li Class="SwanixMod.CompProperties_AbilityLaunchProjectileMultiNoRoof">
+    <projectileDef>Fulgor_Firefoam</projectileDef>
+    <shotCount>1</shotCount>    
+  <shotIntervalTicks>0</shotIntervalTicks>     
+    <disallowUnderRoof>true</disallowUnderRoof>  
+ <forcedMissRadius>0</forcedMissRadius>
+  </li>
+
+ <li Class="SwanixMod.CompProperties_AbilityReloadFromStockpile">
+      <ammoDef>Shell_Firefoam</ammoDef>
+      <ammoCountRequired>1</ammoCountRequired>
+      <minRemainingTicks>6000</minRemainingTicks>
+    </li>
+</comps>
+</AbilityDef>
+
+
+<ThingDef ParentName="BaseBullet">
+<defName>Fulgor_HighExplosive</defName>
+<label>high-explosive shell</label>
+<graphicData>
+<texPath>Things/Projectile/ShellHighExplosive</texPath>
+<graphicClass>Graphic_Single</graphicClass>
+<shaderType>TransparentPostLight</shaderType>
+</graphicData>
+<thingClass>Projectile_Explosive</thingClass>
+<projectile>
+<damageDef>Bomb</damageDef>
+<!--  damage amount is the damage def default  -->
+<speed>54</speed>
+<explosionRadius>3.4</explosionRadius>
+<flyOverhead>true</flyOverhead>
+<soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+<soundExplode>MortarBomb_Explode</soundExplode>
+<soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+<soundAmbient>MortarRound_Ambient</soundAmbient>
+<preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+</projectile>
+</ThingDef>
+
+
+<ThingDef ParentName="BaseBullet">
+<defName>Fulgor_EMP</defName>
+<label>EMP shell</label>
+<graphicData>
+<texPath>Things/Projectile/ShellEMP</texPath>
+<graphicClass>Graphic_Single</graphicClass>
+<shaderType>TransparentPostLight</shaderType>
+</graphicData>
+<thingClass>Projectile_Explosive</thingClass>
+<projectile>
+<damageDef>EMP</damageDef>
+<!--  damage amount is the damage def default  -->
+<speed>54</speed>
+<explosionRadius>8.9</explosionRadius>
+<flyOverhead>true</flyOverhead>
+<soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+<soundExplode>Explosion_EMP</soundExplode>
+<soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+<soundAmbient>MortarRound_Ambient</soundAmbient>
+</projectile>
+</ThingDef>
+
+<ThingDef ParentName="BaseBullet">
+<defName>Fulgor_Firefoam</defName>
+<label>firefoam shell</label>
+<graphicData>
+<texPath>Things/Projectile/ShellFirefoam</texPath>
+<graphicClass>Graphic_Single</graphicClass>
+<shaderType>TransparentPostLight</shaderType>
+</graphicData>
+<thingClass>Projectile_Explosive</thingClass>
+<projectile>
+<damageDef>Extinguish</damageDef>
+<!--  damage amount is the damage def default  -->
+<speed>54</speed>
+<explosionRadius>8</explosionRadius>
+<flyOverhead>true</flyOverhead>
+<soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+<soundExplode>Explosion_EMP</soundExplode>
+<soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+<soundAmbient>MortarRound_Ambient</soundAmbient>
+<postExplosionSpawnThingDef>Filth_FireFoam</postExplosionSpawnThingDef>
+<postExplosionSpawnChance>1</postExplosionSpawnChance>
+<postExplosionSpawnThingCount>3</postExplosionSpawnThingCount>
+<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+<explosionEffect>ExtinguisherExplosion</explosionEffect>
+</projectile>
+</ThingDef>
+
+
+
+
+
+</Defs>

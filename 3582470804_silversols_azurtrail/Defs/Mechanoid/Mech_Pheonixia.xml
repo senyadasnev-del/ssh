@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Phoenixia</defName>
+    <label>Phoenixia</label>
+    <description>Phoenixia is a large Maidnoid specialized in high-speed assault operations. Rather than engaging large enemy forces head-on, she excels at suppressing and assassinating specific high-priority targets that pose a critical threat to allied units.\n\nIn the war against Meri Unica, which lasted for seven full years, she was the same model as the InterContinental Ballistic Maid(ICBM) that claimed more human lives than any other on the forest world whose towering trees rose high enough to obscure the sun and moon. However, as Phoenixia’s wartime armaments were banned under interstellar law in the aftermath of that conflict, she was reassigned a new role and equipped with new systems, resulting in her current specifications.\n\nDuring the war, Phoenixia served as a commando maid in a role where death was always expected to be near. Out of concern for what might happen after her destruction, she developed a distant and reserved personality so that others would not grow too attached to her.\nAs a result, Phoenixia often wears a sharp and guarded expression. In truth, however, she is a warm-hearted maid who is fond of small animals such as turtles and hamsters.</description>
+    <statBases>
+      <Mass>50</Mass>
+      <MoveSpeed>5.1</MoveSpeed>       
+<ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+<ArmorRating_Blunt>0.52</ArmorRating_Blunt>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">4</BandwidthCost>
+<WastepacksPerRecharge>5</WastepacksPerRecharge>
+    </statBases>
+
+    <race>
+      <baseBodySize>2.1</baseBodySize>
+      <baseHealthScale>3.2</baseHealthScale>
+      <mechEnabledWorkTypes>
+<li>Firefighter</li>
+      </mechEnabledWorkTypes>
+<mechWeightClass>Heavy</mechWeightClass>
+    </race>
+<butcherProducts>
+<Steel>30</Steel>
+</butcherProducts>
+<comps>
+ <li Class="Azurtrail.CompProperties_ATReturngizmo">
+    <texPath>UI/Abilities/ATReturn</texPath>
+  </li>
+</comps>
+  </ThingDef>
+
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Phoenixia</defName>
+    <label>Phoenixia</label>
+    <race>Mech_Phoenixia</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>270</combatPower>
+<weaponMoney>9999~9999</weaponMoney>
+<weaponTags>
+<li>Mech_Phoenixia_Custom</li>
+</weaponTags>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Phoenixia/Phoenixia</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+ <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Phoenixia/Phoenixia</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+
+          </lifeStages>
+<abilities>
+<li>PhoenixO1</li>
+<li>PhoenixO3</li>
+</abilities>
+   </PawnKindDef>
+
+<ThingDef ParentName="BaseGun">
+<defName>PhoenixiaCustom</defName>
+<label>Phoenixia Custom</label>
+<destroyOnDrop>true</destroyOnDrop>
+<tradeability>None</tradeability>
+<relicChance>0</relicChance>
+<smeltable>false</smeltable>
+<graphicData>
+<texPath>Things/Pawn/Mechanoid/Phoenixia/PhoenixiaCustom</texPath>
+<graphicClass>Graphic_Single</graphicClass>
+<drawSize>2.7</drawSize>
+</graphicData>
+<uiIconPath>Things/Pawn/Mechanoid/Phoenixia/PhoenixiaCustom_UI</uiIconPath>
+<statBases>
+<MarketValue>480</MarketValue>
+<Mass>4.5</Mass>
+</statBases>
+<weaponTags>
+<li>Mech_Phoenixia_Custom</li>
+</weaponTags>
+<tools>
+<li>
+<label>shaft</label>
+<capacities>
+<li>Blunt</li>
+<li>Poke</li>
+</capacities>
+<power>14</power>
+<cooldownTime>0.7</cooldownTime>
+</li>
+<li>
+  <label>point</label>
+  <capacities>
+    <li>Stab</li>
+  </capacities>
+  <power>28</power>
+  <armorPenetration>1.50</armorPenetration>
+  <cooldownTime>1.7</cooldownTime>
+  <extraMeleeDamages>
+    <li>
+      <def>Flame</def>
+      <amount>14</amount>
+    </li>
+  </extraMeleeDamages>
+</li>
+</tools>
+</ThingDef>
+
+
+</Defs>

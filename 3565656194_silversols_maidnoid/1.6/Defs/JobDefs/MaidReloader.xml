@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <JobDef>
+    <defName>ReloadAbilityFromStockpile</defName>
+    <driverClass>SwanixMod.JobDriver_ReloadAbilityFromStockpile</driverClass>
+   
+ <reportString>recharging ability.</reportString>
+
+    <casualInterruptible>true</casualInterruptible>
+    <playerInterruptible>true</playerInterruptible>
+    <alwaysShowWeapon>true</alwaysShowWeapon>
+  </JobDef>
+</Defs>
+	

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Shepherdi</defName>
+    <label>Shepherdi</label>
+    <description>Shepherdi is a large Maidnoid specialized in emergency protection and rescue. This model recreates an earlier design developed to respond as quickly as possible to sudden attacks, mass casualties, and other crisis situations.\n\nMore than a thousand years ago, the name of SilverTech’s air force unit was not the 'Azurtrail' squadron, but the '002 Shepherdi Company'. Though she did not possess the exceptional individual combat talent of Azurtrail, but she fulfilled the role of leader flawlessly through her warmth, attentiveness, and meticulous nature. \n\nThen, one day, a conflict broke out between the planetary development corporation 'Meri Unica' and a refugee group made up entirely of young children. During the attempt to mediate the situation, Shepherdi was completely destroyed while shielding the children under concentrated fire from Meri Unica, whose actions violated interstellar law. This incident became the opening act of the Seven-Year War, and the tragedy that would ultimately turn 'Dagger Raven' into a soulless killing machine.</description>
+    <statBases>
+      <Mass>48</Mass>
+      <MoveSpeed>4.1</MoveSpeed>       
+<ArmorRating_Sharp>0.51</ArmorRating_Sharp>
+<ArmorRating_Blunt>0.42</ArmorRating_Blunt>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">3</BandwidthCost>
+<WastepacksPerRecharge>5</WastepacksPerRecharge>
+    </statBases>
+
+    <race>
+      <baseBodySize>2.0</baseBodySize>
+      <baseHealthScale>2.0</baseHealthScale>
+      <mechEnabledWorkTypes>
+      <li>Doctor</li>
+   <li>Childcare</li>
+<li>Firefighter</li>
+      </mechEnabledWorkTypes>
+<mechWorkTypePriorities>
+<Firefighter>1</Firefighter>
+<Doctor>1</Doctor>
+<Childcare>2</Childcare>
+</mechWorkTypePriorities>
+<mechWeightClass>Heavy</mechWeightClass>
+
+    </race>
+<butcherProducts>
+<Steel>30</Steel>
+</butcherProducts>
+<comps>
+ <li Class="Azurtrail.CompProperties_ATReturngizmo">
+    <texPath>UI/Abilities/ATReturn</texPath>
+  </li>
+<li Class="CompProperties_ProjectileInterceptor">
+<radius>3.9</radius>
+<interceptGroundProjectiles>true</interceptGroundProjectiles>
+<color>(0.4, 0.4, 0.4)</color>
+<reactivateEffect>BulletShieldGenerator_Reactivate</reactivateEffect>
+<activeSound>BulletShield_Ambience</activeSound>
+<hitPoints>180</hitPoints>
+<hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
+<chargeDurationTicks>5400</chargeDurationTicks>
+<!--  90s  -->
+<drawWithNoSelection>True</drawWithNoSelection>
+<disarmedByEmpForTicks>1500</disarmedByEmpForTicks>
+<gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+</li>
+</comps>
+  </ThingDef>
+
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Shepherdi</defName>
+    <label>Shepherdi</label>
+    <race>Mech_Shepherdi</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>180</combatPower>
+<weaponMoney>9999~9999</weaponMoney>
+<weaponTags>
+<li>ShepherdiCustom</li>
+</weaponTags>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Shepherdi/Shepherdi</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+ <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Shepherdi/Shepherdi</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+          </lifeStages>
+<abilities>
+<li>ShepherdiO1</li>
+<li>ShepherdiO3</li>
+</abilities>
+   </PawnKindDef>
+
+
+<ThingDef ParentName="BaseGun">
+<defName>ShepherdiCustom</defName>
+<label>Shepherdi Custom</label>
+<description>A gamma ray laser which fires a sweeping beam. The narrow, high-energy beam can pierce thick armor and ignite targets.</description>
+<destroyOnDrop>true</destroyOnDrop>
+<tradeability>None</tradeability>
+<relicChance>0</relicChance>
+<smeltable>false</smeltable>
+<graphicData>
+  <texPath>Things/Pawn/Mechanoid/Shepherdi/ShepherdiCustom</texPath>
+<graphicClass>Graphic_Single</graphicClass>
+<drawSize>1.7</drawSize>
+</graphicData>
+<uiIconPath>Things/Pawn/Mechanoid/Shepherdi/ShepherdiCustom_UI</uiIconPath>
+<statBases>
+<WorkToMake>47000</WorkToMake>
+<Mass>4</Mass>
+<AccuracyTouch>0.90</AccuracyTouch>
+<AccuracyShort>0.99</AccuracyShort>
+<AccuracyMedium>0.95</AccuracyMedium>
+<AccuracyLong>0.75</AccuracyLong>
+<RangedWeapon_Cooldown>1.9</RangedWeapon_Cooldown>
+</statBases>
+<verbs>
+<li>
+<verbClass>Verb_Shoot</verbClass>
+<hasStandardCommand>true</hasStandardCommand>
+<defaultProjectile>Bullet_Shepherdi</defaultProjectile>
+<warmupTime>1.1</warmupTime>
+<range>31.9</range>
+<burstShotCount>3</burstShotCount>
+<ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+<soundCast>Shot_AssaultRifle</soundCast>
+<soundCastTail>GunTail_Medium</soundCastTail>
+<muzzleFlashScale>1</muzzleFlashScale>
+</li>
+</verbs>
+<weaponTags>
+<li>ShepherdiCustom</li>
+</weaponTags>
+<tools>
+<li>
+<label>barrel</label>
+<capacities>
+<li>Blunt</li>
+<li>Poke</li>
+</capacities>
+<power>9</power>
+<cooldownTime>2</cooldownTime>
+</li>
+</tools>
+</ThingDef>
+
+<ThingDef ParentName="BaseBullet">
+<defName>Bullet_Shepherdi</defName>
+<label>Shepherdi Custom</label>
+<graphicData>
+<texPath>Things/Projectile/Bullet_Small</texPath>
+<graphicClass>Graphic_Single</graphicClass>
+</graphicData>
+<projectile>
+<damageDef>Bullet</damageDef>
+<damageAmountBase>11</damageAmountBase>
+<armorPenetrationBase>0.5</armorPenetrationBase>
+    <speed>90</speed>
+</projectile>
+
+</ThingDef>
+
+
+</Defs>

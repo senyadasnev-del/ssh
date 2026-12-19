@@ -1,0 +1,66 @@
+<Defs>
+  <AbilityDef>
+    <defName>Sortie_GalatineDrive</defName>
+    <label>Prominence Focusing</label>
+    <description>This is the primary function of the solar concentration engine, the Galatine Drive. It absorbs and stores all nearby flames. This unstable energy is then released in full as explosive force during the next leaping attack.</description>
+    <iconPath>Things/Pawn/Mechanoid/MGalatine/MGalatine_south</iconPath>
+<cooldownTicksRange>750</cooldownTicksRange>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+
+    <targetRequired>false</targetRequired>
+  <verbProperties>
+  <verbClass>Verb_CastAbility</verbClass>
+  <warmupTime>1.6</warmupTime>
+  <requireLineOfSight>false</requireLineOfSight>
+  <drawAimPie>false</drawAimPie>
+  <range>6.9</range>
+  <targetParams>
+    <canTargetSelf>true</canTargetSelf>
+  </targetParams>
+
+</verbProperties>
+
+    <comps>
+      <li Class="Sortie.CompProperties_AbilityEffect_GalatineDrive" />
+    </comps>
+
+   <hotKey>MaidgoE</hotKey>
+  </AbilityDef>
+
+  <AbilityDef>
+    <defName>GalatineDive</defName>
+    <label>Galatine Dive</label>
+    <description>Leaps to the target location. If flames are stored in the Galatine Drive, all stored flames are consumed to deal massive explosive damage within a small area around the landing point.</description>
+  <iconPath>UI/Abilities/MechLongJump</iconPath>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+
+    <targetRequired>true</targetRequired>
+    <hostile>true</hostile>
+
+    <cooldownTicksRange>1500</cooldownTicksRange>
+
+    <verbProperties>
+      <verbClass>Verb_CastAbilityJump</verbClass>
+      <range>25</range>
+<flightEffecterDef>JumpMechFlightEffect</flightEffecterDef>
+<soundLanding>JumpMechLand</soundLanding>
+      <requireLineOfSight>true</requireLineOfSight>
+      <warmupTime>0.6</warmupTime>
+      <drawAimPie>false</drawAimPie>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+      <li Class="Sortie.CompProperties_AbilityEffect_GalatineJumpBurst">
+        <burstRadius>2.9</burstRadius>
+      </li>
+    </comps>
+
+    <hotKey>MaidgoV</hotKey>
+  </AbilityDef>
+</Defs>

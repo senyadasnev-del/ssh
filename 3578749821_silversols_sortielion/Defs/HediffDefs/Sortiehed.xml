@@ -1,0 +1,42 @@
+<Defs>
+<HediffDef>
+  <defName>ST01connect</defName>
+  <label>Connect : ST-01</label>
+  <description>ST-01 Sortielion, standing by in orbit, handles this mechanoid’s computations on its behalf.</description>
+  <hediffClass>Sortie.Hediff_ST01connect</hediffClass>
+  <defaultLabelColor>(0.5, 0.9, 1)</defaultLabelColor>
+  <initialSeverity>1.0</initialSeverity>
+  <maxSeverity>1.0</maxSeverity>
+  <stages>
+    <li>
+      <label>optimized</label>
+      <statOffsets>
+        <BandwidthCost>-4</BandwidthCost>
+      </statOffsets>
+    </li>
+  </stages>
+</HediffDef>
+
+<HediffDef>
+  <defName>gogoArondight</defName>
+  <label>LIMITER OFF</label>
+ <description>LIMITER OFF, ENGAGE!</description>
+  <hediffClass>HediffWithComps</hediffClass>
+  <isBad>false</isBad>
+  <stages>
+    <li>
+      <statFactors>
+        <MechEnergyUsageFactor>120.0</MechEnergyUsageFactor>
+    <MeleeCooldownFactor>0.2</MeleeCooldownFactor>
+      </statFactors>
+         <statOffsets>
+        <MoveSpeed>8.2</MoveSpeed>
+        <MeleeHitChance>6.0</MeleeHitChance>
+        <ArmorRating_Sharp>1.1</ArmorRating_Sharp>
+        <ArmorRating_Blunt>1.1</ArmorRating_Blunt>
+      </statOffsets>
+    </li>
+  </stages>
+</HediffDef>
+
+</Defs>

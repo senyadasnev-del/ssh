@@ -1,0 +1,43 @@
+<Defs>
+  <RecipeDef ParentName="LightMechanoidRecipe">
+    <defName>Gestate_Mech_Marinecrew</defName>
+    <label>Gestate Marinecrew</label>
+    <description>Gestate a Marinecrew.</description>
+  <recipeUsers Inherit="False">
+      <li>MechGestator</li>
+    </recipeUsers>
+    <products>
+<Mech_Marinecrew>1</Mech_Marinecrew>
+</products>
+
+    <ingredients Inherit="False">
+      <li>
+<filter>
+<thingDefs>
+<li>Steel</li>
+</thingDefs>
+</filter>
+<count>100</count>
+</li>
+   <li>
+<filter>
+<thingDefs>
+<li>GravlitePanel</li>
+</thingDefs>
+</filter>
+<count>2</count>
+</li>
+ <li>
+<filter>
+<thingDefs>
+<li>SubcoreBasic</li>
+</thingDefs>
+</filter>
+<count>1</count>
+</li>
+  </ingredients>
+    <descriptionHyperlinks><ThingDef>Mech_Marinecrew</ThingDef></descriptionHyperlinks>
+  </RecipeDef>
+
+
+</Defs>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Azurtrail</defName>
+    <label>Azurtrail</label>
+    <description>Azurtrail is the Second Head Maid of SilverTech Heavy Industries. With her remarkable flying skills, she is responsible for supply and reconnaissance operations. and when there is no urgent work to do, she takes care of more “maid-like” duties such as cleaning and childcare.\n\nDespite her calm appearance, she is extremely obsessed with material wealth. If you prepare enough silver, she will carry out even the most absurd requests without hesitation, such as asking her to strangle your neck with her thighs. For your reference, sir, every commander who was strangled by her plasteel legs died an honorable death on the spot.\n\nIn the past, there was a time when she was called a soulless killing machine, but under the influence of her eldest sister, she developed the friendly and sociable personality she has now.</description>
+    <statBases>
+      <Mass>75</Mass>
+      <MoveSpeed>3.8</MoveSpeed>       
+<ArmorRating_Blunt>0.22</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.45</ArmorRating_Sharp>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">1</BandwidthCost>
+<WastepacksPerRecharge>0</WastepacksPerRecharge>
+    </statBases>
+
+    <race>
+      <baseBodySize>1.4</baseBodySize>
+      <baseHealthScale>0.8</baseHealthScale>
+      <mechEnabledWorkTypes>
+      <li>Cleaning</li>
+   <li>Childcare</li>
+<li>Firefighter</li>
+      </mechEnabledWorkTypes>
+<mechWorkTypePriorities>
+<Firefighter>1</Firefighter>
+<Cleaning>1</Cleaning>
+<Childcare>2</Childcare>
+</mechWorkTypePriorities>
+
+    </race>
+<butcherProducts>
+<Steel>30</Steel>
+<SubcoreAzur>1</SubcoreAzur>
+</butcherProducts>
+<comps>
+  <li Class="Azurtrail.CompProperties_FlyReturnPayload">
+    <clearAfterUse>true</clearAfterUse>
+  </li>
+  <li Class="Azurtrail.CompProperties_FlyReturnCallTrader" />
+<li Class="Azurtrail.CompProperties_FlyReturnCallQuest"/>
+</comps>
+  </ThingDef>
+
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Azurtrail</defName>
+    <label>Azurtrail</label>
+    <race>Mech_Azurtrail</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>60</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Azurtrail/Azurtrail</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+ <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Azurtrail/Azurtrail</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+
+          </lifeStages>
+<abilities>
+  <li>AT_Mech_FlyAwayReturn</li>
+<li>AT_Mech_FlyAwayReturn2</li>
+<li>AT_Mech_FlyAwayReturn3</li>
+</abilities>
+   </PawnKindDef>
+</Defs>

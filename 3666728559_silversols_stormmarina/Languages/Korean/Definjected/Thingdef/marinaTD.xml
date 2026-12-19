@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Mech_Marinecrew.label>마린크루</Mech_Marinecrew.label>
+  <Mech_Marinecrew.description>마린크루는 마리나 소대의 막내로 외부 지역에서 자원을 수집하는 임무를 맡습니다. 낮은 단가로 대량생산이 가능하지만, 마리나와 달리 조종 능력은 없습니다.\n\n마리나의 중력부양선 조종을 돕습니다. 최대 4기까지, 크루가 존재하는 수 만큼 마리나의 중력부양선 조종 효율이 증가합니다.</Mech_Marinecrew.description>
+  <Gun_SailorCustom.label>마린크루 커스텀</Gun_SailorCustom.label>
+  <Gun_SailorCustom.tools.0.label>총열</Gun_SailorCustom.tools.0.label>
+  <Gun_SailorCustom.verbs.0.label>마린크루 커스텀</Gun_SailorCustom.verbs.0.label>
+
+  <Mech_Seiren.label>세이렌</Mech_Seiren.label>
+  <Mech_Seiren.description>세이렌은 스톰마리나 소대의 부조종사입니다. 원래는 아이를 돌보는 가정용 메이드로 개발되었으나 아이의 아버지를 유혹한다는 클레임이 계속 접수되어 전량 회수되었고, 결국 그녀에게 더 적합한 직무에 재배치되었습니다. \n...부디 당신의 정착지에서는 문제를 일으키지 않기를 바랍니다.\n\n중력부양선을 조종할 수 있으며, 중력부양선 범위 내에서 각종 능력치가 아주 크게 상승합니다.\n중력구동기가 활성화되어 있을 경우, 가장 먼저 배양된 세이렌의 대역폭 비용이 2 감소합니다.</Mech_Seiren.description>
+
+  <SeirenCustom.label>세이렌 커스텀</SeirenCustom.label>
+  <SeirenCustom.description>이 도끼의 손잡이에는 'SEIRAN'이라는 이름이 새겨져 있습니다. 맞습니다. 세이란입니다. \n세이렌의 담당자가 귀가 더 밝았거나, 세이렌이 더 꼼꼼했다면 그녀의 코드네임은 제대로 SEIRAN이 되었을 텐데 말이에요.</SeirenCustom.description>
+  <SeirenCustom.tools.0.label>도끼날</SeirenCustom.tools.0.label>
+  <Gun_SeirenCustom.verbs.0.label>세이렌 커스텀</Gun_SeirenCustom.verbs.0.label>
+
+
+  <Mech_Marina.label>스톰마리나</Mech_Marina.label>
+  <Mech_Marina.description>ST-05 스톰마리나는 실버테크 개척 함대의 함장입니다. 본인은 이름의 '스톰' 부분이 촌스럽다고 생각해 풀네임으로 불리는걸 별로 좋아하지 않습니다. 때때로 직설적이고 융통성이 없는 면도 있지만 ST-06 마그나 포트리스가 콘스티를 괴롭히다가 테크레기나에게 한 손으로 구겨지는걸 본 이후로는 협력적인 태도를 유지하고 있습니다.\n\n중력부양선을 조종할 수 있으며, 비교적 작은 범위 내의 메카노이드를 지휘할 수 있습니다.\n\n궤도 위에서 대기중인 스톰마리나의 본체가 가장 먼저 정착지에 합류한 마리나 1기의 대역폭 비용을 대신 부담합니다.</Mech_Marina.description>
+
+  <Gun_MarinaCustom.label>마리나 커스텀</Gun_MarinaCustom.label>
+  <Gun_MarinaCustom.description>스톰마리나 전용으로 커스터마이즈된 소총입니다. 이름의 '스톰' 부분은 거친 돌로 긁어낸 듯한 스크래치로 뒤덮여 있습니다.</Gun_MarinaCustom.description>
+  <Gun_MarinaCustom.tools.0.label>총열</Gun_MarinaCustom.tools.0.label>
+  <Gun_MarinaCustom.verbs.0.label>마리나 커스텀</Gun_MarinaCustom.verbs.0.label>
+
+  <Mech_Phantomsail.label>팬텀세일</Mech_Phantomsail.label>
+  <Mech_Phantomsail.description>넘버링 ST-04, 팬텀세일입니다. 탐사와 실내 전투에 유용한 기능을 갖춘, 개방적인 성격의 돌격대장입니다. 평시에는 조리, 가공 작업을 맡고 한가할 때는 낚시를 하며 시간을 보냅니다. \n\n그녀는 원래 실버테크의 개척 선단의 선장으로써 개발되고 있던 메이드노이드였으나, 개발 도중 어떤 사고뭉치 메이드 때문에 발발한 우주전쟁에 투입되기 위해 전투 기능만을 급하게 장비해 롤아웃되어 현재의 모습이 되었습니다. 상황이 정리된 후 팬텀세일의 데이터를 추가해 만들어진 ST-05와는 자매 관계라고 할 수 있겠습니다. \n정작 그 마리나는 "나랑 똑같은 얼굴을 하고선 치녀대잔치를 벌이고 있으니 진짜 돌아버리겠어-!"라며 매일같이 절규하고 있습니다.</Mech_Phantomsail.description>
+
+ <Gun_PhantomsailCustom.label>팬텀세일 커스텀</Gun_PhantomsailCustom.label>
+  <Gun_PhantomsailCustom.description>팬텀세일 전용으로 커스터마이즈된,\n정밀 조준보다는 위력적이고 빠른 사격에 모든 포텐셜을 몰아넣은 특제 산탄총입니다. 좁은 장소에서의 사격전에 효과적입니다.\n\n"오, 마리나를 '마리'라고 부르는구나. 그러면 이 누나야는 팬ㅌ-*스톰마리나의 날카로운 비명과 돌격소총을 난사하는 소리*</Gun_PhantomsailCustom.description>
+  <Gun_PhantomsailCustom.tools.0.label>총열</Gun_PhantomsailCustom.tools.0.label>
+  <Gun_PhantomsailCustom.verbs.0.label>팬텀세일 커스텀</Gun_PhantomsailCustom.verbs.0.label>
+
+
+  <Bullet_Redbean.label>컴팩트 봄버</Bullet_Redbean.label>
+
+
+  <MarinaTransportPod.label>스톰마린 포드</MarinaTransportPod.label>
+  <MarinaTransportPod.description>사람, 동물, 물품을 실을 수 있는 수송 포드입니다.</MarinaTransportPod.description>
+
+  <ActiveDropPodMarina.label>스톰마린 포드</ActiveDropPodMarina.label>
+  <DropPodLeavingMarina.label>스톰마린 포드</DropPodLeavingMarina.label>
+  <DropPodIncomingMarina.label>스톰마린 포드</DropPodIncomingMarina.label>
+
+
+
+  <SubcoreMarina.label>스톰마린 서브코어</SubcoreMarina.label>
+  <SubcoreMarina.description>스톰마린 서브코어는 메카노이드 자체 부품 관리는 물론 훨씬 더 큰 기계 장비까지 다룰 수 있는 모든 역량을 갖추고 있습니다. 균형 감각, 시각 데이터 분석, 그리고 약간의 인내심까지도 빠짐없이 담겨 있습니다. \n심해를 닮은 이 서브코어는 호기심과 명예욕으로 가득 차 있습니다.</SubcoreMarina.description>
+</LanguageData>

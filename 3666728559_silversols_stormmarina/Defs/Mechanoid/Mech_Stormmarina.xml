@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Marina</defName>
+    <label>StormMarina</label>
+   <description>ST-05 Storm Marina, the captain of the SilverTech pioneer fleet. She thinks the “Storm” part of her name sounds tacky, so she does not like being called by her full name. She can be blunt and inflexible at times, but after seeing ST-06 Magna Fortress bully Consti and then get crushed with one hand by TechRegina, she has kept a cooperative attitude ever since.\n\nShe can pilot a gravship and command mechanoids within a relatively small area.\n\nStormMarina’s main body- standing by in orbit, covers the bandwidth cost of the first Marina unit to join the settlement.</description>
+
+    <statBases>
+      <Mass>78</Mass>
+      <MoveSpeed>4.6</MoveSpeed>       
+<ArmorRating_Blunt>0.24</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.54</ArmorRating_Sharp>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">3</BandwidthCost>
+<WastepacksPerRecharge>0</WastepacksPerRecharge>
+  <HackingSpeed>1.21</HackingSpeed>
+<MechRepairSpeed>1.35</MechRepairSpeed>
+  <PilotingAbility>1.42</PilotingAbility>
+<FoodPoisonChance>0</FoodPoisonChance>
+    </statBases>
+    <race>
+      <baseBodySize>1.3</baseBodySize>
+      <baseHealthScale>1.5</baseHealthScale>
+ <mechEnabledWorkTypes>
+<li>Mining</li>
+<li>Smithing</li>
+<li>Cleaning</li>
+<li>Firefighter</li>
+  </mechEnabledWorkTypes>
+<mechWorkTypePriorities>
+<Firefighter>1</Firefighter>
+<Mining>2</Mining>
+</mechWorkTypePriorities>
+<waterCellCost>1</waterCellCost>
+<mechFixedSkillLevel>13</mechFixedSkillLevel>
+    </race>
+<butcherProducts>
+      <Steel>30</Steel>
+       </butcherProducts>
+<comps>
+  <li Class="proj.vivian.CompProperties_MaidRelay">
+    <relayRadius>22.9</relayRadius>
+  </li>
+</comps>
+  </ThingDef>
+
+<ThingDef ParentName="BaseGun">
+<defName>Gun_MarinaCustom</defName>
+<label>Marina Custom</label>
+ <description>Rifle customized exclusively for Stormmarina. For some reason, the 'Storm' part is covered with a mass of scratches, as if gouged out with a rough stone.</description>
+<destroyOnDrop>true</destroyOnDrop>
+<tradeability>None</tradeability>
+<relicChance>0</relicChance>
+<smeltable>false</smeltable>
+<graphicData>
+<texPath>Things/Item/Equipment/MarinaCustom/MarinaCustom</texPath>
+<graphicClass>Graphic_Single</graphicClass>
+<drawSize>1.6</drawSize>
+</graphicData>
+<uiIconPath>Things/Item/Equipment/MarinaCustom/MarinaCustom_UI</uiIconPath>
+<statBases>
+<MarketValue>340</MarketValue>
+<Mass>3.5</Mass>
+<AccuracyTouch>0.8</AccuracyTouch>
+<AccuracyShort>0.86</AccuracyShort>
+<AccuracyMedium>0.96</AccuracyMedium>
+<AccuracyLong>0.9</AccuracyLong>
+<RangedWeapon_Cooldown>1.60</RangedWeapon_Cooldown>
+</statBases>
+<weaponTags>
+ <li>Marina_Custom</li>
+</weaponTags>
+<tools>
+<li>
+<label>barrel</label>
+<capacities>
+<li>Blunt</li>
+
+<li>Poke</li>
+</capacities>
+<power>16</power>
+<cooldownTime>0.7</cooldownTime>
+</li>
+</tools>
+<verbs Inherit="False">
+<li>
+<verbClass>Verb_Shoot</verbClass>
+<hasStandardCommand>true</hasStandardCommand>
+<defaultProjectile>Bullet_AssaultRifle</defaultProjectile>
+<warmupTime>1.3</warmupTime>
+<range>33</range>
+<burstShotCount>5</burstShotCount>
+<ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+<muzzleFlashScale>9</muzzleFlashScale>
+<soundCast>Shot_AssaultRifle</soundCast>
+<soundCastTail>GunTail_Medium</soundCastTail>
+<requireLineOfSight>true</requireLineOfSight>
+<stopBurstWithoutLos>true</stopBurstWithoutLos>
+<targetParams>
+<canTargetPawns>true</canTargetPawns>
+<canTargetBuildings>true</canTargetBuildings>
+</targetParams>
+</li>
+</verbs>
+</ThingDef>
+
+
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Marina</defName>
+    <label>StormMarina</label>
+    <race>Mech_Marina</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>170</combatPower>
+    <weaponMoney>9999~9999</weaponMoney>
+    <weaponTags>
+      <li>Marina_Custom</li>
+    </weaponTags>
+
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Marina/Marina</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.7</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Marina/Marina</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.7</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <abilities>
+ <li>Simple_MarineOrder</li>
+ <li>Marinatune</li>
+    </abilities>
+  </PawnKindDef>
+</Defs>

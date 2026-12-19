@@ -1,0 +1,13 @@
+ <Defs>
+<WorkGiverDef>
+  <defName>Stormmarina_TuneGravEngine</defName>
+  <label>tune grav engine</label>
+  <giverClass>StormMarina.WorkGiver_TuneGravEngine</giverClass>
+  <workType>Smithing</workType>
+  <workTags>Crafting</workTags>
+  <priorityInType>90</priorityInType>
+  <scanThings>true</scanThings>
+  <verb>tune grav engine</verb>
+  <gerund>tuning grav engine</gerund>
+</WorkGiverDef>
+</Defs>

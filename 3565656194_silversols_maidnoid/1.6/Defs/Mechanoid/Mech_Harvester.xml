@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Harvester</defName>
+    <label>Harvester</label>
+    <description>Harvester, a medium-class delinquent nun Maid who performs farming and medical work. She uses special sniper rounds that trigger a small pulse explosion on impact. She was created based on the data of Mayumi, a fox-kin mercenary and former colleague of the developer Silversol.\n\n“Yeah, Mayumi loved harvest day the most.”\n“Anyone who loves farming would.”\n“No… she enjoyed harvesting things like livers and lungs. She was a doctor, actually.”</description>
+    <statBases>
+      <Mass>60</Mass>
+      <MoveSpeed>4.4</MoveSpeed>   
+  <ShootingAccuracyPawn>0.97</ShootingAccuracyPawn>    
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">3</BandwidthCost>
+<ArmorRating_Blunt>0.23</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.56</ArmorRating_Sharp>
+<PlantHarvestYield>1.4</PlantHarvestYield>
+    </statBases>
+    <race>
+      <baseBodySize>1.2</baseBodySize>
+      <baseHealthScale>1</baseHealthScale>
+<mechEnabledWorkTypes>
+<li>PlantCutting</li>
+<li>Growing</li>
+<li>Doctor</li>
+  <li>Firefighter</li>
+</mechEnabledWorkTypes>
+
+<mechWorkTypePriorities>
+  <Doctor>1</Doctor>
+ <Firefighter>2</Firefighter>
+ <PlantCutting>2</PlantCutting>
+</mechWorkTypePriorities>
+<mechFixedSkillLevel>16</mechFixedSkillLevel>
+    </race>
+  </ThingDef>
+
+
+<ThingDef ParentName="BaseBullet">
+  <defName>Bullet_Harvester</defName>
+  <label>Mayumi Special</label>
+
+  <thingClass>proj.vivian.Projectile_EmpBurstOnImpact</thingClass>
+
+  <comps>
+    <li Class="proj.vivian.CompProperties_EmpBurstOnImpact">
+      <radius>1.5</radius>
+      <empDamage>50</empDamage>
+    </li>
+  </comps>
+
+  <graphicData>
+    <texPath>Things/Projectile/Bullet_Big</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+  </graphicData>
+
+  <projectile>
+    <damageDef>Bullet</damageDef>
+    <damageAmountBase>25</damageAmountBase>
+    <stoppingPower>4.0</stoppingPower>
+    <speed>100</speed>
+  </projectile>
+</ThingDef>
+
+ 
+  <ThingDef ParentName="BaseGun">
+    <defName>Gun_HarvesterCustom</defName>
+    <label>Harvester Custom</label>
+   <description>Sniper rifle designed for the Harvester. It uses custom sniper rounds called “Mayumi Special.”\n\nThese rounds emit an electronic pulse upon impact, disabling nearby electronic devices. However, to prevent friendly fire, they will not activate if a friendly signal is detected nearby.</description>
+<destroyOnDrop>true</destroyOnDrop>
+<tradeability>None</tradeability>
+  <relicChance>0</relicChance>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>Things/Item/Equipment/HarvesterCustom/HarvesterCustom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>	
+      <drawSize>1.6</drawSize>
+    </graphicData>
+<statBases>
+<MarketValue>400</MarketValue>
+<Mass>8</Mass>
+<AccuracyTouch>0.84</AccuracyTouch>
+<AccuracyShort>1</AccuracyShort>
+<AccuracyMedium>1</AccuracyMedium>
+<AccuracyLong>0.94</AccuracyLong>
+<RangedWeapon_Cooldown>2.2</RangedWeapon_Cooldown>
+</statBases>   
+ <uiIconPath>Things/Item/Equipment/HarvesterCustom/HarvesterCustom_UI</uiIconPath>
+  <weaponTags>
+     <li>Mech_HarvesterGun_Custom</li>
+</weaponTags>
+
+  <verbs Inherit="False">
+<li>
+<verbClass>Verb_Shoot</verbClass>
+<hasStandardCommand>true</hasStandardCommand>
+<defaultProjectile>Bullet_Harvester</defaultProjectile>
+<warmupTime>1.1</warmupTime>
+<range>52</range>
+<burstShotCount>2</burstShotCount>
+<ticksBetweenBurstShots>14</ticksBetweenBurstShots>
+<soundCast>Shot_SniperRifle</soundCast>
+<soundCastTail>GunTail_Heavy</soundCastTail>
+<muzzleFlashScale>9</muzzleFlashScale>
+</li>
+</verbs>
+<tools>
+<li>
+<label>stock</label>
+<capacities>
+<li>Blunt</li>
+</capacities>
+<power>9</power>
+<cooldownTime>2</cooldownTime>
+</li>
+<li>
+<label>barrel</label>
+<capacities>
+<li>Blunt</li>
+<li>Poke</li>
+</capacities>
+<power>9</power>
+<cooldownTime>2</cooldownTime>
+</li>
+</tools>
+</ThingDef>
+
+
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Harvester</defName>
+    <label>Harvester</label>
+    <race>Mech_Harvester</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>162</combatPower>
+    <weaponMoney>9999~9999</weaponMoney>
+    <weaponTags>
+       <li>Mech_HarvesterGun_Custom</li>
+    </weaponTags>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Harvester/Harvester</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Harvester/Harvester</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+</Defs>

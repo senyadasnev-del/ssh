@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <JobDef>
+    <defName>SteelVivianResearch</defName>
+    <driverClass>SteelVivian.JobDriver_SteelVivianResearch</driverClass>
+    <reportString>researching.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>SteelVivianLongRangeScan</defName>
+    <driverClass>SteelVivian.JobDriver_SteelVivianLongRangeScan</driverClass>
+    <reportString>scanning at TargetA.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>SteelVivianGroundPenetratingScan</defName>
+    <driverClass>SteelVivian.JobDriver_SteelVivianGroundPenetratingScan</driverClass>
+    <reportString>scanning at TargetA.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>SteelVivianHack</defName>
+    <driverClass>SteelVivian.JobDriver_SteelVivianHack</driverClass>
+    <reportString>hacking TargetA.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+</Defs>

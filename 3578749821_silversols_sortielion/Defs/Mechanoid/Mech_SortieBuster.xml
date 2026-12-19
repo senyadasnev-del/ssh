@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_SortieBuster</defName>
+    <label>SortieBuster</label>
+    <description>This is final version of SortieLion, the First Head Maid. More precisely, it is a recreation of Sortielion at the height of her prime, when she was at her most cold-headed and battle-driven. She makes full use of her special deployment authority and carries a custom device derived from the Archotech Recording Crystal, allowing her to replicate mechanoid weapons.\nAt this stage, Sortie was a cold-headed commander and an exceptional soldier but she gave no thought to the burden placed on the mechanitor. That was simply the kind of person she was then.\n\nDuring the space war between Silvertech Heavy Industries and Shen-long Heavy Industries, Sortielion froze for a moment in fear of an overwhelmingly powerful enemy. As a result, Parvati-First and ST-04 PhantomSail, who were fighting alongside her, lost more than 80% of their bodies. This incident rapidly transformed Sortielion’s cognitive model, leading to the form seen here.</description>
+    <statBases>
+      <Mass>75</Mass>
+      <MoveSpeed>4.28</MoveSpeed>       
+<ArmorRating_Blunt>0.78</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.82</ArmorRating_Sharp>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">10</BandwidthCost>
+<MeleeHitChance>5.0</MeleeHitChance>
+<MeleeDodgeChance>2</MeleeDodgeChance>
+<WastepacksPerRecharge>0</WastepacksPerRecharge>
+<MechEnergyLossPerHP MayRequire="Ludeon.RimWorld.Biotech">0.01</MechEnergyLossPerHP>
+    </statBases>
+    <race>
+      <baseBodySize>2</baseBodySize>
+      <baseHealthScale>4</baseHealthScale>
+ <mechEnabledWorkTypes>
+<li>Construction</li>
+<li>Crafting</li>
+<li>Firefighter</li>
+  </mechEnabledWorkTypes>
+<mechWorkTypePriorities>
+<Firefighter>1</Firefighter>
+<Crafting>2</Crafting>
+</mechWorkTypePriorities>
+<mechFixedSkillLevel>17</mechFixedSkillLevel>
+    </race>
+<butcherProducts>
+      <Steel>25</Steel>
+      <Subcorelion>1</Subcorelion>
+    </butcherProducts>
+ <comps>
+  <li Class="Sortie.CompProperties_SortieStoredWeapon" />
+<li Class="proj.vivian.CompProperties_MaidRelay">
+<relayRadius>29.9</relayRadius>
+</li>
+</comps>
+<damageMultipliers>
+<li>
+<damageDef>Vaporize</damageDef>
+<multiplier>0.15</multiplier>
+</li>
+</damageMultipliers>
+  </ThingDef>
+
+
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_SortieBuster</defName>
+    <label>SortieBuster</label>
+    <race>Mech_SortieBuster</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>570</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/SortieBuster/SortieBuster</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/SortieBuster/SortieBuster</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  <abilities>
+      <li>Sortiecallfour</li> 
+      <li>Sortiecallfive</li>
+      <li>BusterCopy</li>  
+    </abilities>
+  </PawnKindDef>
+
+
+</Defs>

@@ -1,0 +1,80 @@
+<Defs>
+<AbilityDef>
+<defName>ChangeroverA</defName>
+<label>Black dive bomber</label>
+<description>Equip the mid-range heavy weapon “Black Dive Bomber,” which triggers small explosions on impact.</description>
+<iconPath>Things/Item/Equipment/CountiCustom/CountiCustomA_UI</iconPath>
+<cooldownTicksRange>600</cooldownTicksRange>
+<targetRequired>false</targetRequired>
+<hostile>false</hostile>
+<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+<verbProperties>
+<verbClass>Verb_CastAbility</verbClass>
+<warmupTime>1</warmupTime>
+<range>0.1</range>
+<drawAimPie>false</drawAimPie>
+<targetParams>
+<canTargetSelf>true</canTargetSelf>
+</targetParams>
+</verbProperties>
+<comps>
+<li Class="proj.vivian.CompProperties_AbilityEffectSwitchWeapon">
+  <weaponDefName>Gun_CountiCustomA</weaponDefName>
+</li>
+</comps>
+<hotKey>MaidgoE</hotKey>
+<groupAbility>true</groupAbility>
+</AbilityDef>
+<AbilityDef>
+<defName>ChangeroverB</defName>
+<label>Firefly Phenomenon</label>
+<description>Equip the assault rifle “Firefly Phenomenon,” which deals additional fire damage.</description>
+<iconPath>Things/Item/Equipment/CountiCustom/CountiCustomB_UI</iconPath>
+<cooldownTicksRange>600</cooldownTicksRange>
+<targetRequired>false</targetRequired>
+<hostile>false</hostile>
+<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+<verbProperties>
+<verbClass>Verb_CastAbility</verbClass>
+<warmupTime>1</warmupTime>
+<range>0.1</range>
+<drawAimPie>false</drawAimPie>
+<targetParams>
+<canTargetSelf>true</canTargetSelf>
+</targetParams>
+</verbProperties>
+<comps>
+<li Class="proj.vivian.CompProperties_AbilityEffectSwitchWeapon">
+  <weaponDefName>Gun_CountiCustomB</weaponDefName>
+</li>
+</comps>
+<hotKey>MaidgoV</hotKey>
+<groupAbility>true</groupAbility>
+</AbilityDef>
+<AbilityDef>
+<defName>ChangeroverC</defName>
+<label>Eternal giant</label>
+<description>Equip the custom sniper rifle “Eternal Giant,” loaded with special electromagnetic rounds that never miss.</description>
+<iconPath>Things/Item/Equipment/CountiCustom/CountiCustomC_UI</iconPath>
+<cooldownTicksRange>600</cooldownTicksRange>
+<targetRequired>false</targetRequired>
+<hostile>false</hostile>
+<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+<verbProperties>
+<verbClass>Verb_CastAbility</verbClass>
+<warmupTime>1</warmupTime>
+<range>0.1</range>
+<drawAimPie>false</drawAimPie>
+<targetParams>
+<canTargetSelf>true</canTargetSelf>
+</targetParams>
+</verbProperties>
+<comps>
+<li Class="proj.vivian.CompProperties_AbilityEffectSwitchWeapon">
+  <weaponDefName>Gun_CountiCustomC</weaponDefName>
+</li>
+</comps>
+<hotKey>MaidgoY</hotKey>
+<groupAbility>true</groupAbility>
+</AbilityDef>
+</Defs>

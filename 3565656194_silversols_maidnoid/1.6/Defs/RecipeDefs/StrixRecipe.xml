@@ -1,0 +1,36 @@
+<Defs>
+<RecipeDef ParentName="MediumMechanoidRecipe" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>Gestate_Mech_Strix</defName>
+    <label>gestate Sweepy-Second</label>
+    <description>Gestate the custom medium mechanoid Strix.</description>
+<recipeUsers Inherit="False">
+  <li>LargeMechGestator</li>
+</recipeUsers>
+    <ingredients Inherit="False">
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>150</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>50</count>
+      </li>
+<li>
+        <filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreRegular</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <Mech_Strix>1</Mech_Strix>
+    </products>
+
+    <descriptionHyperlinks>
+      <ThingDef>Mech_Strix</ThingDef>
+    </descriptionHyperlinks>
+ <gestationCycles>3</gestationCycles>
+  </RecipeDef>
+</Defs>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Swanix_AbilityDisallowedUnderRoof>Cannot Fire under a roof.</Swanix_AbilityDisallowedUnderRoof>
+<Vivian_PorterlineLifter_TargetLabel>Maintain count: {0}</Vivian_PorterlineLifter_TargetLabel>
+<Vivian_PorterlineLifter_TargetDesc>Maintains the number of Swifters at the set amount.\nWhen Swifters have no work, they wait near the Porterline. \nwhen their built-in disposable battery is depleted, they return to the Porterline’s hangar.</Vivian_PorterlineLifter_TargetDesc>
+  <Vivian_KillOwnerGizmo_Label>Deactivate</Vivian_KillOwnerGizmo_Label>
+  <Vivian_KillOwnerGizmo_Desc>Shuts down this consumable unit.</Vivian_KillOwnerGizmo_Desc>
+<ALisa_Ability_InvalidTarget>Invalid target.</ALisa_Ability_InvalidTarget>
+</LanguageData>

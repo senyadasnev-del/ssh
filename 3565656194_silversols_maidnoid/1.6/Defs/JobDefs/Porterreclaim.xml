@@ -1,0 +1,17 @@
+<Defs>
+  <JobDef>
+    <defName>TRLifterU_ReclaimToCarrier</defName>
+    <driverClass>proj.vivian.JobDriver_ReclaimToCarrier</driverClass>
+    <casualInterruptible>true</casualInterruptible>
+    <reportString>returning to carrier.</reportString>
+  </JobDef>
+
+  <JobDef>
+    <defName>TRLifterU_ParkNearPorterline</defName>
+    <driverClass>proj.vivian.JobDriver_ParkNearPorterline</driverClass>
+    <casualInterruptible>true</casualInterruptible>
+    <reportString>waiting near porterline.</reportString>
+  </JobDef>
+
+
+</Defs>

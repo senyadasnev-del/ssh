@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <SteelVivian_RepairLabel>{0} 수리</SteelVivian_RepairLabel>
+  <SteelVivian_HackLabel>{0} 해킹</SteelVivian_HackLabel>
+  <SteelVivian_HackNoPathLabel>경로 없음</SteelVivian_HackNoPathLabel>
+</LanguageData>

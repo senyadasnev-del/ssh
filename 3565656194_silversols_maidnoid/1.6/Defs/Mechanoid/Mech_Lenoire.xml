@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Lenoire</defName>
+    <label>Lenoire</label>
+    <description>Lenoire is a model developed to alleviate the heavy burden that tends to a single Overseer. A mechanitor linked to Lenoire can handle more mech soldiers, and do so more efficiently. In emergencies, it provides close-range covering fire with a Customized pistol.</description>
+    <statBases>
+      <Mass>70</Mass>
+      <MoveSpeed>5.2</MoveSpeed>   
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">3</BandwidthCost>
+<ArmorRating_Blunt>0.24</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.5</ArmorRating_Sharp>
+    </statBases>
+    <race>
+      <baseBodySize>1.2</baseBodySize>
+      <baseHealthScale>1.5</baseHealthScale>
+<mechEnabledWorkTypes>
+  <li>Doctor</li>
+  <li>Handling</li>
+  <li>Firefighter</li>
+</mechEnabledWorkTypes>
+
+<mechWorkTypePriorities>
+  <Doctor>1</Doctor>
+  <Firefighter>2</Firefighter>
+</mechWorkTypePriorities>
+
+
+<mechFixedSkillLevel>13</mechFixedSkillLevel>
+    </race>
+  </ThingDef>
+
+
+ 
+  <ThingDef ParentName="BaseGun">
+    <defName>Gun_LenoireCustom</defName>
+    <label>Lenoire Custom</label>
+<destroyOnDrop>true</destroyOnDrop>
+<tradeability>None</tradeability>
+  <relicChance>0</relicChance>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>Things/Item/Equipment/LenoireCustom/LenoireCustom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+<statBases>
+<MarketValue>480</MarketValue>
+<Mass>1.2</Mass>
+<AccuracyTouch>0.80</AccuracyTouch>
+<AccuracyShort>0.70</AccuracyShort>
+<AccuracyMedium>0.40</AccuracyMedium>
+<AccuracyLong>0.30</AccuracyLong>
+<RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+
+</statBases>
+    <uiIconPath>Things/Item/Equipment/LenoireCustom/LenoireCustom_UI</uiIconPath>
+  <weaponTags>
+     <li>Mech_LenoireCustom</li>
+</weaponTags>
+
+    <verbs Inherit="False">
+      <li>
+
+<verbClass>Verb_Shoot</verbClass>
+<hasStandardCommand>true</hasStandardCommand>
+<defaultProjectile>Bullet_Autopistol</defaultProjectile>
+<warmupTime>0.3</warmupTime>
+<range>24</range>
+<soundCast>Shot_Autopistol</soundCast>
+<soundCastTail>GunTail_Light</soundCastTail>
+<muzzleFlashScale>9</muzzleFlashScale>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <requireLineOfSight>true</requireLineOfSight>
+        <stopBurstWithoutLos>true</stopBurstWithoutLos>
+        <targetParams>
+          <canTargetPawns>true</canTargetPawns>
+          <canTargetBuildings>true</canTargetBuildings>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Lenoire</defName>
+    <label>Lenoire</label>
+    <race>Mech_Lenoire</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>150</combatPower>
+    <weaponMoney>9999~9999</weaponMoney>
+    <weaponTags>
+      <li>Mech_LenoireCustom</li>
+    </weaponTags>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Lenoire/Lenoire</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Lenoire/Lenoire</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+<abilities>
+<li>Ability_Lenoirebuff1</li>
+<li>Ability_Lenoirebuff2</li>
+</abilities>
+  </PawnKindDef>
+</Defs>

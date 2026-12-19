@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Maid_Galatin</defName>
+    <label>Euphemia</label>
+    <description>Euphemia, The Special dispatch maid.\nShe can gather the flames around her and use them in combat, and wields a Archotech Sword that deals more lethal damage the sturdier her opponent's defenses are. but this arrogant maid does not perform any tasks whatsoever.\n\nShe is not a maidnoid created with Silvertech's technology. If one had to say what she is, it would be more accurate to call her an ancestor, the precursor to the precursor that led to the creation of maidnoids. When Misti heard this and carelessly blurted out 'Then is she our grandmother?', four of Silvertech's seven research buildings melted down and rendered inoperable by Euphi.\n\nWhether out of guilt over the incident or not, Euphemia began helping with Silvertech's work-though only when she feels motivated.</description>
+    <statBases>
+      <Mass>70</Mass>
+      <MoveSpeed>5.1</MoveSpeed>       
+<ArmorRating_Blunt>1.18</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.86</ArmorRating_Sharp>
+<MeleeHitChance>5.0</MeleeHitChance>
+<MeleeDodgeChance>2</MeleeDodgeChance>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">0</BandwidthCost>
+<EMPResistance>0.97</EMPResistance>
+  <MaxHitPoints>10000</MaxHitPoints>
+    </statBases>
+    <race>
+      <baseBodySize>2.5</baseBodySize>
+      <baseHealthScale>8</baseHealthScale>
+    </race>
+<comps>
+<li Class="CompProperties_ProjectileInterceptor">
+<radius>1.5</radius>
+<interceptGroundProjectiles>true</interceptGroundProjectiles>
+<color>(0.4, 0.4, 0.4)</color>
+<reactivateEffect>BulletShieldGenerator_Reactivate</reactivateEffect>
+<hitPoints>75</hitPoints>
+<hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
+<chargeDurationTicks>300</chargeDurationTicks>
+<rechargeHitPointsIntervalTicks>60</rechargeHitPointsIntervalTicks>
+<minIdleAlpha>0</minIdleAlpha>
+<drawWithNoSelection>True</drawWithNoSelection>
+<disarmedByEmpForTicks>1200</disarmedByEmpForTicks>
+<gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+</li>
+<li Class="Sortie.CompProperties_FireStacker"> <inspectLabel>Sortie_FireStack</inspectLabel> </li>
+  <li Class="Sortie.CompProperties_DaylightMechEnergyRegen" />
+   <li Class="proj.vivian.CompProperties_MaidAlone"/>
+</comps>
+ <damageMultipliers>
+    <li>
+      <damageDef>Vaporize</damageDef>
+      <multiplier>0.08</multiplier>
+    </li>
+  </damageMultipliers>
+  </ThingDef>
+
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Maid_Galatin</defName>
+    <label>Euphemia</label>
+    <race>Maid_Galatin</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>700</combatPower>
+    <weaponMoney>9999~9999</weaponMoney>
+   <weaponTags>
+<li>Mech_Galatin_Custom</li>
+</weaponTags>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/MGalatine/MGalatine</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+ <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/MGalatine/MGalatine</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+          </lifeStages>
+<abilities>
+<li>Sortie_GalatineDrive</li>
+<li>GalatineDive</li>
+<li>FireBurst</li>
+</abilities>
+
+
+   </PawnKindDef>
+<ThingDef ParentName="BaseMeleeWeapon_Sharp">
+  <defName>GalatinCustom</defName>
+  <label>Galatin Overload</label>
+<description>Special Dispatch Maid Euphemia is an Archotech maidnoid who is not under Silvertech’s control and who helps or does not help entirely at her own discretion. \nIn truth, this so called 'Special Dispatch Maid Team' is basically a place where they put together maids who cannot be controlled at all, a kind of problem child club, and even among them, Euphemia is the most hopeless case like a raging wildfire. You can tell just by looking at how she freely takes out and wears the CEO Silversol’s favorite limited edition Trumbo Energy shirt. \nThis Galatine Overload is a weapon discovered in the ruins of a commercial district alongside a deactivated Euphemia. The more solid the target’s defenses are, the more devastating the damage this sword can inflict. \n\nGalatine was not originally made to fight obsolete Mechanoids or fire-breathing natives, but to confront mighty foes reminiscent of the age of myth. When its wielder faces an enemy so resilient that no ordinary sword or hammer can prevail, the true power of Galatine Overload awakens.</description>
+
+  <destroyOnDrop>true</destroyOnDrop>
+  <tradeability>None</tradeability>
+  <relicChance>0</relicChance>
+  <smeltable>false</smeltable>
+<recipeMaker IsNull="True" />
+  <graphicData>
+    <texPath>Things/Pawn/Mechanoid/MGalatine/GalatineCustom</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <drawSize>2.9</drawSize>
+  </graphicData>
+<uiIconPath>Things/Pawn/Mechanoid/MGalatine/GalatineCustom_UI</uiIconPath>
+
+  <statBases>
+    <MarketValue>750</MarketValue>
+    <Mass>10</Mass>
+  </statBases>
+
+  <weaponTags>
+    <li>Mech_Galatin_Custom</li>
+  </weaponTags>
+
+<tools>
+  <li>
+    <label>shaft</label>
+    <capacities>
+       <li>SortieGalatinStab</li>
+    </capacities>
+    <power>11.4</power>
+    <cooldownTime>1.1</cooldownTime>
+  </li>
+
+  <li>
+    <label>point</label>
+    <capacities>
+      <li>SortieGalatinStab</li>
+    </capacities>
+    <power>16.25</power>
+    <armorPenetration>1.305</armorPenetration>
+    <cooldownTime>1.2</cooldownTime>
+  </li>
+
+  <li>
+    <label>edge</label>
+    <capacities>
+      <li>SortieGalatinCut</li>
+    </capacities>
+    <power>22</power>
+    <armorPenetration>1.305</armorPenetration>
+    <cooldownTime>1.2</cooldownTime>
+  </li>
+</tools>
+</ThingDef>
+
+
+</Defs>

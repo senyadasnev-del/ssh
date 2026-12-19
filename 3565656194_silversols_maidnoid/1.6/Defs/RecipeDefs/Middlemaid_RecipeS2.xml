@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<RecipeDef ParentName="MediumMechanoidRecipe">
+<defName>Gestate_Mech_Harvester</defName>
+<label>gestate Harvester</label>
+<description>Gestate the Doc.Harvester.</description>
+<recipeUsers Inherit="False">
+<li>LargeMechGestator</li>
+</recipeUsers>
+<ingredients Inherit="False">
+<li>
+<filter>
+<thingDefs>
+<li>Steel</li>
+</thingDefs>
+</filter>
+<count>75</count>
+</li>
+<li>
+<filter>
+<thingDefs>
+<li>Plasteel</li>
+</thingDefs>
+</filter>
+<count>150</count>
+</li>
+<li>
+<filter>
+<thingDefs>
+<li>ComponentIndustrial</li>
+</thingDefs>
+</filter>
+<count>4</count>
+</li>
+<li>
+<filter>
+<thingDefs>
+<li>SubcoreRegular</li>
+</thingDefs>
+</filter>
+<count>1</count>
+</li>
+</ingredients>
+<products>
+<Mech_Harvester>1</Mech_Harvester>
+</products>
+<descriptionHyperlinks>
+<ThingDef>Mech_Harvester</ThingDef>
+</descriptionHyperlinks>
+<gestationCycles>5</gestationCycles>
+</RecipeDef>
+ </Defs>

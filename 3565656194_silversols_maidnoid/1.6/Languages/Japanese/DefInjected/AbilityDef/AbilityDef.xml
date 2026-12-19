@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<!--
+<.label></.label>
+<.description></.description>
+-->
+
+<Ability_Sistismoke.label>煙幕弾</Ability_Sistismoke.label>
+<Ability_Sistismoke.description>小型煙幕弾を撃ちます。</Ability_Sistismoke.description>
+
+<Ability_Mech_ALisa_FireFoam.label>消防バブル （アーリサ）</Ability_Mech_ALisa_FireFoam.label>
+<Ability_Mech_ALisa_FireFoam.description>アーリサの消防バブルを起爆します。</Ability_Mech_ALisa_FireFoam.description>
+<maidombu.label>私、持ちます！</maidombu.label>
+<maidombu.description>倒れた味方メカノイドを持ち上げます。生物や敵対対象には使用できません。</maidombu.description>
+<Simple_MoveOrder.label>指揮：移動</Simple_MoveOrder.label>
+<Simple_MoveOrder.description>同じ制御グループのメカノイドを集結させます。</Simple_MoveOrder.description>
+<Simple_Draftout.label>指揮：解散</Simple_Draftout.label>
+<Simple_Draftout.description>同じ制御グループのメカノイドの招集を解除します。</Simple_Draftout.description>
+
+  <Ability_Artemis_Focus.label>防御管制</Ability_Artemis_Focus.label>
+  <Ability_Artemis_Focus.description>防御管制を稼動します。防弾性能と視力が向上します。</Ability_Artemis_Focus.description>
+
+  <Ability_Artemis_EMPGrenade_CoreMirror.label>EMP手榴弾</Ability_Artemis_EMPGrenade_CoreMirror.label>
+  <Ability_Artemis_EMPGrenade_CoreMirror.description>よく知られたそのEMP手榴弾を投げます。</Ability_Artemis_EMPGrenade_CoreMirror.description>
+
+
+  <Ability_Iskorka_Rocket.label>イスコルカ・ロケット</Ability_Iskorka_Rocket.label>
+  <Ability_Iskorka_Rocket.description>カスタムロケットを発射します。迫撃砲弾を消費して即座に装填できます。</Ability_Iskorka_Rocket.description>
+<Ability_Iskorka_Rocket2.label>イスコルカ・ロケット ダブル</Ability_Iskorka_Rocket2.label>
+  <Ability_Iskorka_Rocket2.description>二発目のカスタムロケットを発射します。迫撃砲弾を消費して即座に装填できます。</Ability_Iskorka_Rocket2.description>
+
+<Ability_FulHE.label>高爆発射</Ability_FulHE.label>
+<Ability_FulHE.description>高爆弾を連射します。高爆弾シェルを4発消費して即座に再装填できます。</Ability_FulHE.description>
+
+<Ability_FulHE2.label>高爆発射</Ability_FulHE2.label>
+<Ability_FulHE2.description>高爆弾を連射します。高爆弾シェルを4発消費して即座に再装填できます。</Ability_FulHE2.description>
+
+<Ability_FulEMP.label>EMP弾</Ability_FulEMP.label>
+<Ability_FulEMP.description>EMP弾単発を撃ちます。EMPシェルを消費して即座に再装填できます。</Ability_FulEMP.description>
+
+<Ability_FulFF.label>消火泡弾</Ability_FulFF.label>
+<Ability_FulFF.description>消火泡弾単発を撃ちます。消火泡弾を消費して即座に再装填できます。</Ability_FulFF.description>
+
+  <Ability_TriSera_boost.label>緊急推進</Ability_TriSera_boost.label>
+  <Ability_TriSera_boost.description>緊急推進を作動します。</Ability_TriSera_boost.description>
+
+<Ability_Linlinharpoon.label>H.F.H</Ability_Linlinharpoon.label>
+<Ability_Linlinharpoon.description>超高温の圧縮銛を発射します。従来のヘルファイアキャノンに比べて照準時間が大幅に減少しましたが、飛距離が減少しました。 過熱により連続使用時にリンリン本体のシステムがダウンする可能性があります。</Ability_Linlinharpoon.description>
+
+<Ability_Lenoirebuff1.label>演算分割</Ability_Lenoirebuff1.label>
+<Ability_Lenoirebuff1.description>管制官の演算負荷を軽減するため、リノアの演算回路と接続します。初回のみ端末を直接接続する必要があります。</Ability_Lenoirebuff1.description>
+<Ability_Lenoirebuff2.label>緊急注射</Ability_Lenoirebuff2.label>
+<Ability_Lenoirebuff2.description>太ももに止血注射を打ち込みます。一時的な止血と軽い鎮痛効果があります。</Ability_Lenoirebuff2.description>
+
+<StrixJump.label>反重力跳躍</StrixJump.label>
+<StrixJump.description>目標地点へ超長距離跳躍を行います。反重力二重推進跳躍一回で障害物をすべて飛び越え、目標地点へ移動します。</StrixJump.description>
+<StrixJump2.label>補助推進装置</StrixJump2.label>
+<StrixJump2.description>補助推進装置で身体を前方・側面、または後方へ飛ばします。</StrixJump2.description>
+
+<ChangeroverA.label>ブラック・ダイブ・ボンバー</ChangeroverA.label>
+<ChangeroverA.description>小規模な爆発を引き起こす中距離重火器「ブラック・ダイブ・ボンバー」を装備します。</ChangeroverA.description>
+
+<ChangeroverB.label>ファイアフライ・フェノメノン</ChangeroverB.label>
+<ChangeroverB.description>追加炎ダメージを与えるチャージライフル「ファイアフライ・フェノメノン」を装備します。</ChangeroverB.description>
+
+<ChangeroverC.label>エターナル・ジャイアント</ChangeroverC.label>
+<ChangeroverC.description>必ず命中する特殊電磁弾が装填されたカスタム狙撃銃「エターナル・ジャイアント」を装備します。</ChangeroverC.description>
+
+
+<Ability_TechReginaPowerloader.label>レギナ・パワーローダー</Ability_TechReginaPowerloader.label>
+<Ability_TechReginaPowerloader.description>対象を力で押さえつけた後、持ち上げてそのまま分解します。レギナより大きい対象は脱出することもあります。</Ability_TechReginaPowerloader.description>
+
+</LanguageData>

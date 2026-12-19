@@ -1,0 +1,78 @@
+<Defs>
+ <ThingDef ParentName="BaseHumanMakeableGun" Name="Gun_SniperRifle">  
+<defName>Gun_VivianSpecial</defName>
+    <label>Vivian Special</label>
+    <description>Custom sniper rifle that Steel Vivian developed on her own before being asked. It uses 'Mayumi Special' rounds. \nalmost, you probably think the same as I do: this rifle is so pretty and cute that it almost feels unfitting for a military officer. ...But don't complain never. If Vivian finds out this kind of prank works on you, next time it won’t be your sniper rifle, …she’ll turn your entire bedroom into a sea of pink.</description>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Things/Item/Equipment/VivianSpecial</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+   <drawSize>1.6</drawSize>
+    </graphicData>
+<uiIconPath>Things/Item/Equipment/VivianSpecial_UI</uiIconPath>
+    <techLevel>Spacer</techLevel>
+
+    <soundInteract>Interact_Rifle</soundInteract>
+    <recipeMaker>
+      <researchPrerequisite>ChargedShot</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>12</Crafting>
+      </skillRequirements>
+      <displayPriority>425</displayPriority>
+      <recipeUsers>
+        <li>FabricationBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+    <statBases>
+      <WorkToMake>54000</WorkToMake>
+      <Mass>4</Mass>
+      <AccuracyTouch>0.50</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.88</AccuracyMedium>
+      <AccuracyLong>0.90</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+       <Plasteel>150</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <NanostructuringChip>1</NanostructuringChip>
+    </costList>
+<equippedStatOffsets>
+  <MechBandwidth>6</MechBandwidth>
+</equippedStatOffsets>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_Harvester</defaultProjectile>
+        <warmupTime>2.1</warmupTime>
+        <range>47.9</range>
+        <soundCast>Shot_SniperRifle</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+</Defs>

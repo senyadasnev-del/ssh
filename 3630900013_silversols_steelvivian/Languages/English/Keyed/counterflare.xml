@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SteelVivian_SolarBreaker_Triggered>Counter Flare Protocol engaged. Prepare for a pulse detonation.</SteelVivian_SolarBreaker_Triggered>
+  <Viviantune_InvalidTarget>Invalid target.</Viviantune_InvalidTarget>
+  <Viviantune_LowEnergy>Requires at least 80% mechanoid power.</Viviantune_LowEnergy>
+<Vivian_Flareswitch_Label>Flare Counter</Vivian_Flareswitch_Label>
+<Vivian_Flareswitch_Desc>When enabled, automatically protects against electromagnetic radiation from solar flares.</Vivian_Flareswitch_Desc>
+<Vivian_Autocharger_Label>Auto Charge</Vivian_Autocharger_Label>
+<Vivian_Autocharger_Desc>When enabled, automatically uses the Power Recharge ability.</Vivian_Autocharger_Desc>
+</LanguageData>

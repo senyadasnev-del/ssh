@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+ <AbilityDef>
+    <defName>AT_Mech_FlyAwayReturn</defName>
+    <label>OP:Supply</label>
+    <description>Resupply ops underway. She strip usable parts from abandoned ruins, collect the effects of those who met their end on the road, and—when it helps—sweet-talk a road-weary merchant to round out the haul. Now and then, we snag something rare.</description>
+ <iconPath>UI/Abilities/ATSupply</iconPath>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>3000~3000</cooldownTicksRange>
+   <targetRequired>false</targetRequired>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>0</range>
+      <warmupTime>0</warmupTime>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+  <li Class="Azurtrail.CompProperties_AbilityFlyAwayReturn">
+   <returnDelayTicks>3000~72000</returnDelayTicks>
+    <visualProjectileDef>AT_FlyVisualProjectile</visualProjectileDef>
+<inboundVisualProjectileDef>AT_FlyVisualProjectiletwo</inboundVisualProjectileDef>
+ <destroyRoofRadiusTakeoff>0.0</destroyRoofRadiusTakeoff>
+  <destroyRoofRadiusLanding>2.0</destroyRoofRadiusLanding>
+    <options>
+      <li>
+        <thingDef>ComponentIndustrial</thingDef>
+        <weight>3.5</weight>
+        <countRange>3~12</countRange>
+      </li>
+  <li>
+        <thingDef>Cloth</thingDef>
+        <weight>0.3</weight>
+        <countRange>30~50</countRange>
+      </li>
+<li>
+        <thingDef>RawCorn</thingDef>
+        <weight>0.3</weight>
+        <countRange>52~75</countRange>
+      </li>
+<li>
+        <thingDef>RawPotatoes</thingDef>
+        <weight>0.5</weight>
+        <countRange>25~50</countRange>
+      </li>
+<li>
+        <thingDef>Steel</thingDef>
+        <weight>0.3</weight>
+        <countRange>52~75</countRange>
+      </li>
+ <li>
+        <thingDef>MealFine</thingDef>
+        <weight>0.2</weight>
+        <countRange>4~6</countRange>
+      </li>
+  <li>
+        <thingDef>DevilstrandCloth</thingDef>
+        <weight>0.15</weight>
+        <countRange>5~45</countRange>
+      </li>
+   <li>
+        <thingDef>MedicineHerbal</thingDef>
+        <weight>0.4</weight>
+        <countRange>3~6</countRange>
+      </li>
+   <li>
+        <thingDef>MedicineIndustrial</thingDef>
+        <weight>0.3</weight>
+        <countRange>3~6</countRange>
+      </li>
+   <li>
+        <thingDef>MealSurvivalPack</thingDef>
+        <weight>0.8</weight>
+        <countRange>2~6</countRange>
+      </li>
+   <li>
+        <thingDef>Beer</thingDef>
+        <weight>0.5</weight>
+        <countRange>4~10</countRange>
+      </li>
+      <li>
+        <thingDef>ComponentSpacer</thingDef>
+        <weight>0.1</weight>
+        <countRange>1~3</countRange>
+      </li>
+ <li>
+        <thingDef>Gold</thingDef>
+        <weight>0.1</weight>
+        <countRange>10~40</countRange>
+      </li>
+<li>
+        <thingDef>Apparel_IntegratorHeadset</thingDef>
+        <weight>0.05</weight>
+        <countRange>1~1</countRange>
+      </li>
+<li>
+        <thingDef>Ambrosia</thingDef>
+        <weight>0.08</weight>
+        <countRange>8~15</countRange>
+      </li>
+ <li>
+        <thingDef>WakeUp</thingDef>
+        <weight>0.1</weight>
+        <countRange>5~5</countRange>
+      </li> 
+ <li>
+        <thingDef>Hyperweave</thingDef>
+        <weight>0.05</weight>
+        <countRange>8~12</countRange>
+      </li> 
+
+   <li>
+        <thingDef>MechSerumHealer</thingDef>
+        <weight>0.01</weight>
+        <countRange>1~3</countRange>
+      </li> 
+  <li>
+        <thingDef>MechSerumResurrector</thingDef>
+        <weight>0.01</weight>
+        <countRange>1~3</countRange>
+      </li>
+    </options>
+<callTraderOnReturn>false</callTraderOnReturn>
+<callQuestOnReturn>false</callQuestOnReturn>
+  </li>
+<li Class="Azurtrail.CompProperties_AbilityBlockUnderThickRoof"/>
+</comps>
+
+<hotKey>MaidgoE</hotKey>
+  </AbilityDef>
+
+ <AbilityDef>
+    <defName>AT_Mech_FlyAwayReturn3</defName>
+    <label>OP:Scout</label>
+    <description>Fly to nearby settlements to collect commissions.</description>
+<iconPath>UI/Abilities/ATMapper</iconPath>
+        <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <cooldownTicksRange>150000~360000</cooldownTicksRange>
+   <targetRequired>false</targetRequired>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>0</range>
+      <warmupTime>0</warmupTime>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+        <canTargetPawns>true</canTargetPawns>
+      </targetParams>
+    </verbProperties>
+     <comps>
+  <li Class="Azurtrail.CompProperties_AbilityFlyAwayReturn">
+   <returnDelayTicks>15000~180000</returnDelayTicks>
+    <visualProjectileDef>AT_FlyVisualProjectile</visualProjectileDef>
+ <inboundVisualProjectileDef>AT_FlyVisualProjectiletwo</inboundVisualProjectileDef>
+ <destroyRoofRadiusTakeoff>0.0</destroyRoofRadiusTakeoff>
+  <destroyRoofRadiusLanding>2.0</destroyRoofRadiusLanding>
+<callTraderOnReturn>false</callTraderOnReturn>
+<callQuestOnReturn>true</callQuestOnReturn>
+  </li>
+<li Class="Azurtrail.CompProperties_AbilityBlockUnderThickRoof"/>
+</comps>
+<hotKey>MaidgoY</hotKey>
+  </AbilityDef>
+
+
+
+</Defs>

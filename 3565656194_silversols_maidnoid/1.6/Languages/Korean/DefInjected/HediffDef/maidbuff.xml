@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+  <MaidOverheat.label>오버 히트</MaidOverheat.label>
+  <MaidOverheat.description>시스템이 과열되고 있습니다. 성능이 저하됩니다.</MaidOverheat.description>
+  <MaidOverheat.stages.0.label>초기</MaidOverheat.stages.0.label>
+ <MaidOverheat.stages.1.label>심화</MaidOverheat.stages.1.label>
+ <MaidOverheat.stages.2.label>A L E R T ! !</MaidOverheat.stages.2.label>
+  <MaidOverheat_Breakdown.label>히트 다운</MaidOverheat_Breakdown.label>
+  <MaidOverheat_Breakdown.description>시스템이 심각하게 과열되어 일시적으로 정지됩니다.</MaidOverheat_Breakdown.description>
+
+
+  <Hediff_Artemis_Focus.label>방어 관제</Hediff_Artemis_Focus.label>
+  <Hediff_Artemis_Focus.description>방어 관제를 작동합니다. 방탄 성능과 시력이 향상되지만 이동속도가 대폭 하락합니다.</Hediff_Artemis_Focus.description>
+  <Hediff_Artemis_Focus.stages.0.label>방어 관제 가동중</Hediff_Artemis_Focus.stages.0.label>
+
+ <Hediff_TriSera_boost.label>긴급 추진</Hediff_TriSera_boost.label>
+  <Hediff_TriSera_boost.description>비상용 추진기를 작동해 짧은 시간동안 이동속도 보너스를 얻습니다.</Hediff_TriSera_boost.description>
+
+
+  <Hediff_RapidHealingBoost.label>가속 재생</Hediff_RapidHealingBoost.label>
+  <Hediff_RapidHealingBoost.description>일시적으로 출혈을 멈추고 상처를 재생시킵니다. 가벼운 진통 효과가 있습니다.</Hediff_RapidHealingBoost.description>
+
+  <LenoireMechBoost.label>연산 분할</LenoireMechBoost.label>
+  <LenoireMechBoost.description>리노아가 당신의 연산을 돕습니다.</LenoireMechBoost.description>
+
+
+  <Hediff_ReginaPowerload.label>레기나 파워로드</Hediff_ReginaPowerload.label>
+  <Hediff_ReginaPowerload.description>ST-03에 의해 물리적으로 제압당했습니다.</Hediff_ReginaPowerload.description>
+
+
+</LanguageData>

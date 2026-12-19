@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ST05connect.label>연결 : ST-05</ST05connect.label>
+  <ST05connect.description>궤도 위의 개척선, ST-05 스톰마리나와 연산 회로가 동기화된 상태입니다. \n동시에 한명의 메이드에게만 유지됩니다.</ST05connect.description>
+  <ST05connect.stages.0.label>동기화</ST05connect.stages.0.label>
+  <SeirenCircuit.label>회로 연결 : 중력부양선</SeirenCircuit.label>
+  <SeirenCircuit.description>회로를 중력구동기에 직접 연결한 상태입니다. 메카나이터에게 가해지는 부담을 줄여줍니다. \n동시에 한명의 메이드에게만 유지됩니다.</SeirenCircuit.description>
+  <SeirenCircuit.stages.0.label>동기화</SeirenCircuit.stages.0.label>
+  
+<Gravboost.label>중력장 가속</Gravboost.label>
+  <Gravboost.description>활성화된 중력부양선 필드 내부에서 기동성과 근접전투 능력이 강화됩니다.</Gravboost.description>
+  <Gravboostlower.label>하위 중력장 가속</Gravboostlower.label>
+  <Gravboostlower.description>활성화된 중력부양선 필드 내부에서 기동성이 강화됩니다.</Gravboostlower.description>
+</LanguageData>

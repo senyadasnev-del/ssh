@@ -1,0 +1,321 @@
+<Defs>
+  <ThingDef ParentName="LightMechanoid">
+    <defName>Mech_SlagA</defName>
+    <label>mechanoid slag chunk</label>
+    <description>The remains of a smashed mechanoid. While useless in its current form, it can be smelted to recover steel.</description>
+    <uiIconPath>Things/Building/Ruins/AncientMechDetritus/AncientMechDetritusA</uiIconPath>
+    <statBases>
+      <MoveSpeed>2.55</MoveSpeed>
+      <ArmorRating_Sharp>0.44</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.37</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <deathAction Class="DeathActionProperties_Vanish">
+        <workerClass>DeathActionWorker_Vanish</workerClass>
+        <filth>Filth_MachineBits</filth>
+        <filthCountRange>1~2</filthCountRange>
+      </deathAction>
+      <lifeStageAges>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_WarUrchin_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_WarUrchin_Death</soundDeath>
+          <soundCall>Pawn_Mech_WarUrchin_Call</soundCall>
+        </li>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_WarUrchin_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_WarUrchin_Death</soundDeath>
+          <soundCall>Pawn_Mech_WarUrchin_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <thinkTreeConstant>WarUrchinConstant</thinkTreeConstant>
+      <baseHealthScale>0.8</baseHealthScale>
+    </race>
+    <comps Inherit="False">
+      <li Class="CompProperties_CanBeDormant"/>
+      <li Class="CompProperties_WakeUpDormant">
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+        <wakeUpSound>MechanoidsWakeUp</wakeUpSound>
+      </li>
+      <li Class="CompProperties_MechPowerCell">
+        <totalPowerTicks>15000</totalPowerTicks>
+      </li>
+      <li Class="proj.vivian.CompProperties_KillOwnerGizmo"/>
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="LightMechanoidKind">
+    <defName>Mech_SlagA</defName>
+    <label>steel slag chunk</label>
+    <labelPlural>steel slag chunk</labelPlural>
+    <race>Mech_SlagA</race>
+    <allowInMechClusters>false</allowInMechClusters>
+    <forceNoDeathNotification>true</forceNoDeathNotification>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Building/Ruins/AncientMechDetritus</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Cutout</shaderType>
+          <drawSize>1.1</drawSize>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Building/Ruins/AncientMechDetritus</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Cutout</shaderType>
+          <drawSize>1.1</drawSize>
+          <shadowData>
+            <volume>(0.2, 0.3, 0.2)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags Inherit="False"/>
+  </PawnKindDef>
+
+  <ThingDef ParentName="LightMechanoid">
+    <defName>Mech_SlagB</defName>
+    <label>metal slag chunk</label>
+    <description>A chunk of steel slag. While it's useless in its current form, it can be smelted to recover steel.</description>
+    <uiIconPath>Things/Item/Slagchunk</uiIconPath>
+    <statBases>
+      <MoveSpeed>2.55</MoveSpeed>
+      <ArmorRating_Sharp>0.44</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.37</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <deathAction Class="DeathActionProperties_Vanish">
+        <workerClass>DeathActionWorker_Vanish</workerClass>
+        <filth>Filth_MachineBits</filth>
+        <filthCountRange>1~2</filthCountRange>
+      </deathAction>
+      <lifeStageAges>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_WarUrchin_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_WarUrchin_Death</soundDeath>
+          <soundCall>Pawn_Mech_WarUrchin_Call</soundCall>
+        </li>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_WarUrchin_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_WarUrchin_Death</soundDeath>
+          <soundCall>Pawn_Mech_WarUrchin_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <thinkTreeConstant>WarUrchinConstant</thinkTreeConstant>
+      <baseHealthScale>0.8</baseHealthScale>
+    </race>
+    <comps Inherit="False">
+      <li Class="CompProperties_CanBeDormant"/>
+      <li Class="CompProperties_WakeUpDormant">
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+        <wakeUpSound>MechanoidsWakeUp</wakeUpSound>
+      </li>
+      <li Class="CompProperties_MechPowerCell">
+        <totalPowerTicks>15000</totalPowerTicks>
+      </li>
+      <li Class="proj.vivian.CompProperties_KillOwnerGizmo"/>
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="LightMechanoidKind">
+    <defName>Mech_SlagB</defName>
+    <label>steel slag chunk</label>
+    <labelPlural>steel slag chunk</labelPlural>
+    <race>Mech_SlagB</race>
+    <allowInMechClusters>false</allowInMechClusters>
+    <forceNoDeathNotification>true</forceNoDeathNotification>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Item/Chunk/ChunkSlag</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Cutout</shaderType>
+          <drawSize>1.1</drawSize>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Item/Chunk/ChunkSlag</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Cutout</shaderType>
+          <drawSize>1.1</drawSize>
+          <shadowData>
+            <volume>(0.2, 0.3, 0.2)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags Inherit="False"/>
+  </PawnKindDef>
+
+  <ThingDef ParentName="LightMechanoid" MayRequire="Aoba.DeadManSwitch.Core">
+    <defName>Mech_SlagC</defName>
+    <label>automatroid debris</label>
+    <description>The remains of a destroyed automatroid. While useless in its current form, it can be smelted to recover resources.</description>
+    <uiIconPath>Things/Wreckages/Debris/Debris_1</uiIconPath>
+    <statBases>
+      <MoveSpeed>2.55</MoveSpeed>
+      <ArmorRating_Sharp>0.44</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.37</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <deathAction Class="DeathActionProperties_Vanish">
+        <workerClass>DeathActionWorker_Vanish</workerClass>
+        <filth>Filth_MachineBits</filth>
+        <filthCountRange>1~2</filthCountRange>
+      </deathAction>
+      <lifeStageAges>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_WarUrchin_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_WarUrchin_Death</soundDeath>
+          <soundCall>Pawn_Mech_WarUrchin_Call</soundCall>
+        </li>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_WarUrchin_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_WarUrchin_Death</soundDeath>
+          <soundCall>Pawn_Mech_WarUrchin_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <thinkTreeConstant>WarUrchinConstant</thinkTreeConstant>
+      <baseHealthScale>0.8</baseHealthScale>
+    </race>
+    <comps Inherit="False">
+      <li Class="CompProperties_CanBeDormant"/>
+      <li Class="CompProperties_WakeUpDormant">
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+        <wakeUpSound>MechanoidsWakeUp</wakeUpSound>
+      </li>
+      <li Class="CompProperties_MechPowerCell">
+        <totalPowerTicks>15000</totalPowerTicks>
+      </li>
+      <li Class="proj.vivian.CompProperties_KillOwnerGizmo"/>
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="LightMechanoidKind" MayRequire="Aoba.DeadManSwitch.Core">
+    <defName>Mech_SlagC</defName>
+    <label>automatroid debris</label>
+    <labelPlural>automatroid debris</labelPlural>
+    <race>Mech_SlagC</race>
+    <allowInMechClusters>false</allowInMechClusters>
+    <forceNoDeathNotification>true</forceNoDeathNotification>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Wreckages/Debris</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Cutout</shaderType>
+          <drawSize>1.1</drawSize>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Wreckages/Debris</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Cutout</shaderType>
+          <drawSize>1.1</drawSize>
+          <shadowData>
+            <volume>(0.2, 0.3, 0.2)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags Inherit="False"/>
+  </PawnKindDef>
+
+  <ThingDef ParentName="LightMechanoid" MayRequire="Ancot.MiliraRace">
+    <defName>Mech_SlagD</defName>
+    <label>solar-forged steel slag chunk</label>
+    <description>A chunk of solar-forged steel slag. While it's useless in its current form, it can be smelted at sunblast furnace to recover some resources.</description>
+    <uiIconPath>AncotLibrary/Item/Chunk/ChunkSlag/ChunkSlagA</uiIconPath>
+    <statBases>
+      <MoveSpeed>2.55</MoveSpeed>
+      <ArmorRating_Sharp>0.44</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.37</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <deathAction Class="DeathActionProperties_Vanish">
+        <workerClass>DeathActionWorker_Vanish</workerClass>
+        <filth>Filth_MachineBits</filth>
+        <filthCountRange>1~2</filthCountRange>
+      </deathAction>
+      <lifeStageAges>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_WarUrchin_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_WarUrchin_Death</soundDeath>
+          <soundCall>Pawn_Mech_WarUrchin_Call</soundCall>
+        </li>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_WarUrchin_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_WarUrchin_Death</soundDeath>
+          <soundCall>Pawn_Mech_WarUrchin_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <thinkTreeConstant>WarUrchinConstant</thinkTreeConstant>
+      <baseHealthScale>0.8</baseHealthScale>
+    </race>
+    <comps Inherit="False">
+      <li Class="CompProperties_CanBeDormant"/>
+      <li Class="CompProperties_WakeUpDormant">
+        <wakeUpOnDamage>true</wakeUpOnDamage>
+        <wakeUpCheckRadius>30</wakeUpCheckRadius>
+        <wakeUpSound>MechanoidsWakeUp</wakeUpSound>
+      </li>
+      <li Class="CompProperties_MechPowerCell">
+        <totalPowerTicks>15000</totalPowerTicks>
+      </li>
+      <li Class="proj.vivian.CompProperties_KillOwnerGizmo"/>
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="LightMechanoidKind" MayRequire="Ancot.MiliraRace">
+    <defName>Mech_SlagD</defName>
+    <label>solar-forged steel slag chunk</label>
+    <labelPlural>solar-forged steel slag chunk</labelPlural>
+    <race>Mech_SlagD</race>
+    <allowInMechClusters>false</allowInMechClusters>
+    <forceNoDeathNotification>true</forceNoDeathNotification>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>AncotLibrary/Item/Chunk/ChunkSlag</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Cutout</shaderType>
+          <drawSize>1.1</drawSize>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>AncotLibrary/Item/Chunk/ChunkSlag</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Cutout</shaderType>
+          <drawSize>1.1</drawSize>
+          <shadowData>
+            <volume>(0.2, 0.3, 0.2)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags Inherit="False"/>
+  </PawnKindDef>
+</Defs>

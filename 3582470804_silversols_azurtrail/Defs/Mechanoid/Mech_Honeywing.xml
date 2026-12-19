@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Honeywing</defName>
+    <label>Honeywing</label>
+    <description>Honeywing is a tiny flying maid that was once a fad among the children of high-ranking families on Glitterworlds, tasked with fetching sweet fruit. and This time, instead of bringing snacks for young ladies, she’s been assigned a mission to find something to fill your hungry stomach.</description>
+    <statBases>
+      <Mass>44</Mass>
+      <MoveSpeed>3.4</MoveSpeed>       
+<ArmorRating_Blunt>0.14</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">1</BandwidthCost>   
+</statBases>
+
+    <race>
+      <baseBodySize>0.8</baseBodySize>
+      <baseHealthScale>1</baseHealthScale>
+ <mechWeightClass>Light</mechWeightClass> 
+      <mechEnabledWorkTypes>
+   <li>PlantCutting</li>
+<li>Firefighter</li>
+      </mechEnabledWorkTypes>
+    </race>
+<comps>
+  <li Class="Azurtrail.CompProperties_FlyReturnPayload">
+    <clearAfterUse>true</clearAfterUse>
+  </li>
+</comps>
+  </ThingDef>
+
+
+  <PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Honeywing</defName>
+    <label>Honeywing</label>
+    <race>Mech_Honeywing</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>15</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Honeywing/Honeywing</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.5</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+ <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Honeywing/Honeywing</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.5</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+          </lifeStages>
+<abilities>
+  <li>HoneywingO1</li>
+</abilities>
+   </PawnKindDef>
+</Defs>

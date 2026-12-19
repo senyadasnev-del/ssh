@@ -1,0 +1,112 @@
+<Defs>
+<AbilityDef>
+<defName>PhoenixO1</defName>
+<label>OP : Assault</label>
+<description>Assaults a hostile target, then returns with it impaled on its cavalry lance. The target may be damaged during the operation, so please carry valuables yourself.\n\n - Maximum weight limit: 150kg</description>
+
+<iconPath>UI/Abilities/ATHijack</iconPath>
+<cooldownTicksRange>2500~2500</cooldownTicksRange>
+
+<verbProperties>
+<verbClass>RimWorld.Verb_CastAbility</verbClass>
+<range>150</range>
+<requireLineOfSight>false</requireLineOfSight>
+<warmupTime>1.5</warmupTime>
+<targetParams>
+<canTargetLocations>false</canTargetLocations>
+<canTargetPawns>true</canTargetPawns>
+<canTargetSelf>false</canTargetSelf>
+</targetParams>
+</verbProperties>
+<comps>
+  <li Class="Azurtrail.CompProperties_AbilityEffect_Phoenixia">
+    <ticksPerFiveCells>18</ticksPerFiveCells>
+    <canTargetFriendlyOrItems>false</canTargetFriendlyOrItems>
+    <canTargetHostile>true</canTargetHostile>
+    <dummyProjectileDefName>AT_Pnxdummy</dummyProjectileDefName>
+  </li>
+</comps>
+<hotKey>MaidgoE</hotKey>
+</AbilityDef>
+
+<AbilityDef>
+<defName>PhoenixO3</defName>
+<label>Flight</label>
+<description>Quickly moves toward the target point. Consumes 10% power.</description>
+<iconPath>Things/Pawn/Mechanoid/Phoenixia/Phoenixia_north</iconPath>
+<cooldownTicksRange>600~600</cooldownTicksRange>
+<verbProperties>
+<verbClass>RimWorld.Verb_CastAbility</verbClass>
+<range>75</range>
+<requireLineOfSight>false</requireLineOfSight>
+<warmupTime>1.5</warmupTime>
+<targetParams>
+<canTargetLocations>true</canTargetLocations>
+<canTargetPawns>false</canTargetPawns>
+<canTargetSelf>false</canTargetSelf>
+</targetParams>
+</verbProperties>
+<comps>
+  <li Class="Azurtrail.CompProperties_AbilityEffect_PNXFlight">
+    <projectileDef>AT_PNXFlightDummyProjectile</projectileDef>
+  </li>
+</comps>
+<hotKey>MaidgoY</hotKey>
+</AbilityDef>
+
+<ThingDef ParentName="DropPodIncoming">
+  <defName>IncomingPnx</defName>
+  <label>Phoenixia (incoming)</label>
+  <graphicData>
+  <texPath>Things/Pawn/Mechanoid/Phoenixia/Phoenixia_east</texPath>
+    <drawSize>(1.8,1.8)</drawSize>
+  </graphicData>
+</ThingDef>
+
+<ThingDef ParentName="BaseBullet">
+  <defName>AT_Pnxdummy</defName>
+  <label>Flying Phoenixia</label>
+  <thingClass>Azurtrail.Projectile_PhoenixiaDummy</thingClass>
+  <graphicData>
+    <shaderType>Transparent</shaderType>
+    <texPath>Things/Pawn/Mechanoid/Phoenixia/Phoenixia_north2</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <drawSize>2.4</drawSize>
+    <shadowData>
+      <volume>(0.3, 0.3, 0.3)</volume>
+    </shadowData>
+  </graphicData>
+  <projectile>
+    <speed>90</speed>
+    <flyOverhead>false</flyOverhead>
+    <damageDef>Blunt</damageDef>
+    <damageAmountBase>0</damageAmountBase>
+    <armorPenetrationBase>0</armorPenetrationBase>
+    <stoppingPower>0</stoppingPower>
+  </projectile>
+</ThingDef>
+
+<ThingDef ParentName="BaseBullet">
+  <defName>AT_PNXFlightDummyProjectile</defName>
+  <label>pnxflight dummy projectile</label>
+  <thingClass>Azurtrail.Projectile_PNXFlight</thingClass>
+  <graphicData>
+    <texPath>Things/Pawn/Mechanoid/Phoenixia/Phoenixia_north2</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <drawSize>2.4</drawSize>
+ <shadowData>
+      <volume>(0.3, 0.3, 0.3)</volume>
+    </shadowData>
+  </graphicData>
+  <projectile>
+    <speed>90</speed>
+    <flyOverhead>false</flyOverhead>
+    <damageDef>Blunt</damageDef>
+    <damageAmountBase>0</damageAmountBase>
+    <armorPenetrationBase>0</armorPenetrationBase>
+    <stoppingPower>0</stoppingPower>
+  </projectile>
+</ThingDef>
+
+
+</Defs>

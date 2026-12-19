@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <SteelVivianResearch.reportString>연구 중.</SteelVivianResearch.reportString>
+  <SteelVivianLongRangeScan.reportString>스캔 중.</SteelVivianLongRangeScan.reportString>
+  <SteelVivianGroundPenetratingScan.reportString>스캔 중.</SteelVivianGroundPenetratingScan.reportString>
+  <SteelVivianHack.reportString>해킹 중.</SteelVivianHack.reportString>
+
+  <SteelVivianRepairMech.reportString>메카 수리 중.</SteelVivianRepairMech.reportString>
+
+  <Vivian_CastViviantuneTouch.reportString>튜닝 중.</Vivian_CastViviantuneTouch.reportString>
+  <Vivian_ViviantuneWait.reportString>대기 중.</Vivian_ViviantuneWait.reportString>
+
+  <TRLifterU_ReclaimToCarrier.reportString>캐리어로 복귀중.</TRLifterU_ReclaimToCarrier.reportString>
+ <TRLifterU_ParkNearPorterline.reportString>포터라인 근처에서 대기중.</TRLifterU_ParkNearPorterline.reportString>
+ <ReloadAbilityFromStockpile.reportString>재장전 중.</ReloadAbilityFromStockpile.reportString>
+
+</LanguageData>

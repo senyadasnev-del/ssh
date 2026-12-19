@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <Gestate_Mech_Azurtrail.label>アズールトレイル培養</Gestate_Mech_Azurtrail.label>
+  <Gestate_Mech_Azurtrail.description>カスタム中型メカノイド「アズールトレイル」を培養します。</Gestate_Mech_Azurtrail.description>
+
+  <Gestate_Mech_Shurike.label>シュライク培養</Gestate_Mech_Shurike.label>
+  <Gestate_Mech_Shurike.description>カスタム中型メカノイド「シュライク」を培養します。</Gestate_Mech_Shurike.description>
+
+  <Gestate_Mech_Raidraven.label>レイドレイヴン培養</Gestate_Mech_Raidraven.label>
+  <Gestate_Mech_Raidraven.description>カスタム小型メカノイド「レイドレイヴン」を培養します。</Gestate_Mech_Raidraven.description>
+
+<Honeywing.label>ハニーウィング培養</Honeywing.label>
+<Honeywing.description>カスタム小型メカノイド「ハニーウィング」を培養します。</Honeywing.description>
+
+<Gestate_Mech_Phoenixia.label>フェニクシア培養</Gestate_Mech_Phoenixia.label>
+<Gestate_Mech_Phoenixia.description>カスタム大型メイド「フェニクシア」を培養します。</Gestate_Mech_Phoenixia.description>
+<Gestate_Mech_Shepherdi.label>シェパーディ培養</Gestate_Mech_Shepherdi.label>
+<Gestate_Mech_Shepherdi.description>カスタム大型メイド「シェパーディ」を培養します。</Gestate_Mech_Shepherdi.description>
+
+<Gestate_Mech_Magellan.label>マゼラン培養</Gestate_Mech_Magellan.label>
+<Gestate_Mech_Magellan.description>超大型輸送機メイド「マゼラン」を培養します。</Gestate_Mech_Magellan.description>
+
+<Gestate_Mech_DARaven.label>ダガー・レイヴン培養</Gestate_Mech_DARaven.label>
+<Gestate_Mech_DARaven.description>ナンバリングST-02X、中型ゲリラメイド「ダガー・レイヴン」を培養します。</Gestate_Mech_DARaven.description>
+
+
+ <Make_Firekit.label>ファイアミッション・カートリッジを作る</Make_Firekit.label>
+  <Make_Firekit.description>ファイアミッション・カートリッジを製作します。</Make_Firekit.description>
+  <Make_Firekit.jobString>ファイアミッション・カートリッジを製作中。</Make_Firekit.jobString>
+</LanguageData>

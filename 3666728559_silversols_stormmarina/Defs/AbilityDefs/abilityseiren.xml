@@ -1,0 +1,46 @@
+<Defs>
+  <AbilityDef>
+    <defName>maidsupply</defName>
+    <label>Supply Officer!</label>
+    <description>pick up Item or open crate.</description>
+    <iconPath>Things/Pawn/Mechanoid/Seiren/Seiren_east</iconPath>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>200</range>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetSelf>false</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+
+    <comps>
+      <li Class="Stormmarina.CompProperties_AbilityOpenOrPick" />
+    </comps>
+
+    <hotKey>MaidgoE</hotKey>
+  </AbilityDef>
+
+<AbilityDef>
+<defName>maiddropoff</defName>
+<label>Unload Items</label>
+<description>drop all carried items.</description>
+<iconPath>UI/Ability/maiddropoff</iconPath>
+<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+<targetRequired>false</targetRequired>
+<verbProperties>
+<verbClass>Verb_CastAbility</verbClass>
+<range>200</range>
+<requireLineOfSight>false</requireLineOfSight>
+</verbProperties>
+<comps>
+<li Class="Stormmarina.CompProperties_AbilityDropAllInventoryNow" />
+</comps>
+<hotKey>MaidgoV</hotKey>
+</AbilityDef>
+</Defs>

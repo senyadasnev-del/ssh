@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- RecipeDef: Consti -->
+  <Consti.label>콘스티 배양</Consti.label>
+  <Consti.description>콘순이를 배양합니다.</Consti.description>
+  <Consti.jobString>콘스티를 배양하는 중…</Consti.jobString>
+ <Sweepy.label>스위피 배양</Sweepy.label>
+  <Sweepy.description>스붕이를 배양합니다.</Sweepy.description>
+  <Sweepy.jobString>스위피를 배양하는 중…</Sweepy.jobString>
+<Mayumi.label>마유미 배양</Mayumi.label>
+  <Mayumi.description>마유밍을 배양합니다.</Mayumi.description>
+  <Mayumi.jobString>마유미를 배양하는 중…</Mayumi.jobString>
+<Tiki.label>티키 배양</Tiki.label>
+  <Tiki.description>티키(소)를 배양합니다.</Tiki.description>
+  <Tiki.jobString>티키를 배양하는 중…</Tiki.jobString>
+<Vaniya.label>바냐 배양</Vaniya.label>
+  <Vaniya.description>바-니야를 배양합니다.</Vaniya.description>
+  <Vaniya.jobString>바-니야를 배양하는 중…</Vaniya.jobString>
+
+<Make_Gracekit.label>포터라인 카트리지 제작</Make_Gracekit.label>
+<Make_Gracekit.description>포터라인 전용 카트리지를 제작합니다.</Make_Gracekit.description>
+
+
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Sortie_LetterLabel>ソルティライオン到着</Sortie_LetterLabel>
+  <Sortie_LetterText>書類仕事から逃げ出したソルティライオンがあなたの入植地に到着します。</Sortie_LetterText>
+<Sortie_Galatinevanish>{0}はまたどこかへ去ってしまいました。</Sortie_Galatinevanish>
+<Sortie_ModSettingsCategory>シルバーソルのソルティライオン</Sortie_ModSettingsCategory>
+<Sortie_Setting_AutoGrantOnMechlink>迅速合流</Sortie_Setting_AutoGrantOnMechlink>
+<Sortie_Setting_AutoGrantOnMechlink_Desc>有効にすると、メカリンクを検知した際にソルティライオンを1回付与します。</Sortie_Setting_AutoGrantOnMechlink_Desc>
+<SortieUniqueLetterLabel_Galatin>特殊派遣メイド：ユーフェミア</SortieUniqueLetterLabel_Galatin>
+<SortieUniqueLetterDesc_Galatin>コールサイン - マスター・ガラティン＝ユーフェミアが勝手に派遣部隊へ参加しました。\nこの強力な超越工学メイドは、数日間あなたの指揮に従います。しかし、また自分勝手に去ってしまうかもしれないのでご注意ください。</SortieUniqueLetterDesc_Galatin>
+<SortieUniqueLetterLabel_Arondight>特別派遣メイド：アルネリサ</SortieUniqueLetterLabel_Arondight>
+<SortieUniqueLetterDesc_Arondight>コールサイン - マスター・アロンダイト＝アルネリサが派遣部隊にこっそり参加しました。\n\nアルネリサは過激な性格を制御するためリミッターを装備しています。リミッターを解除すると強力な戦闘能力を得ますが活動時間が極端に制限されるため、エネルギー残量に注意してください。</SortieUniqueLetterDesc_Arondight>
+
+<SortieUniqueLetterLabel_Failnot>特別派遣メイド：イミナ</SortieUniqueLetterLabel_Failnot>
+<SortieUniqueLetterDesc_Failnot>コールサイン - マスター・フェイルノート＝イミナが権力を乱用し、堂々と派遣部隊に参加しました。他のトラブルメーカーたちとは違い、あなたにとても好意的なように見えます。</SortieUniqueLetterDesc_Failnot>
+
+<Sortielion_GogoArondight_Label>リミッター解除</Sortielion_GogoArondight_Label>
+<Sortielion_GogoArondight_Desc>アルネリサのリミッターを解除します。最大出力で動けるようになりますが、活動時間が極端に短くなります。</Sortielion_GogoArondight_Desc>
+
+
+<SortieUniqueLetterLabel_ThirtyfoxU>特殊派遣メイド：サーティフォックス</SortieUniqueLetterLabel_ThirtyfoxU>
+<SortieUniqueLetterDesc_ThirtyfoxU>サーティフォックス部隊が追加で派遣されました。この予期せぬ追加支援は、おそらくコールサイン - マスター・ペイルノートがあなたのために用意した贈り物なのでしょう。</SortieUniqueLetterDesc_ThirtyfoxU>
+<Sortie_FireStack>保存された炎</Sortie_FireStack>
+<Sortie.StoredWeapon>複製した装備：{0}</Sortie.StoredWeapon>
+</LanguageData>

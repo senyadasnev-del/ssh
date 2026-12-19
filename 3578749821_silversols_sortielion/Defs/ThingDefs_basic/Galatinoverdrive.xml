@@ -1,0 +1,68 @@
+<Defs>
+  <ToolCapacityDef>
+    <defName>SortieGalatinStab</defName>
+    <label>galatin stab</label>
+  </ToolCapacityDef>
+
+  <ToolCapacityDef>
+    <defName>SortieGalatinCut</defName>
+    <label>galatin cut</label>
+  </ToolCapacityDef>
+
+
+<ManeuverDef>
+    <defName>Sortie_GalatinSlash</defName>
+    <requiredCapacity>SortieGalatinCut</requiredCapacity>
+    <verb>
+      <verbClass>Sortie.Verb_MeleeAttackDamage_GalatinOverload</verbClass>
+      <meleeDamageDef>Cut</meleeDamageDef>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Slash_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Slash_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Slash_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Slash_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+
+  <ManeuverDef>
+    <defName>Sortie_GalatinStab</defName>
+    <requiredCapacity>SortieGalatinStab</requiredCapacity>
+    <verb>
+      <verbClass>Sortie.Verb_MeleeAttackDamage_GalatinOverload</verbClass>
+      <meleeDamageDef>Stab</meleeDamageDef>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Stab_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Stab_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Stab_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Stab_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+
+  <ToolCapacityDef>
+    <defName>SortielionArondightHit</defName>
+    <label>Arondight Smash</label>
+  </ToolCapacityDef>
+
+   <ManeuverDef>
+    <defName>Sortielion_ArondightHit</defName>
+    <requiredCapacity>SortielionArondightHit</requiredCapacity>
+    <verb>
+        <verbClass>Sortielion.Verb_MeleeAttackDamage_ArondightBlast</verbClass>
+  <meleeDamageDef>Blunt</meleeDamageDef>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Slash_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Slash_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Slash_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Slash_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+
+
+
+
+
+
+
+
+
+</Defs>

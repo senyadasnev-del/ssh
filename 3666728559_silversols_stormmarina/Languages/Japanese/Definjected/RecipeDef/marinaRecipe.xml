@@ -1,0 +1,10 @@
+<LanguageData>
+  <Gestate_Mech_Marinecrew.label>マリンクルー培養</Gestate_Mech_Marinecrew.label>
+  <Gestate_Mech_Marinecrew.description>低価型乗組員マリンクルーを培養します。</Gestate_Mech_Marinecrew.description>
+  <Gestate_Mech_Marina.label>ストームマリナ培養</Gestate_Mech_Marina.label>
+  <Gestate_Mech_Marina.description>開拓艦隊の艦長、ストームマリナを培養します。</Gestate_Mech_Marina.description>
+  <Gestate_Mech_Phanti.label>ファントムセイル培養</Gestate_Mech_Phanti.label>
+  <Gestate_Mech_Phanti.description>ファントムセイルを培養します。ファントムセイルの本体はマリナのすぐそばにいるため、接続にはストームマリン・サブコアを使用します。</Gestate_Mech_Phanti.description>
+  <Gestate_Mech_Seiren.label>セイレン培養</Gestate_Mech_Seiren.label>
+  <Gestate_Mech_Seiren.description>大型近接格闘用補給官セイレンを培養します。</Gestate_Mech_Seiren.description>
+</LanguageData>

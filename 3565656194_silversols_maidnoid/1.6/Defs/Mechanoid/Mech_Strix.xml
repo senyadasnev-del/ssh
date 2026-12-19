@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+<ThingDef ParentName="LancerMechanoidWalker">
+    <defName>Mech_Strix</defName>
+    <label>Strix</label>
+    <description>While still capable of cleaning and hauling work, Sweepy Second=Strix is a Maidnoid specialized in rapid response and defensive operations. She was created to handle a wide variety of situations based on the frame of your lovely Maid 'Sweepy'.\nShe uses an ultra-long-range jump ability that ignores terrain, a projectile shield, and a shield for close combat. Her configuration is defined by a focus on protecting allies rather than suppressing the enemy.</description>
+    <statBases>
+      <Mass>80</Mass>
+      <MoveSpeed>6.2</MoveSpeed>   
+<BandwidthCost MayRequire="Ludeon.RimWorld.Biotech">3</BandwidthCost>
+<ArmorRating_Blunt>0.68</ArmorRating_Blunt>
+<ArmorRating_Sharp>0.63</ArmorRating_Sharp>
+ <JumpRange MayRequire="Ludeon.RimWorld.Royalty">200</JumpRange>
+    </statBases>
+    <race>
+      <baseBodySize>1.4</baseBodySize>
+      <baseHealthScale>1.8</baseHealthScale>
+<thinkTreeConstant>MechConstant_Strix</thinkTreeConstant>
+<mechEnabledWorkTypes>
+<li>Hauling</li> 
+ <li>Cleaning</li>
+  <li>Firefighter</li>
+</mechEnabledWorkTypes>
+
+<mechWorkTypePriorities>
+  <Firefighter>1</Firefighter>
+  <Hauling>2</Hauling>
+</mechWorkTypePriorities>
+<mechFixedSkillLevel>16</mechFixedSkillLevel>
+
+  <waterCellCost>1</waterCellCost>
+    </race>
+
+<comps>
+<li Class="CompProperties_ProjectileInterceptor">
+<radius>2.5</radius>
+<interceptGroundProjectiles>true</interceptGroundProjectiles>
+<color>(0.4, 0.4, 0.4)</color>
+<reactivateEffect>BulletShieldGenerator_Reactivate</reactivateEffect>
+<hitPoints>240</hitPoints>
+<hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
+<chargeDurationTicks>600</chargeDurationTicks>
+<rechargeHitPointsIntervalTicks>60</rechargeHitPointsIntervalTicks>
+<minIdleAlpha>0.2</minIdleAlpha>
+<drawWithNoSelection>True</drawWithNoSelection>
+<disarmedByEmpForTicks>300</disarmedByEmpForTicks>
+<gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+</li>
+</comps>
+
+  </ThingDef>
+
+
+ 
+<ThingDef ParentName="BaseGun">
+    <defName>StrixCustom</defName>
+    <label>Strix Custom</label>
+<description>This is a shield cannon custom-modified exclusively for Strix. It was designed by Steelvivian, who never lifts a finger beyond exactly what she’s told to do. The design is notable for how it answers the request for “equipment capable of both defense and bombardment operations” with the bare minimum enthusiasm required—and absolutely nothing more.</description>
+<destroyOnDrop>true</destroyOnDrop>
+<tradeability>None</tradeability>
+  <relicChance>0</relicChance>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>Things/Item/Equipment/StrixCustom/StrixCustom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+<statBases>
+<MarketValue>180</MarketValue>
+<Mass>3.5</Mass>
+  </statBases>
+    <uiIconPath>Things/Item/Equipment/StrixCustom/StrixCustom_UI</uiIconPath>
+  <weaponTags>
+     <li>Mech_StrixCustom</li>
+</weaponTags>
+   <tools>
+<li>
+<label>Shield</label>
+<capacities>
+<li>Blunt</li>
+</capacities>
+<power>20</power>
+<cooldownTime>2</cooldownTime>
+</li>
+<li>
+<label>barrel</label>
+<labelUsedInLogging>false</labelUsedInLogging>
+<capacities>
+<li>Blunt</li>
+</capacities>
+<power>14</power>
+<cooldownTime>1.4</cooldownTime>
+</li>
+</tools>
+</ThingDef>
+
+<PawnKindDef ParentName="BaseMechanoidKind">
+    <defName>Mech_Strix</defName>
+    <label>Strix</label>
+    <race>Mech_Strix</race>
+    <defaultFactionType>PlayerColony</defaultFactionType>
+    <allowInMechClusters>false</allowInMechClusters>
+    <combatPower>160</combatPower>
+    <weaponMoney>9999~9999</weaponMoney>
+    <weaponTags>
+ <li>Mech_StrixCustom</li>
+    </weaponTags>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Strix/Strix</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.4</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Strix/Strix</texPath>
+          <shaderType>CutoutComplex</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.4</drawSize>
+          <shadowData><volume>(0.4, 0.8, 0.4)</volume></shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+<abilities>
+<li>StrixJump</li>
+<li>StrixJump2</li>
+</abilities>
+  </PawnKindDef>	
+</Defs>

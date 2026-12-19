@@ -1,0 +1,28 @@
+<Defs>
+
+ <AbilityDef>
+  <defName>dychangeover</defName>
+  <label>Dandylion Append!</label>
+  <description>Change Dandylion’s weapon.</description>
+  <iconPath>Things/Pawn/Mechanoid/Dandylion/Dandylion_south</iconPath>
+
+  <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+  <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+  <targetRequired>false</targetRequired>
+
+  <verbProperties>
+    <verbClass>Verb_CastAbility</verbClass>
+    <range>1</range>
+    <requireLineOfSight>false</requireLineOfSight>
+  </verbProperties>
+
+ <comps>
+    <li Class="CompProperties_AbilityEffect">
+      <compClass>Sortielion.CompAbilityEffect_Dandyappend</compClass>
+    </li>
+  </comps>
+  <hotKey>MaidgoE</hotKey>
+<groupAbility>true</groupAbility>
+</AbilityDef>
+
+</Defs>

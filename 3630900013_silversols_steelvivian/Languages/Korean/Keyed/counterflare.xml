@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SteelVivian_SolarBreaker_Triggered>카운터 플레어 프로토콜 가동. 펄스 폭발에 대비해주세요.</SteelVivian_SolarBreaker_Triggered>
+  <Viviantune_InvalidTarget>유효하지 않은 대상입니다.</Viviantune_InvalidTarget>
+  <Viviantune_LowEnergy>메카노이드 전력이 80% 이상 필요합니다.</Viviantune_LowEnergy>
+<Vivian_Flareswitch_Label>플레어 카운터</Vivian_Flareswitch_Label>
+<Vivian_Flareswitch_Desc>활성화 시 자동으로 흑점 폭발의 전자파를 방어합니다.</Vivian_Flareswitch_Desc>
+<Vivian_Autocharger_Label>자동 충전</Vivian_Autocharger_Label>
+<Vivian_Autocharger_Desc>활성화 시 자동으로 전력 충전 어빌리티를 사용합니다.</Vivian_Autocharger_Desc>
+</LanguageData>
