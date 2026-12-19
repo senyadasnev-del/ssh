@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <InstallSeraph_Implant_Aegis.label>установить эгидовый подслой</InstallSeraph_Implant_Aegis.label>
+  <InstallSeraph_Implant_Aegis.description>Установить подкожную эгидовую решётку.</InstallSeraph_Implant_Aegis.description>
+  <InstallSeraph_Implant_Aegis.jobString>Устанавливает эгидовый подслой.</InstallSeraph_Implant_Aegis.jobString>
+  <InstallSeraph_Implant_Battle.label>установить боевое ядро</InstallSeraph_Implant_Battle.label>
+  <InstallSeraph_Implant_Battle.description>Установить боевой сопроцессор.</InstallSeraph_Implant_Battle.description>
+  <InstallSeraph_Implant_Battle.jobString>Устанавливает боевое ядро.</InstallSeraph_Implant_Battle.jobString>
+  <InstallSeraph_Implant_Vigor.label>установить источник жизни</InstallSeraph_Implant_Vigor.label>
+  <InstallSeraph_Implant_Vigor.description>Установить резервуар ремонтных роёв.</InstallSeraph_Implant_Vigor.description>
+  <InstallSeraph_Implant_Vigor.jobString>Устанавливает источник жизни.</InstallSeraph_Implant_Vigor.jobString>
+</LanguageData>

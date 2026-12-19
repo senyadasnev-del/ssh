@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-  <!-- ===================== Gene category ===================== -->
   <GeneCategoryDef>
     <defName>Seraph_Genes</defName>
     <label>seraph</label>
@@ -9,37 +8,25 @@
     <displayPriorityInGenepack>137</displayPriorityInGenepack>
   </GeneCategoryDef>
 
-  <!-- ===================== Wing gene (racial) ===================== -->
-  <!-- Grants a jump ability that works like the Royalty jump pack: an arcing leap
-       over walls and obstacles, plus a small movement bonus. Rendered as feathered wings. -->
+  <!-- Крылья (расовые) -->
   <GeneDef>
     <defName>Seraph_Wings</defName>
     <label>seraph wings</label>
-    <description>Carriers grow a pair of powerful feathered wings. The wings let them launch into a long arcing leap over walls and obstacles, much like a jump pack, and grant a modest boost to movement speed.</description>
+    <description>Carriers grow a pair of powerful feathered wings, letting them leap over walls and obstacles like a jump pack, with a modest speed boost.</description>
     <iconPath>Seraph/UI/Gene_Wings</iconPath>
     <displayCategory>Seraph_Genes</displayCategory>
     <displayOrderInCategory>0</displayOrderInCategory>
     <biostatCpx>2</biostatCpx>
     <biostatMet>-1</biostatMet>
     <minAgeActive>3</minAgeActive>
-    <exclusionTags>
-      <li>Wings</li>
-    </exclusionTags>
-    <statOffsets>
-      <MoveSpeed>0.2</MoveSpeed>
-    </statOffsets>
-    <abilities>
-      <li>Seraph_WingJump</li>
-    </abilities>
-    <descriptionHyperlinks>
-      <AbilityDef>Seraph_WingJump</AbilityDef>
-    </descriptionHyperlinks>
+    <exclusionTags><li>Wings</li></exclusionTags>
+    <statOffsets><MoveSpeed>0.2</MoveSpeed></statOffsets>
+    <abilities><li>Seraph_WingJump</li></abilities>
+    <descriptionHyperlinks><AbilityDef>Seraph_WingJump</AbilityDef></descriptionHyperlinks>
     <renderNodeProperties>
       <li>
         <workerClass>PawnRenderNodeWorker_AttachmentBody</workerClass>
-        <texPaths>
-          <li>Seraph/Wings/SeraphWings</li>
-        </texPaths>
+        <texPaths><li>Seraph/Wings/SeraphWings</li></texPaths>
         <colorType>Custom</colorType>
         <color>(1,1,1,1)</color>
         <overrideMeshSize>(1.0,1.0)</overrideMeshSize>
@@ -48,80 +35,97 @@
         <drawSize>1.6</drawSize>
         <drawData>
           <scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-          <defaultData>
-            <layer>-2</layer>
-          </defaultData>
-          <dataNorth>
-            <offset>(0, 0.1, -0.05)</offset>
-            <layer>90</layer>
-          </dataNorth>
-          <dataSouth>
-            <offset>(0, 0, -0.05)</offset>
-          </dataSouth>
-          <dataEast>
-            <offset>(-0.08, 0, -0.04)</offset>
-          </dataEast>
-          <dataWest>
-            <offset>(0.08, 0, -0.04)</offset>
-          </dataWest>
+          <defaultData><layer>-2</layer></defaultData>
+          <dataNorth><offset>(0, 0.1, -0.05)</offset><layer>90</layer></dataNorth>
+          <dataSouth><offset>(0, 0, -0.05)</offset></dataSouth>
+          <dataEast><offset>(-0.08, 0, -0.04)</offset></dataEast>
+          <dataWest><offset>(0.08, 0, -0.04)</offset></dataWest>
         </drawData>
       </li>
     </renderNodeProperties>
   </GeneDef>
 
-  <!-- ===================== Combat gene ===================== -->
+  <!-- Боевое мастерство (имба) -->
   <GeneDef>
     <defName>Seraph_Warborn</defName>
     <label>warborn</label>
-    <description>Carriers are built for battle. Their reflexes and aim are honed to a razor edge, giving them strong shooting and melee aptitudes and faster aiming.</description>
+    <description>Carriers are living weapons: devastating shooting and melee aptitudes, lightning aiming, and strikes that punch through armor.</description>
     <iconPath>Seraph/UI/Gene_Wings</iconPath>
     <displayCategory>Seraph_Genes</displayCategory>
     <displayOrderInCategory>10</displayOrderInCategory>
-    <biostatCpx>3</biostatCpx>
+    <biostatCpx>2</biostatCpx>
     <biostatMet>-2</biostatMet>
     <minAgeActive>3</minAgeActive>
     <aptitudes>
-      <Shooting>4</Shooting>
-      <Melee>4</Melee>
+      <Shooting>8</Shooting>
+      <Melee>8</Melee>
     </aptitudes>
     <statOffsets>
-      <MeleeHitChance>2</MeleeHitChance>
+      <MeleeHitChance>6</MeleeHitChance>
+      <MeleeDodgeChance>6</MeleeDodgeChance>
     </statOffsets>
     <statFactors>
-      <AimingDelayFactor>0.9</AimingDelayFactor>
+      <AimingDelayFactor>0.6</AimingDelayFactor>
+      <MeleeDamageFactor>1.8</MeleeDamageFactor>
+      <MeleeCooldownFactor>0.8</MeleeCooldownFactor>
     </statFactors>
   </GeneDef>
 
-  <!-- ===================== Survivability gene ===================== -->
+  <!-- Живучесть -->
   <GeneDef>
     <defName>Seraph_Aegis</defName>
     <label>aegis frame</label>
-    <description>Reinforced bone and dense muscle make carriers hard to kill. They take less damage from attacks, dodge melee blows more easily, and feel less pain.</description>
+    <description>Reinforced bone and dense muscle: far less damage taken, dodging, little pain, fast infection resistance, and wounds never scar.</description>
     <iconPath>Seraph/UI/Gene_Wings</iconPath>
     <displayCategory>Seraph_Genes</displayCategory>
     <displayOrderInCategory>20</displayOrderInCategory>
     <biostatCpx>2</biostatCpx>
-    <biostatMet>-1</biostatMet>
+    <biostatMet>-2</biostatMet>
     <minAgeActive>3</minAgeActive>
-    <painFactor>0.85</painFactor>
+    <painFactor>0.4</painFactor>
+    <preventPermanentWounds>true</preventPermanentWounds>
     <statOffsets>
-      <MeleeDodgeChance>3</MeleeDodgeChance>
+      <MeleeDodgeChance>5</MeleeDodgeChance>
     </statOffsets>
     <statFactors>
-      <IncomingDamageFactor>0.85</IncomingDamageFactor>
+      <IncomingDamageFactor>0.6</IncomingDamageFactor>
+      <ImmunityGainSpeedFactor>1.6</ImmunityGainSpeedFactor>
     </statFactors>
   </GeneDef>
 
-  <!-- ===================== Civilian ineptitude (the drawback) ===================== -->
+  <!-- Ангельская природа -->
+  <GeneDef>
+    <defName>Seraph_Vigor</defName>
+    <label>seraph vigor</label>
+    <description>The seraph body shrugs off fire, psychic noise, toxins and temperature extremes, sees in darkness and moves swiftly. Angels do not need sleep.</description>
+    <iconPath>Seraph/UI/Gene_Wings</iconPath>
+    <displayCategory>Seraph_Genes</displayCategory>
+    <displayOrderInCategory>25</displayOrderInCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-2</biostatMet>
+    <minAgeActive>3</minAgeActive>
+    <ignoreDarkness>true</ignoreDarkness>
+    <disablesNeeds><li>Rest</li></disablesNeeds>
+    <statOffsets>
+      <Flammability>-1</Flammability>
+      <PsychicSensitivity>-1</PsychicSensitivity>
+      <ToxicResistance>1</ToxicResistance>
+      <ComfyTemperatureMin>-30</ComfyTemperatureMin>
+      <ComfyTemperatureMax>30</ComfyTemperatureMax>
+      <MoveSpeed>0.8</MoveSpeed>
+    </statOffsets>
+  </GeneDef>
+
+  <!-- Бытовая беспомощность -->
   <GeneDef>
     <defName>Seraph_CivilianIneptitude</defName>
     <label>civilian ineptitude</label>
-    <description>The seraph genome is tuned for war and almost nothing else. Carriers are clumsy and disinterested in everyday life: they are poor at cooking, growing, animals, crafting, art, social matters and research, and work more slowly overall.</description>
+    <description>The seraph genome is tuned for war and almost nothing else: poor at cooking, growing, animals, crafting, art, social and research, and slower work overall.</description>
     <iconPath>Seraph/UI/Gene_Wings</iconPath>
     <displayCategory>Seraph_Genes</displayCategory>
     <displayOrderInCategory>30</displayOrderInCategory>
     <biostatCpx>-1</biostatCpx>
-    <biostatMet>3</biostatMet>
+    <biostatMet>5</biostatMet>
     <minAgeActive>3</minAgeActive>
     <aptitudes>
       <Cooking>-4</Cooking>

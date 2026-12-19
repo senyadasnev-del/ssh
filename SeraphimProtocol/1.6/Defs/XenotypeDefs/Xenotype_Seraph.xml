@@ -1,22 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-
-  <!-- Combat-only xenotype. Wings are a racial trait (see raceGenes), so they are not
-       repeated here. This xenotype adds the combat package and the civilian drawback. -->
   <XenotypeDef>
     <defName>Seraph_Xenotype</defName>
     <label>seraph</label>
-    <description>A combat angel. Seraphim are living weapons: superb soldiers with reinforced bodies and powerful wings, but nearly useless at the quiet work of everyday life. They fight brilliantly and struggle to cook, craft, farm or socialize.</description>
+    <description>A combat angel. Seraphim are living weapons: superb soldiers with reinforced bodies and powerful wings, but nearly useless at the quiet work of everyday life.</description>
     <descriptionShort>A combat angel. Superb soldier, poor civilian.</descriptionShort>
     <iconPath>Seraph/UI/Xenotype_Seraph</iconPath>
     <inheritable>true</inheritable>
-    <combatPowerFactor>1.4</combatPowerFactor>
+    <combatPowerFactor>1.8</combatPowerFactor>
     <canGenerateAsCombatant>true</canGenerateAsCombatant>
     <genes>
       <li>Seraph_Warborn</li>
       <li>Seraph_Aegis</li>
+      <li>Seraph_Vigor</li>
       <li>Seraph_CivilianIneptitude</li>
+      <li>WoundHealing_SuperFast</li>
+      <li>Superclotting</li>
+      <li>Unstoppable</li>
+      <li>Aggression_DeadCalm</li>
+      <li>PerfectImmunity</li>
+      <li>TotalHealing</li>
+      <li>Ageless</li>
+      <li>Deathless</li>
     </genes>
   </XenotypeDef>
-
 </Defs>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Seraph_Implant_Aegis.label>эгидовый подслой</Seraph_Implant_Aegis.label>
+  <Seraph_Implant_Aegis.description>Подкожная решётка из аттомашин для серафимов. Рассеивает входящий урон.</Seraph_Implant_Aegis.description>
+  <Seraph_Implant_Battle.label>боевое ядро</Seraph_Implant_Battle.label>
+  <Seraph_Implant_Battle.description>Боевой сопроцессор для серафимов. Быстрее прицеливание, сильнее ближний бой.</Seraph_Implant_Battle.description>
+  <Seraph_Implant_Vigor.label>источник жизни</Seraph_Implant_Vigor.label>
+  <Seraph_Implant_Vigor.description>Резервуар ремонтных роёв для серафимов. Регенерирует плоть, усиливает иммунитет и притупляет боль.</Seraph_Implant_Vigor.description>
+</LanguageData>

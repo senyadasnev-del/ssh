@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Body parts for rendering order -->
+  <PawnRenderNodeTagDef>
+    <defName>SeraphBody</defName>
+  </PawnRenderNodeTagDef>
+
+  <PawnRenderNodeTagDef>
+    <defName>SeraphHead</defName>
+  </PawnRenderNodeTagDef>
+
+  <PawnRenderNodeTagDef>
+    <defName>SeraphHair</defName>
+  </PawnRenderNodeTagDef>
+
+  <!-- Wings are already rendered via gene renderNodeProperties -->
+  
+  <!-- Apparel attachment points -->
+  <PawnRenderNodeTagDef>
+    <defName>SeraphApparelBody</defName>
+  </PawnRenderNodeTagDef>
+
+  <PawnRenderNodeTagDef>
+    <defName>SeraphApparelHead</defName>
+  </PawnRenderNodeTagDef>
+
+</Defs>

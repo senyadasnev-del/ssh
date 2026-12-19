@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <StyleItemCategoryDef>
+    <defName>Seraph_Style</defName>
+    <label>seraph hairstyle</label>
+  </StyleItemCategoryDef>
+
+  <!-- Головы: graphicPath у HeadTypeDef валиден -->
+  <HeadTypeDef><defName>Seraph_Head0</defName><label>miliira head 0</label><graphicPath>Seraph/Heads/MiliiraHead0</graphicPath></HeadTypeDef>
+  <HeadTypeDef><defName>Seraph_Head1</defName><label>miliira head 1</label><graphicPath>Seraph/Heads/MiliiraHead1</graphicPath></HeadTypeDef>
+  <HeadTypeDef><defName>Seraph_Head2</defName><label>miliira head 2</label><graphicPath>Seraph/Heads/MiliiraHead2</graphicPath></HeadTypeDef>
+  <HeadTypeDef><defName>Seraph_Head3</defName><label>miliira head 3</label><graphicPath>Seraph/Heads/MiliiraHead3</graphicPath></HeadTypeDef>
+  <HeadTypeDef><defName>Seraph_Head4</defName><label>miliira head 4</label><graphicPath>Seraph/Heads/MiliiraHead4</graphicPath></HeadTypeDef>
+  <HeadTypeDef><defName>Seraph_Head5</defName><label>miliira head 5</label><graphicPath>Seraph/Heads/MiliiraHead5</graphicPath></HeadTypeDef>
+  <HeadTypeDef><defName>Seraph_Head6</defName><label>miliira head 6</label><graphicPath>Seraph/Heads/MiliiraHead6</graphicPath></HeadTypeDef>
+
+  <!-- Причёски: формат как в Milira (texPath + hairGender + category + styleTags) -->
+  <HairDef><defName>Seraph_Hair0</defName><label>miliira hair 0</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair1</defName><label>miliira hair 1</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair1</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair2</defName><label>miliira hair 2</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair2</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair3</defName><label>miliira hair 3</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair3</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair4</defName><label>miliira hair 4</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair4</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair5</defName><label>miliira hair 5</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair5</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair6</defName><label>miliira hair 6</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair6</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair7</defName><label>miliira hair 7</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair7</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair8</defName><label>miliira hair 8</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair8</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair9</defName><label>miliira hair 9</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair9</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair10</defName><label>miliira hair 10</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair10</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair11</defName><label>miliira hair 11</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair11</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair12</defName><label>miliira hair 12</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair12</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair13</defName><label>miliira hair 13</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair13</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+  <HairDef><defName>Seraph_Hair14</defName><label>miliira hair 14</label><hairGender>Any</hairGender><texPath>Seraph/Hair/MiliiraHair14</texPath><category>Seraph_Style</category><styleTags><li>SeraphHair</li></styleTags></HairDef>
+
+</Defs>

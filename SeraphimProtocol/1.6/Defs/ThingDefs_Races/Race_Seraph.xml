@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-  <!-- ===================== Seraph race (Humanoid Alien Races) ===================== -->
   <AlienRace.ThingDef_AlienRace ParentName="BasePawn">
     <defName>Seraph_Race</defName>
     <label>seraph</label>
@@ -18,43 +17,23 @@
     <tools>
       <li>
         <label>left fist</label>
-        <capacities>
-          <li>Blunt</li>
-        </capacities>
+        <capacities><li>Blunt</li></capacities>
         <power>10</power>
         <cooldownTime>1.8</cooldownTime>
         <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
-        <surpriseAttack>
-          <extraMeleeDamages>
-            <li>
-              <def>Stun</def>
-              <amount>14</amount>
-            </li>
-          </extraMeleeDamages>
-        </surpriseAttack>
+        <surpriseAttack><extraMeleeDamages><li><def>Stun</def><amount>14</amount></li></extraMeleeDamages></surpriseAttack>
       </li>
       <li>
         <label>right fist</label>
-        <capacities>
-          <li>Blunt</li>
-        </capacities>
+        <capacities><li>Blunt</li></capacities>
         <power>10</power>
         <cooldownTime>1.8</cooldownTime>
         <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
-        <surpriseAttack>
-          <extraMeleeDamages>
-            <li>
-              <def>Stun</def>
-              <amount>14</amount>
-            </li>
-          </extraMeleeDamages>
-        </surpriseAttack>
+        <surpriseAttack><extraMeleeDamages><li><def>Stun</def><amount>14</amount></li></extraMeleeDamages></surpriseAttack>
       </li>
       <li>
         <label>teeth</label>
-        <capacities>
-          <li>Bite</li>
-        </capacities>
+        <capacities><li>Bite</li></capacities>
         <power>9</power>
         <cooldownTime>2</cooldownTime>
         <linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
@@ -62,9 +41,7 @@
       </li>
       <li>
         <label>head</label>
-        <capacities>
-          <li>Blunt</li>
-        </capacities>
+        <capacities><li>Blunt</li></capacities>
         <power>6</power>
         <cooldownTime>2</cooldownTime>
         <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
@@ -76,9 +53,13 @@
       <thinkTreeMain>Humanlike</thinkTreeMain>
       <thinkTreeConstant>HumanlikeConstant</thinkTreeConstant>
       <intelligence>Humanlike</intelligence>
+      <renderTree>SeraphRenderTree</renderTree>
       <makesFootprints>true</makesFootprints>
       <lifeExpectancy>150</lifeExpectancy>
       <leatherDef>Leather_Human</leatherDef>
+      <bloodDef>Filth_Blood</bloodDef>
+      <bloodSmearDef>Filth_BloodSmear</bloodSmearDef>
+      <fleshType>Normal</fleshType>
       <nameCategory>HumanStandard</nameCategory>
       <body>Human</body>
       <baseBodySize>1.05</baseBodySize>
@@ -89,110 +70,76 @@
       <manhunterOnDamageChance>0.20</manhunterOnDamageChance>
       <manhunterOnTameFailChance>0.02</manhunterOnTameFailChance>
       <litterSizeCurve>
-        <points>
-          <li>(0.5, 0)</li>
-          <li>(1, 1)</li>
-          <li>(1.01, 0.02)</li>
-          <li>(3.5, 0)</li>
-        </points>
+        <points><li>(0.5, 0)</li><li>(1, 1)</li><li>(1.01, 0.02)</li><li>(3.5, 0)</li></points>
       </litterSizeCurve>
       <lifeStageAges>
-        <li>
-          <def>HumanlikeBaby</def>
-          <minAge>0</minAge>
-        </li>
-        <li>
-          <def>HumanlikeToddler</def>
-          <minAge>1.2</minAge>
-        </li>
-        <li>
-          <def>HumanlikeChild</def>
-          <minAge>4</minAge>
-        </li>
-        <li>
-          <def>HumanlikeTeenager</def>
-          <minAge>13</minAge>
-        </li>
-        <li>
-          <def>HumanlikeAdult</def>
-          <minAge>18</minAge>
-        </li>
+        <li><def>HumanlikeBaby</def><minAge>0</minAge></li>
+        <li><def>HumanlikeChild</def><minAge>4</minAge></li>
+        <li><def>HumanlikeTeenager</def><minAge>13</minAge></li>
+        <li><def>HumanlikeAdult</def><minAge>18</minAge></li>
       </lifeStageAges>
       <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
-      <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeHitBuilding>Pawn_Melee_Punch_HitBuilding_Generic</soundMeleeHitBuilding>
       <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
-      <specialShadowData>
-        <volume>(0.3, 0.8, 0.4)</volume>
-        <offset>(0,0,-0.3)</offset>
-      </specialShadowData>
+      <specialShadowData><volume>(0.3, 0.8, 0.4)</volume><offset>(0,0,-0.3)</offset></specialShadowData>
       <ageGenerationCurve>
-        <points>
-          <li>(14,0)</li>
-          <li>(16,100)</li>
-          <li>(50,100)</li>
-          <li>(70,40)</li>
-          <li>(100,15)</li>
-          <li>(130,5)</li>
-          <li>(150,0)</li>
-        </points>
+        <points><li>(14,0)</li><li>(16,100)</li><li>(50,100)</li><li>(70,40)</li><li>(100,15)</li><li>(130,5)</li><li>(150,0)</li></points>
       </ageGenerationCurve>
-      <hediffGiverSets>
-        <li>OrganicStandard</li>
-        <li>Human</li>
-      </hediffGiverSets>
+      <hediffGiverSets><li>OrganicStandard</li><li>Human</li></hediffGiverSets>
     </race>
     <alienRace>
       <generalSettings>
-        <maleGenderProbability>0.4</maleGenderProbability>
+        <maleGenderProbability>0</maleGenderProbability>
         <allowHumanBios>false</allowHumanBios>
         <humanRecipeImport>true</humanRecipeImport>
-        <!-- Wings are a racial trait: every seraph is born with them. -->
         <raceGenes>
-          <li>
-            <defName>Seraph_Wings</defName>
-            <chance>100</chance>
-          </li>
+          <li><defName>Seraph_Wings</defName><chance>100</chance></li>
         </raceGenes>
         <alienPartGenerator>
+          <headTypes>
+            <li>Seraph_Head0</li><li>Seraph_Head1</li><li>Seraph_Head2</li><li>Seraph_Head3</li>
+            <li>Seraph_Head4</li><li>Seraph_Head5</li><li>Seraph_Head6</li>
+          </headTypes>
           <bodyTypes>
-            <li>Male</li>
             <li>Female</li>
-            <li>Thin</li>
-            <li>Hulk</li>
-            <li>Fat</li>
+            <li MayRequire="Ludeon.RimWorld.Biotech">Baby</li>
+            <li MayRequire="Ludeon.RimWorld.Biotech">Child</li>
           </bodyTypes>
           <colorChannels>
             <li>
               <name>skin</name>
               <first Class="ColorGenerator_Options">
                 <options>
-                  <li>
-                    <weight>10</weight>
-                    <only>(0.96,0.93,0.88)</only>
-                  </li>
-                  <li>
-                    <weight>8</weight>
-                    <only>(0.93,0.90,0.86)</only>
-                  </li>
-                  <li>
-                    <weight>6</weight>
-                    <only>(0.90,0.88,0.85)</only>
-                  </li>
-                  <li>
-                    <weight>4</weight>
-                    <only>(0.98,0.96,0.92)</only>
-                  </li>
+                  <li><weight>10</weight><only>(0.96,0.93,0.88)</only></li>
+                  <li><weight>8</weight><only>(0.93,0.90,0.86)</only></li>
+                  <li><weight>6</weight><only>(0.90,0.88,0.85)</only></li>
+                  <li><weight>4</weight><only>(0.98,0.96,0.92)</only></li>
                 </options>
               </first>
             </li>
           </colorChannels>
         </alienPartGenerator>
       </generalSettings>
+      <graphicPaths>
+        <body>Seraph/Bodies/</body>
+        <skeleton>Things/Pawn/Humanlike/Bodies/Dessicated/Dessicated_Thin</skeleton>
+      </graphicPaths>
+      <styleSettings>
+        <li>
+          <key>HairDef</key>
+          <value>
+            <hasStyle>true</hasStyle>
+            <styleTagsOverride><li>SeraphHair</li></styleTagsOverride>
+          </value>
+        </li>
+        <li>
+          <key>BeardDef</key>
+          <value><hasStyle>false</hasStyle></value>
+        </li>
+      </styleSettings>
       <raceRestriction>
         <onlyUseRaceRestrictedXenotypes>true</onlyUseRaceRestrictedXenotypes>
-        <xenotypeList>
-          <li>Seraph_Xenotype</li>
-        </xenotypeList>
+        <xenotypeList><li>Seraph_Xenotype</li></xenotypeList>
       </raceRestriction>
     </alienRace>
   </AlienRace.ThingDef_AlienRace>

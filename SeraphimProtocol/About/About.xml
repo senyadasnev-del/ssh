@@ -29,6 +29,16 @@
       <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3121742525</steamWorkshopUrl>
       <downloadUrl>https://github.com/AobaKuma/Dead-Man-Switch</downloadUrl>
     </li>
+    <li>
+      <packageId>Teok25.ArchotechExpanded</packageId>
+      <displayName>Archotech Expanded</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100&amp;searchtext=Archotech%20Expanded</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Ancot.AncotLibrary</packageId>
+      <displayName>Ancot Library</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2988801276</steamWorkshopUrl>
+    </li>
   </modDependencies>
   <loadAfter>
     <li>brrainz.harmony</li>
@@ -36,6 +46,7 @@
     <li>erdelf.HumanoidAlienRaces</li>
     <li>Aoba.DeadManSwitch.Core</li>
     <li>CETeam.CombatExtended</li>
+    <li>Teok25.ArchotechExpanded</li>
   </loadAfter>
   <description>Adds the Seraphim: a bio-engineered race of combat angels.
 
