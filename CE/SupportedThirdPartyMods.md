@@ -554,6 +554,10 @@ Seren, from Stardust    |
 Sergals, Gnolls, Lions and Frogs	|
 Seventh Seraph  |
 Silkiera Race	|
+Silversol's Azurtrail |
+Silversol's SortieLion |
+Silversol's Steelvivian |
+Silversol's Stormmarina |
 Simple Ogre Race  |
 Simply More Melee	|
 Slime Rancher	|

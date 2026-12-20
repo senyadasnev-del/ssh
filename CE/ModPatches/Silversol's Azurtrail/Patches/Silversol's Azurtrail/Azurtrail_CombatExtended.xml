@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="Mech_Azurtrail"]</xpath>
+		<value><li Class="CombatExtended.RacePropertiesExtensionCE"><bodyShape>Humanoid</bodyShape></li></value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="Mech_DARaven"]</xpath>
+		<value><li Class="CombatExtended.RacePropertiesExtensionCE"><bodyShape>Humanoid</bodyShape></li></value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="Mech_Honeywing"]</xpath>
+		<value><li Class="CombatExtended.RacePropertiesExtensionCE"><bodyShape>Humanoid</bodyShape></li></value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="Mech_Magellan"]</xpath>
+		<value><li Class="CombatExtended.RacePropertiesExtensionCE"><bodyShape>Humanoid</bodyShape></li></value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="Mech_Phoenixia"]</xpath>
+		<value><li Class="CombatExtended.RacePropertiesExtensionCE"><bodyShape>Humanoid</bodyShape></li></value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="Mech_Raidraven"]</xpath>
+		<value><li Class="CombatExtended.RacePropertiesExtensionCE"><bodyShape>Humanoid</bodyShape></li></value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="Mech_Shepherdi"]</xpath>
+		<value><li Class="CombatExtended.RacePropertiesExtensionCE"><bodyShape>Humanoid</bodyShape></li></value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="Mech_Shurike"]</xpath>
+		<value><li Class="CombatExtended.RacePropertiesExtensionCE"><bodyShape>Humanoid</bodyShape></li></value>
+	</Operation>
+	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+		<defName>Gun_RavenCustom</defName>
+		<statBases><Mass>3.5</Mass><Bulk>4.9</Bulk><SightsEfficiency>1.0</SightsEfficiency><ShotSpread>0.08</ShotSpread><SwayFactor>1.0</SwayFactor></statBases>
+		<Properties>
+			<recoilAmount>0.42</recoilAmount>
+			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+			<hasStandardCommand>true</hasStandardCommand>
+			<defaultProjectile>Bullet_RavenGram</defaultProjectile>
+			<warmupTime>2.4</warmupTime>
+			<range>48</range>
+			<soundCast>ChargeLance_Fire</soundCast>
+			<soundCastTail>GunTail_Heavy</soundCastTail>
+			<muzzleFlashScale>15</muzzleFlashScale>
+			<requireLineOfSight>true</requireLineOfSight>
+			<stopBurstWithoutLos>true</stopBurstWithoutLos>
+		</Properties>
+		<FireModes><aiAimMode>Snapshot</aiAimMode></FireModes>
+	</Operation>
+	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+		<defName>ShepherdiCustom</defName>
+		<statBases><Mass>4</Mass><Bulk>5.6</Bulk><SightsEfficiency>1.0</SightsEfficiency><ShotSpread>0.09</ShotSpread><SwayFactor>1.0</SwayFactor></statBases>
+		<Properties>
+			<recoilAmount>0.48</recoilAmount>
+			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+			<hasStandardCommand>true</hasStandardCommand>
+			<defaultProjectile>Bullet_Shepherdi</defaultProjectile>
+			<warmupTime>1.1</warmupTime>
+			<range>31.9</range>
+			<burstShotCount>3</burstShotCount>
+			<ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+			<soundCast>Shot_AssaultRifle</soundCast>
+			<soundCastTail>GunTail_Medium</soundCastTail>
+			<muzzleFlashScale>1</muzzleFlashScale>
+			<requireLineOfSight>true</requireLineOfSight>
+			<stopBurstWithoutLos>true</stopBurstWithoutLos>
+		</Properties>
+		<FireModes><aiAimMode>Snapshot</aiAimMode></FireModes>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Bullet_DARdagger"]/projectile</xpath>
+		<attribute>Class</attribute><value>CombatExtended.ProjectilePropertiesCE</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Bullet_DARdagger"]/projectile</xpath>
+		<value><armorPenetrationSharp>0.7</armorPenetrationSharp><armorPenetrationBlunt>0.25</armorPenetrationBlunt></value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Bullet_DARdaggerVT"]/projectile</xpath>
+		<attribute>Class</attribute><value>CombatExtended.ProjectilePropertiesCE</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Bullet_DARdaggerVT"]/projectile</xpath>
+		<value><armorPenetrationSharp>0.8</armorPenetrationSharp><armorPenetrationBlunt>0.25</armorPenetrationBlunt></value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Bullet_RavenGram"]/projectile</xpath>
+		<attribute>Class</attribute><value>CombatExtended.ProjectilePropertiesCE</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Bullet_RavenGram"]/projectile</xpath>
+		<value><armorPenetrationSharp>1.0</armorPenetrationSharp><armorPenetrationBlunt>0.3</armorPenetrationBlunt></value>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Bullet_Shepherdi"]/projectile</xpath>
+		<attribute>Class</attribute><value>CombatExtended.ProjectilePropertiesCE</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Bullet_Shepherdi"]/projectile</xpath>
+		<value><armorPenetrationSharp>0.5</armorPenetrationSharp><armorPenetrationBlunt>0.2</armorPenetrationBlunt></value>
+	</Operation>
+</Patch>

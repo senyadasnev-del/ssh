@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="Mech_Aurora"]</xpath>
+		<value><li Class="CombatExtended.RacePropertiesExtensionCE"><bodyShape>Humanoid</bodyShape></li></value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="Mech_CChariot"]</xpath>
+		<value><li Class="CombatExtended.RacePropertiesExtensionCE"><bodyShape>Humanoid</bodyShape></li></value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="Mech_Grace"]</xpath>
+		<value><li Class="CombatExtended.RacePropertiesExtensionCE"><bodyShape>Humanoid</bodyShape></li></value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="Mech_Steelvivian"]</xpath>
+		<value><li Class="CombatExtended.RacePropertiesExtensionCE"><bodyShape>Humanoid</bodyShape></li></value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[defName="Mech_Vivianspawn"]</xpath>
+		<value><li Class="CombatExtended.RacePropertiesExtensionCE"><bodyShape>Humanoid</bodyShape></li></value>
+	</Operation>
+	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+		<defName>Gun_VivianSpecial</defName>
+		<statBases><Mass>4</Mass><Bulk>5.6</Bulk><SightsEfficiency>1.0</SightsEfficiency><ShotSpread>0.06</ShotSpread><SwayFactor>1.0</SwayFactor></statBases>
+		<Properties>
+			<recoilAmount>0.48</recoilAmount>
+			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+			<hasStandardCommand>true</hasStandardCommand>
+			<defaultProjectile>Bullet_Harvester</defaultProjectile>
+			<warmupTime>2.1</warmupTime>
+			<range>47.9</range>
+			<soundCast>Shot_SniperRifle</soundCast>
+			<soundCastTail>GunTail_Heavy</soundCastTail>
+			<muzzleFlashScale>9</muzzleFlashScale>
+			<requireLineOfSight>true</requireLineOfSight>
+			<stopBurstWithoutLos>true</stopBurstWithoutLos>
+		</Properties>
+		<FireModes><aiAimMode>Snapshot</aiAimMode></FireModes>
+	</Operation>
+	<Operation Class="PatchOperationAttributeSet">
+		<xpath>Defs/ThingDef[defName="Bullet_Harvester"]/projectile</xpath>
+		<attribute>Class</attribute><value>CombatExtended.ProjectilePropertiesCE</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Bullet_Harvester"]/projectile</xpath>
+		<value><armorPenetrationSharp>0.75</armorPenetrationSharp><armorPenetrationBlunt>0.25</armorPenetrationBlunt></value>
+	</Operation>
+</Patch>

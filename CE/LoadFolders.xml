@@ -10,6 +10,10 @@
 		<li IfModActive="Ludeon.Rimworld.Anomaly">Anomaly</li>
 		<li IfModActive="Ludeon.Rimworld.Odyssey">Odyssey</li>		
 		<!-- Mod Patches -->
+		<li IfModActive="silversol.sortie">ModPatches/Silversol's SortieLion</li>
+		<li IfModActive="silversol.Azur">ModPatches/Silversol's Azurtrail</li>
+		<li IfModActive="silversol.steelvivian">ModPatches/Silversol's Steelvivian</li>
+		<li IfModActive="silversol.marina">ModPatches/Silversol's Stormmarina</li>
 		<li IfModActive="Torann.ARimworldOfMagic">ModPatches/A Rimworld of Magic</li>
 		<li IfModActive="ADE.AdvancedTurrets.Mod">ModPatches/ADE Advanced Turrets</li>
 		<li IfModActive="Killathon.ArtificialBeings.SynCore.Civil">ModPatches/ABF Civil Synstructs</li>
