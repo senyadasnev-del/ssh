@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFRecipes_PowerConsumption.label>энергопотребление рецепта</UFRecipes_PowerConsumption.label>
+  <UFRecipes_PowerConsumption.description>Количество энергии, потребляемой при выполнении рецепта.</UFRecipes_PowerConsumption.description>
+  <UFRecipes_PowerConsumption.formatString>{0} Вт</UFRecipes_PowerConsumption.formatString>
+
+  <UFRecipes_PowerConsumptionMultiplier.label>множитель энергопотребления рецепта</UFRecipes_PowerConsumptionMultiplier.label>
+  <UFRecipes_PowerConsumptionMultiplier.description>Итоговый множитель энергопотребления рецепта: конечное энергопотребление = энергопотребление рецепта × множитель. При значении меньше 1 расход энергии снижается.</UFRecipes_PowerConsumptionMultiplier.description>
+</LanguageData>

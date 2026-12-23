@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFRecipes_WorkerProjectionImplant.label>голографический терминал управления UF</UFRecipes_WorkerProjectionImplant.label>
+  <UFRecipes_WorkerProjectionImplant.description>Одноразовый бионический имплант, который проецирует рабочие качества носителя на все голопринтеры UF и управляет ими дистанционно, полностью автоматизируя доставку материалов, обслуживание и завершение работы.</UFRecipes_WorkerProjectionImplant.description>
+  <UFRecipes_WorkerProjectionImplant.comps.CompUsable.useLabel>Использовать {0_label}</UFRecipes_WorkerProjectionImplant.comps.CompUsable.useLabel>
+</LanguageData>

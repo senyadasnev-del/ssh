@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFLI_groundlight_lineMenu.label>световые линии UF</UFLI_groundlight_lineMenu.label>
+
+  <UFLI_SUNLIGHTMenu.label>подвесные лампы UF</UFLI_SUNLIGHTMenu.label>
+
+  <UFLI_StreetlightMenu.label>уличные фонари UF</UFLI_StreetlightMenu.label>
+
+  <UFLI_TreetlightMenu.label>светящиеся деревья UF</UFLI_TreetlightMenu.label>
+
+  <UFLI_ColumntMenu.label>колонны UF</UFLI_ColumntMenu.label>
+
+  <UFLI_DecorationMenu.label>декор UF</UFLI_DecorationMenu.label>
+
+  <UFLI_DecorationIIMenu.label>декор UF II</UFLI_DecorationIIMenu.label>
+
+  <UFLI_Big_DecorationMenu.label>крупный декор UF</UFLI_Big_DecorationMenu.label>
+
+  <UFLI_Big_2X1_DecorationMenu.label>крупный декор UF 2x1</UFLI_Big_2X1_DecorationMenu.label>
+
+  <UFLI_Big_2X2_DecorationMenu.label>крупный декор UF 2x2</UFLI_Big_2X2_DecorationMenu.label>
+
+  <UFLI_Big_huge_DecorationMenu.label>огромный декор UF</UFLI_Big_huge_DecorationMenu.label>
+
+  <UFLI_Window_DecorationMenu.label>окна UF</UFLI_Window_DecorationMenu.label>
+
+  <UFLI_HolographicMenu.label>голографические проекции UF</UFLI_HolographicMenu.label>
+
+  <UFLI_FLOORMenu.label>полы UF</UFLI_FLOORMenu.label>
+
+  <UFLI_FLOOROUTDOORMenu.label>уличные покрытия UF</UFLI_FLOOROUTDOORMenu.label>
+</LanguageData>

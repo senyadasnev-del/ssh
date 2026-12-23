@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UF_MachineSpiritOutcome.description>В зависимости от качества церемония может устранить сбои или вдохновить принтеры на всех загруженных картах.</UF_MachineSpiritOutcome.description>
+  <UF_MachineSpiritOutcome.comps.0.label>участники</UF_MachineSpiritOutcome.comps.0.label>
+  <UF_MachineSpiritOutcome.comps.1.label>навык ремесла служителя</UF_MachineSpiritOutcome.comps.1.label>
+  <UF_MachineSpiritOutcome.outcomeChances.0.label>Безмолвное эхо</UF_MachineSpiritOutcome.outcomeChances.0.label>
+  <UF_MachineSpiritOutcome.outcomeChances.0.description>{0}: ответа не последовало.</UF_MachineSpiritOutcome.outcomeChances.0.description>
+  <UF_MachineSpiritOutcome.outcomeChances.1.label>Духи умиротворены</UF_MachineSpiritOutcome.outcomeChances.1.label>
+  <UF_MachineSpiritOutcome.outcomeChances.1.description>{0}: встревоженные духи машин успокоились.</UF_MachineSpiritOutcome.outcomeChances.1.description>
+  <UF_MachineSpiritOutcome.outcomeChances.2.label>Откровение</UF_MachineSpiritOutcome.outcomeChances.2.label>
+  <UF_MachineSpiritOutcome.outcomeChances.2.description>{0}: принтеры получили вдохновение.</UF_MachineSpiritOutcome.outcomeChances.2.description>
+  <UF_MachineSpiritOutcome.outcomeChances.3.label>Священное помазание</UF_MachineSpiritOutcome.outcomeChances.3.label>
+  <UF_MachineSpiritOutcome.outcomeChances.3.description>{0}: принтеры восстановлены и вдохновлены.</UF_MachineSpiritOutcome.outcomeChances.3.description>
+  <UF_MachineSpiritOutcome.outcomeChances.4.label>Трансцендентная благодать</UF_MachineSpiritOutcome.outcomeChances.4.label>
+  <UF_MachineSpiritOutcome.outcomeChances.4.description>{0}: благословение снизошло на дух каждого незанятого принтера.</UF_MachineSpiritOutcome.outcomeChances.4.description>
+</LanguageData>

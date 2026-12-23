@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFLI_UseTelescope.reportString>подглядывает в телескоп</UFLI_UseTelescope.reportString>
+
+  <UFLI_Watchlaptop.reportString>смотрит видео на ноутбуке</UFLI_Watchlaptop.reportString>
+
+  <UFLI_UseTreadmill.reportString>занимается на беговой дорожке</UFLI_UseTreadmill.reportString>
+
+  <UFLI_UseGymbike.reportString>занимается на велотренажёре</UFLI_UseGymbike.reportString>
+
+  <UFLI_UseBenchrack.reportString>жмёт штангу лёжа</UFLI_UseBenchrack.reportString>
+
+  <UFLI_UseDumbbellrack.reportString>занимается с гантелями</UFLI_UseDumbbellrack.reportString>
+</LanguageData>

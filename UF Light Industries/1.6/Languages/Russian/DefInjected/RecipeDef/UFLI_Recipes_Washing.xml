@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFLI_WashApparel_Recipe.label>постирать одежду</UFLI_WashApparel_Recipe.label>
+  <UFLI_WashApparel_Recipe.description>Постирать предмет одежды, чтобы убрать пометку «снято с трупа».</UFLI_WashApparel_Recipe.description>
+  <UFLI_WashApparel_Recipe.jobString>стирает одежду</UFLI_WashApparel_Recipe.jobString>
+
+  <UFLI_WashWeapon_Recipe.label>отмыть оружие</UFLI_WashWeapon_Recipe.label>
+  <UFLI_WashWeapon_Recipe.description>Заставить рабыню-кошкодевочку из стиральной машины соскрести когтями метку биокодирования с оружия.</UFLI_WashWeapon_Recipe.description>
+  <UFLI_WashWeapon_Recipe.jobString>отмывает оружие</UFLI_WashWeapon_Recipe.jobString>
+
+  <UFLI_SetQualityApparel_Recipe.label>улучшить одежду</UFLI_SetQualityApparel_Recipe.label>
+  <UFLI_SetQualityApparel_Recipe.description>Заставить раба-дварфа из стиральной машины улучшить предмет одежды до легендарного качества.</UFLI_SetQualityApparel_Recipe.description>
+  <UFLI_SetQualityApparel_Recipe.jobString>улучшает одежду</UFLI_SetQualityApparel_Recipe.jobString>
+
+  <UFLI_SetQualityWeapons_Recipe.label>улучшить оружие</UFLI_SetQualityWeapons_Recipe.label>
+  <UFLI_SetQualityWeapons_Recipe.description>Заставить рабыню-крысодевочку из стиральной машины улучшить оружие до легендарного качества.</UFLI_SetQualityWeapons_Recipe.description>
+  <UFLI_SetQualityWeapons_Recipe.jobString>улучшает оружие</UFLI_SetQualityWeapons_Recipe.jobString>
+</LanguageData>

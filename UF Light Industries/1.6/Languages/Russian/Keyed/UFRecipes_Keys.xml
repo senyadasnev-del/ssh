@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <UFRecipes.SettingsCategory>UF: настройки принтера и верстака</UFRecipes.SettingsCategory>
+  <UFRecipes.WorkbenchTuning>Параметры верстака</UFRecipes.WorkbenchTuning>
+  <UFRecipes.WorkSpeedSetting>Базовая скорость работы</UFRecipes.WorkSpeedSetting>
+  <UFRecipes.EfficiencySetting>Базовая эффективность производства</UFRecipes.EfficiencySetting>
+  <UFRecipes.BaseSkillSetting>Базовый уровень навыка</UFRecipes.BaseSkillSetting>
+  <UFRecipes.QualityOffsetSetting>Базовое смещение качества</UFRecipes.QualityOffsetSetting>
+  <UFRecipes.ResetSettingsDefaults>Восстановить настройки по умолчанию</UFRecipes.ResetSettingsDefaults>
+  <UFRecipes.QualityPreview>Вероятности качества изделий (рассчитаны по базовым значениям слева)</UFRecipes.QualityPreview>
+  <UFRecipes.QualityPreviewAverage>Среднее качество</UFRecipes.QualityPreviewAverage>
+  <UFRecipes.QualityPreviewSampleTip>Показан результат только для базовых значений; на итоговое качество по-прежнему влияют стандартные алгоритмы игры и бонусы верстака.</UFRecipes.QualityPreviewSampleTip>
+  <UFRecipes.TuningGlobalNote>Указанные ниже значения действуют глобально.\nМеняются только базовые значения; последующие расчёты остаются прежними.</UFRecipes.TuningGlobalNote>
+  <UFRecipes.WorkSpeedSettingTip>Базовая скорость работы: исходная скорость работы верстака.</UFRecipes.WorkSpeedSettingTip>
+  <UFRecipes.EfficiencySettingTip>Базовая эффективность производства: исходная эффективность выпуска продукции верстаком.</UFRecipes.EfficiencySettingTip>
+  <UFRecipes.BaseSkillSettingTip>Базовый уровень навыка: уровень навыка верстака (не выше 20).</UFRecipes.BaseSkillSettingTip>
+  <UFRecipes.QualityOffsetSettingTip>Базовое смещение качества: сдвигает качество изделия на заданное число ступеней (от -6 до +6) после расчёта по уровню навыка.</UFRecipes.QualityOffsetSettingTip>
+  <UFRecipes.OpenSettings>Открыть настройки перечня рецептов</UFRecipes.OpenSettings>
+  <UFRecipes.GizmoFullAutoMode>Автоматический режим (глобально)\nматериалы сами забираются со склада</UFRecipes.GizmoFullAutoMode>
+  <UFRecipes.GizmoManualMode>Полуавтоматический режим (глобально)\nпоселенцы должны приносить материалы вручную</UFRecipes.GizmoManualMode>
+  <UFRecipes.ModeSwitchBlockedActive>Нельзя сменить режим, пока хотя бы один принтер выполняет задание. Сначала завершите или отмените его.</UFRecipes.ModeSwitchBlockedActive>
+  <UFRecipes.InspirationSettings>Вдохновение духа машины</UFRecipes.InspirationSettings>
+  <UFRecipes.InspirationGained>{0}: дух машины испытывает вдохновение — {1}</UFRecipes.InspirationGained>
+  <UFRecipes.InspirationGainedLabel>Вдохновение духа машины: {0}</UFRecipes.InspirationGainedLabel>
+  <UFRecipes.BreakDownGained>{0}: дух машины недоволен — {1}</UFRecipes.BreakDownGained>
+  <UFRecipes.BreakDownGainedLabel>Недовольство: {0}</UFRecipes.BreakDownGainedLabel>
+  <UFRecipes.BreakDownFixed>{0}: проведён обряд умиротворения, дух машины больше не гневается — {1}</UFRecipes.BreakDownFixed>
+  <UFRecipes.BreakDownFixedLabel>Умиротворение: {0}</UFRecipes.BreakDownFixedLabel>
+  <UFRecipes.InspirationExpired>{0}: вдохновение духа машины угасло.</UFRecipes.InspirationExpired>
+  <UFRecipes.InspirationExhausted>{0}: вдохновение духа машины израсходовано.</UFRecipes.InspirationExhausted>
+  <UFRecipes.Inspiration_FreeCraft>Жертвенное вдохновение</UFRecipes.Inspiration_FreeCraft>
+  <UFRecipes.Inspiration_DoubleOutput>Щедрое вдохновение</UFRecipes.Inspiration_DoubleOutput>
+  <UFRecipes.Inspiration_DoubleSpeed>Ревностное вдохновение</UFRecipes.Inspiration_DoubleSpeed>
+  <UFRecipes.Inspiration_InstantComplete>Пламенное вдохновение</UFRecipes.Inspiration_InstantComplete>
+  <UFRecipes.InspirationDesc_FreeCraft>Следующее изделие не потребует материалов; время работы остаётся обычным.</UFRecipes.InspirationDesc_FreeCraft>
+  <UFRecipes.InspirationDesc_DoubleOutput>Выпуск продукции этого принтера удвоен. Срок действия: {0} дн.</UFRecipes.InspirationDesc_DoubleOutput>
+  <UFRecipes.InspirationDesc_DoubleSpeed>Скорость работы этого принтера удвоена. Срок действия: {0} дн.</UFRecipes.InspirationDesc_DoubleSpeed>
+  <UFRecipes.InspirationDesc_InstantComplete>Принтер мгновенно завершает текущий рецепт.</UFRecipes.InspirationDesc_InstantComplete>
+  <UFRecipes.BreakDown_HalfSpeed>Летаргия</UFRecipes.BreakDown_HalfSpeed>
+  <UFRecipes.BreakDown_LessQuality>Небрежность</UFRecipes.BreakDown_LessQuality>
+  <UFRecipes.BreakDown_LockSemiAuto>Упрямство</UFRecipes.BreakDown_LockSemiAuto>
+  <UFRecipes.BreakDownDesc_HalfSpeed>Литания пробуждения была спета фальшиво, и дух машины угрюмо погрузился в оцепенение, не отзываясь ни на один обряд побуждения. Скорость работы снижена вдвое на 3 дня.</UFRecipes.BreakDownDesc_HalfSpeed>
+  <UFRecipes.BreakDownDesc_LessQuality>Священные масла нанесла непосвящённая рука, и ни одно освящение не достигает совершенства Омниссии. Смещение качества снижено на 2 в течение 2 дней.</UFRecipes.BreakDownDesc_LessQuality>
+  <UFRecipes.BreakDownDesc_LockSemiAuto>Дух машины погрузился в безмолвную медитацию и отвечает лишь на древний двоичный кант. Автоматический режим заблокирован на 2 дня.</UFRecipes.BreakDownDesc_LockSemiAuto>
+  <UFRecipes.BreakDownModeSwitchBlocked>Дух машины недоволен и отвергает автоматический режим.</UFRecipes.BreakDownModeSwitchBlocked>
+  <UFRecipes.LockSemiAutoEnded>{0}: дух машины умиротворён, недовольство прошло.</UFRecipes.LockSemiAutoEnded>
+  <UFRecipes.InspirationState>Вдохновение: {0} ({1})</UFRecipes.InspirationState>
+  <UFRecipes.MachineSpiritState>Дух машины: {0} ({1})</UFRecipes.MachineSpiritState>
+  <UFRecipes.InspirationRemainingDays>осталось {0} дн.</UFRecipes.InspirationRemainingDays>
+  <UFRecipes.InspirationCharges>осталось использований: {0}</UFRecipes.InspirationCharges>
+  <UFRecipes.InspirationNone>Нет активного вдохновения</UFRecipes.InspirationNone>
+  <UFRecipes.Setting_InspirationTriggerChance>Шанс вдохновения</UFRecipes.Setting_InspirationTriggerChance>
+  <UFRecipes.Setting_InspirationWeightFreeCraft>Вес: жертвенное</UFRecipes.Setting_InspirationWeightFreeCraft>
+  <UFRecipes.Setting_InspirationWeightDoubleOutput>Вес: щедрое</UFRecipes.Setting_InspirationWeightDoubleOutput>
+  <UFRecipes.Setting_InspirationWeightDoubleSpeed>Вес: ревностное</UFRecipes.Setting_InspirationWeightDoubleSpeed>
+  <UFRecipes.Setting_InspirationWeightInstantComplete>Вес: пламенное</UFRecipes.Setting_InspirationWeightInstantComplete>
+  <UFRecipes.Setting_InspirationBreakDownChance>Шанс недовольства</UFRecipes.Setting_InspirationBreakDownChance>
+  <UFRecipes.Setting_InspirationWeightBreakDownHalfSpeed>Вес: летаргия</UFRecipes.Setting_InspirationWeightBreakDownHalfSpeed>
+  <UFRecipes.Setting_InspirationWeightBreakDownLessQuality>Вес: небрежность</UFRecipes.Setting_InspirationWeightBreakDownLessQuality>
+  <UFRecipes.Setting_InspirationWeightBreakDownLockSemiAuto>Вес: упрямство</UFRecipes.Setting_InspirationWeightBreakDownLockSemiAuto>
+  <UFRecipes.InspirationPositiveHeader>Вдохновение машин</UFRecipes.InspirationPositiveHeader>
+  <UFRecipes.BreakDownWeightsHeader>Недовольство машин</UFRecipes.BreakDownWeightsHeader>
+  <UFRecipes.FreeCraftUnsupportedSpecial>Жертвенное вдохновение не действует на особые рецепты: {0}. Производство пойдёт с обычным расходом материалов.</UFRecipes.FreeCraftUnsupportedSpecial>
+  <UFRecipes.FreeCraftDeliveryFailed>Не удалось выдать изделия жертвенного вдохновения: {0}. Попытка будет повторена позже.</UFRecipes.FreeCraftDeliveryFailed>
+  <UFRecipes.FreeCraftPartialDelivery>Жертвенное вдохновение выдало лишь часть изделий: {0}. Производство завершено, чтобы избежать дублирования.</UFRecipes.FreeCraftPartialDelivery>
+  <UFRecipes.ProjectionSettings>Настройки голографического терминала управления UF</UFRecipes.ProjectionSettings>
+  <UFRecipes.EnableProjection>Включить терминал управления</UFRecipes.EnableProjection>
+  <UFRecipes.ProjectionRefreshInterval>Интервал обновления (тики)</UFRecipes.ProjectionRefreshInterval>
+  <UFRecipes.ProjectedSpeedMultiplier>Множитель скорости терминала</UFRecipes.ProjectedSpeedMultiplier>
+  <UFRecipes.InspirationDurationDoubleOutput>Щедрое: дней</UFRecipes.InspirationDurationDoubleOutput>
+  <UFRecipes.InspirationDurationDoubleSpeed>Ревностное: дней</UFRecipes.InspirationDurationDoubleSpeed>
+  <UFRecipes.SelectProjectionHolder>Выбрать носителя</UFRecipes.SelectProjectionHolder>
+  <UFRecipes.ProjectionSelectHolder>Выбрать носителя терминала</UFRecipes.ProjectionSelectHolder>
+  <UFRecipes.ProjectionHolderInactive>Недоступен</UFRecipes.ProjectionHolderInactive>
+  <UFRecipes.ProjectionNoHolders>Не найдено поселенцев с установленным голографическим терминалом управления UF (нет носителя).</UFRecipes.ProjectionNoHolders>
+  <UFRecipes.ProjectionInstallNotEligible>Этот имплант можно установить только поселенцу, который не находится в заключении или рабстве.</UFRecipes.ProjectionInstallNotEligible>
+  <UFRecipes.ProjectionAlreadyAssigned>Уже назначен другой носитель: {0}.</UFRecipes.ProjectionAlreadyAssigned>
+  <UFRecipes.ProjectionHediffInactive>Терминал управления неактивен: {0}</UFRecipes.ProjectionHediffInactive>
+  <UFRecipes.ProjectionNoHolderReason>Нет подходящего носителя</UFRecipes.ProjectionNoHolderReason>
+  <UFRecipes.ProjectionPrisonerReason>Носитель в заключении</UFRecipes.ProjectionPrisonerReason>
+  <UFRecipes.ProjectionSlaveReason>Носитель в рабстве</UFRecipes.ProjectionSlaveReason>
+  <UFRecipes.ProjectionUnavailableReason>Носитель временно недоступен</UFRecipes.ProjectionUnavailableReason>
+  <UFRecipes.ProjectionWorkSpeed>Ускорение от терминала: {0}</UFRecipes.ProjectionWorkSpeed>
+  <UFRecipes.ProjectionWorkSpeedFormula>Общая скорость работы {0} * Сознание {1} + Навык {2} * 2.5%</UFRecipes.ProjectionWorkSpeedFormula>
+  <UFRecipes.ProjectionQuality>Смещение качества: {0}</UFRecipes.ProjectionQuality>
+  <UFRecipes.ProjectionRemoved>Голографический терминал управления UF извлечён. Бывший носитель: {0}.</UFRecipes.ProjectionRemoved>
+  <UFRecipes.ProjectionLost>Терминал управления недоступен. Автоматический режим переключён на полуавтоматический.</UFRecipes.ProjectionLost>
+  <UFRecipes.ProjectionRestored>Терминал управления снова доступен. Носитель: {0}. Автоматический режим нужно включить вручную.</UFRecipes.ProjectionRestored>
+  <UFRecipes.ProjectionBenchDisabled>Проекция: отключена в настройках</UFRecipes.ProjectionBenchDisabled>
+  <UFRecipes.ProjectionBenchConnected>Проекция: подключена — {0}</UFRecipes.ProjectionBenchConnected>
+  <UFRecipes.ProjectionBenchUnavailable>Проекция: недоступна — {0}; автоматический режим отключён</UFRecipes.ProjectionBenchUnavailable>
+  <UFRecipes.ProjectionFullAutoUnavailable>Для автоматического режима нужен носитель голографического терминала управления UF.</UFRecipes.ProjectionFullAutoUnavailable>
+  <UFRecipes.FullAutoWithoutImplant>Автоматический режим не требует импланта</UFRecipes.FullAutoWithoutImplant>
+  <UFRecipes.ProjectionSelectedHolder>Текущий носитель: {0}</UFRecipes.ProjectionSelectedHolder>
+  <UFRecipes.ProjectionLostNoGate>Проекция потеряна. Верстаки продолжают работать с собственными характеристиками.</UFRecipes.ProjectionLostNoGate>
+  <UFRecipes.ProjectionBenchUnavailableNoGate>Проекция: недоступна — {0}</UFRecipes.ProjectionBenchUnavailableNoGate>
+
+  <UFRecipes.SearchBenches>Поиск верстаков</UFRecipes.SearchBenches>
+  <UFRecipes.Recipes>Рецепты</UFRecipes.Recipes>
+  <UFRecipes.SearchRecipes>Поиск рецептов</UFRecipes.SearchRecipes>
+  <UFRecipes.NoRecipes>Подходящих рецептов нет.</UFRecipes.NoRecipes>
+
+  <UFRecipes.SourceInjected>Добавлен автоматически</UFRecipes.SourceInjected>
+  <UFRecipes.SourceHandwritten>Задан вручную</UFRecipes.SourceHandwritten>
+  <UFRecipes.HiddenCount>Скрыто: {0}</UFRecipes.HiddenCount>
+
+  <UFRecipes.Hide>Скрыть</UFRecipes.Hide>
+  <UFRecipes.Show>Показать</UFRecipes.Show>
+  <UFRecipes.Favorite>В избранное</UFRecipes.Favorite>
+  <UFRecipes.Unfavorite>Убрать из избранного</UFRecipes.Unfavorite>
+  <UFRecipes.AddRecipeBill>Добавить задание</UFRecipes.AddRecipeBill>
+  <UFRecipes.AddNRecipeBills>Добавить задания по выбранным рецептам ({0})</UFRecipes.AddNRecipeBills>
+  <UFRecipes.HideNRecipes>Скрыть выбранные рецепты ({0})</UFRecipes.HideNRecipes>
+  <UFRecipes.ShowNRecipes>Показать выбранные рецепты ({0})</UFRecipes.ShowNRecipes>
+  <UFRecipes.FavoriteNRecipes>Добавить выбранные рецепты в избранное ({0})</UFRecipes.FavoriteNRecipes>
+  <UFRecipes.UnfavoriteNRecipes>Убрать выбранные рецепты из избранного ({0})</UFRecipes.UnfavoriteNRecipes>
+  <UFRecipes.ClearRecipeChecks>Снять все отметки</UFRecipes.ClearRecipeChecks>
+  <UFRecipes.RecipeCheckedRightClickRejected>Есть отмеченные рецепты. Щёлкните правой кнопкой по отмеченному рецепту или сначала снимите все отметки.</UFRecipes.RecipeCheckedRightClickRejected>
+  <UFRecipes.AddRecipeBillsFailed>Не удалось добавить рецептов: {0}.</UFRecipes.AddRecipeBillsFailed>
+
+
+  <UFRecipes.Bills>Задания</UFRecipes.Bills>
+  <UFRecipes.NoBills>Заданий пока нет. Щёлкните рецепт на средней панели, чтобы добавить его.</UFRecipes.NoBills>
+  <UFRecipes.DeleteCompleted>Удалить выполненные</UFRecipes.DeleteCompleted>
+  <UFRecipes.RemoveAllBills>Удалить все</UFRecipes.RemoveAllBills>
+  <UFRecipes.RemoveAllBillsTip>Удалить все задания этого принтера.</UFRecipes.RemoveAllBillsTip>
+  <UFRecipes.PasteList>Вставить список</UFRecipes.PasteList>
+  <UFRecipes.PasteListTip>Распознать рецепты в буфере обмена и добавить задания списком.</UFRecipes.PasteListTip>
+  <UFRecipes.CopyAllTip>Скопировать все задания этого принтера в буфер обмена (их можно вставить в другой принтер).</UFRecipes.CopyAllTip>
+  <UFRecipes.PasteBillsTip>Вставить задания из буфера обмена (вставка в обычные верстаки пока не поддерживается).</UFRecipes.PasteBillsTip>
+  <UFRecipes.CopyListText>Скопировать список заданий как текст</UFRecipes.CopyListText>
+  <UFRecipes.CopyListTextN>Скопировать задания как текст ({0})</UFRecipes.CopyListTextN>
+  <UFRecipes.BillRowTip>\nДвойной щелчок — сведения о рецепте;\nПравая кнопка — меню действий;\nShift + перетаскивание левой кнопкой — выбор нескольких;\nShift + правая кнопка — быстрое удаление;\nShift / Ctrl / Alt + колесо мыши — изменить количество.</UFRecipes.BillRowTip>
+  <UFRecipes.DetailsTip>Подробные настройки рецепта</UFRecipes.DetailsTip>
+  <UFRecipes.CopyBill>Скопировать задание</UFRecipes.CopyBill>
+  <UFRecipes.PasteBill>Вставить задание</UFRecipes.PasteBill>
+  <UFRecipes.RemoveBill>Удалить задание</UFRecipes.RemoveBill>
+  <UFRecipes.CopyNBills>Скопировать задания ({0})</UFRecipes.CopyNBills>
+  <UFRecipes.PasteNBills>Вставить задания ({0})</UFRecipes.PasteNBills>
+  <UFRecipes.RemoveNBills>Удалить задания ({0})</UFRecipes.RemoveNBills>
+
+  <UFRecipes.ProductInfo>Сведения об изделии</UFRecipes.ProductInfo>
+  <UFRecipes.NoRecipeSelected>Рецепт не выбран. Щёлкните рецепт в списке на средней панели, чтобы посмотреть сведения об изделии.</UFRecipes.NoRecipeSelected>
+  <UFRecipes.CategorySpecificInfo>Сведения по категории</UFRecipes.CategorySpecificInfo>
+  <UFRecipes.StatDamage>Урон</UFRecipes.StatDamage>
+  <UFRecipes.StatDPS>Урон/с</UFRecipes.StatDPS>
+  <UFRecipes.StatRange>Дальность</UFRecipes.StatRange>
+  <UFRecipes.StatAimTime>Прицеливание</UFRecipes.StatAimTime>
+  <UFRecipes.StatCooldown>Перезарядка</UFRecipes.StatCooldown>
+  <UFRecipes.StatBurst>Очередь</UFRecipes.StatBurst>
+  <UFRecipes.StatArmorPenetration>Бронепробитие</UFRecipes.StatArmorPenetration>
+  <UFRecipes.StatArmorBlunt>Удары</UFRecipes.StatArmorBlunt>
+  <UFRecipes.StatArmorSharp>Порезы</UFRecipes.StatArmorSharp>
+  <UFRecipes.StatArmorHeat>Нагрев</UFRecipes.StatArmorHeat>
+  <UFRecipes.StatEquippedOffsets>Эффекты при ношении</UFRecipes.StatEquippedOffsets>
+  <UFRecipes.StatEffect>Действие препарата</UFRecipes.StatEffect>
+  <UFRecipes.StatDuration>Длительность</UFRecipes.StatDuration>
+  <UFRecipes.StatImplantEffect>Эффект импланта</UFRecipes.StatImplantEffect>
+  <UFRecipes.StatPartEfficiency>Эффективность части тела</UFRecipes.StatPartEfficiency>
+  <UFRecipes.NoHediffEffects>Не влияет на характеристики</UFRecipes.NoHediffEffects>
+  <UFRecipes.StatNoData>—</UFRecipes.StatNoData>
+  <UFRecipes.StatEfficiency>Эффективность</UFRecipes.StatEfficiency>
+  <UFRecipes.SectionDescription>Описание</UFRecipes.SectionDescription>
+
+  <UFRecipes.ApparelMaterialPreview>Выбор материала</UFRecipes.ApparelMaterialPreview>
+  <UFRecipes.MaterialDefault>По умолчанию (без материала)</UFRecipes.MaterialDefault>
+  <UFRecipes.StatMaterial>Материал</UFRecipes.StatMaterial>
+  <UFRecipes.ApparelRightClickHint>Щёлкните правой кнопкой, чтобы выбрать материал и посмотреть, какую защиту он даёт</UFRecipes.ApparelRightClickHint>
+
+  <UFRecipes.SectionIngredients>Материалы</UFRecipes.SectionIngredients>
+  <UFRecipes.SectionProducts>Изделия</UFRecipes.SectionProducts>
+  <UFRecipes.SectionWorkAmount>Объём работы</UFRecipes.SectionWorkAmount>
+  <UFRecipes.SectionPowerConsumption>Энергопотребление рецепта</UFRecipes.SectionPowerConsumption>
+  <UFRecipes.NoIngredients>Материалы не нужны</UFRecipes.NoIngredients>
+  <UFRecipes.NoProducts>Без изделий (разборка / преобразование)</UFRecipes.NoProducts>
+  <UFRecipes.WorkAmountSecondsUnit>с</UFRecipes.WorkAmountSecondsUnit>
+  <UFRecipes.ProductEfficiencyTip>\nБазовый выпуск {0} × {1} = {2}</UFRecipes.ProductEfficiencyTip>
+
+  <UFRecipes.IngredientStock>В наличии: {0}</UFRecipes.IngredientStock>
+  <UFRecipes.IngredientOutOfStock>На текущей карте нет этого материала</UFRecipes.IngredientOutOfStock>
+  <UFRecipes.IngredientOutOfStockShort>Нет в наличии</UFRecipes.IngredientOutOfStockShort>
+
+  <UFRecipes.ProductClass.Default>Прочее</UFRecipes.ProductClass.Default>
+  <UFRecipes.ProductClass.Weapon>Оружие</UFRecipes.ProductClass.Weapon>
+  <UFRecipes.ProductClass.Apparel>Одежда</UFRecipes.ProductClass.Apparel>
+  <UFRecipes.ProductClass.Addictive>Вызывает зависимость</UFRecipes.ProductClass.Addictive>
+  <UFRecipes.ProductClass.Implant>Имплант</UFRecipes.ProductClass.Implant>
+
+  <UFRecipes.ResetWindowPos>Сбросить положение окна</UFRecipes.ResetWindowPos>
+  <UFRecipes.ResetWindowPosTip>Вернуть окно в исходное положение.</UFRecipes.ResetWindowPosTip>
+
+  <UFRecipes.ExportConfig>Экспорт</UFRecipes.ExportConfig>
+  <UFRecipes.ImportConfig>Импорт</UFRecipes.ImportConfig>
+  <UFRecipes.ExportConfigTip>Сохранить избранные и скрытые рецепты в файл конфигурации.</UFRecipes.ExportConfigTip>
+  <UFRecipes.ImportConfigTip>Загрузить избранные и скрытые рецепты из файла конфигурации.</UFRecipes.ImportConfigTip>
+  <UFRecipes.ExportConfigTitle>Экспорт конфигурации рецептов</UFRecipes.ExportConfigTitle>
+  <UFRecipes.ImportConfigTitle>Импорт конфигурации рецептов</UFRecipes.ImportConfigTitle>
+  <UFRecipes.ExportConfigDone>Конфигурация сохранена как {0}.</UFRecipes.ExportConfigDone>
+  <UFRecipes.ImportConfigDone>Конфигурация {0} загружена.</UFRecipes.ImportConfigDone>
+  <UFRecipes.ImportConfigMissingFile>Файл конфигурации не найден.</UFRecipes.ImportConfigMissingFile>
+  <UFRecipes.ImportConfigParseError>Не удалось прочитать файл конфигурации.</UFRecipes.ImportConfigParseError>
+  <UFRecipes.InvalidName>Введите допустимое название конфигурации.</UFRecipes.InvalidName>
+  <UFRecipes.NoConfigs>Конфигураций нет. Сначала выполните экспорт.</UFRecipes.NoConfigs>
+  <UFRecipes.IncludeFavorites>Включить избранное</UFRecipes.IncludeFavorites>
+  <UFRecipes.IncludeHidden>Включить скрытые рецепты</UFRecipes.IncludeHidden>
+  <UFRecipes.DeleteConfigTip>Удалить эту конфигурацию</UFRecipes.DeleteConfigTip>
+
+  <UFRecipes.RecipeBrowser>Список рецептов</UFRecipes.RecipeBrowser>
+  <UFRecipes.NoBench>Верстак не выбран.</UFRecipes.NoBench>
+  <UFRecipes.RecipeRowTip>\nShift + щелчок — добавить 100;\nCtrl + щелчок — добавить 10;\nAlt + щелчок — добавить 1.</UFRecipes.RecipeRowTip>
+  <UFRecipes.GroupHeaderTip>\nРецептов: {0}\nЩёлкните заголовок, чтобы свернуть или развернуть группу</UFRecipes.GroupHeaderTip>
+  <UFRecipes.ExpandGroup>Развернуть эту группу</UFRecipes.ExpandGroup>
+  <UFRecipes.CollapseGroup>Свернуть эту группу</UFRecipes.CollapseGroup>
+  <UFRecipes.CollapseAllGroups>Свернуть все</UFRecipes.CollapseAllGroups>
+  <UFRecipes.ExpandAllGroups>Развернуть все</UFRecipes.ExpandAllGroups>
+  <UFRecipes.CollapseAllTip>Свернуть все группы в текущем списке.</UFRecipes.CollapseAllTip>
+  <UFRecipes.ExpandAllTip>Развернуть все группы в текущем списке.</UFRecipes.ExpandAllTip>
+  <UFRecipes.SearchPlaceholder>Поиск рецептов…</UFRecipes.SearchPlaceholder>
+  <UFRecipes.SearchSyntaxHint>ESC — выйти из строки поиска.\nНесколько условий разделяйте пробелами;\nПоиск по названиям рецептов, изделиям и т. д.\nПоддерживается ввод на английском.</UFRecipes.SearchSyntaxHint>
+  <UFRecipes.SearchAssistant>Помощник поиска</UFRecipes.SearchAssistant>
+
+  <UFRecipes.SequencePanel>Автопроизводство</UFRecipes.SequencePanel>
+  <UFRecipes.NotSuperWorkbench>Эта постройка не является суперверстаком (thingClass должен быть UFRecipes.Building_SuperWorkbench).</UFRecipes.NotSuperWorkbench>
+  <UFRecipes.CancelRun>Прервать работу</UFRecipes.CancelRun>
+  <UFRecipes.CancelRunDesc>Остановить текущую партию, попытаться выгрузить материалы на землю и приостановить верстак. Задания сохранятся; нажмите ещё раз, чтобы продолжить.</UFRecipes.CancelRunDesc>
+  <UFRecipes.ResumeRun>Продолжить работу</UFRecipes.ResumeRun>
+  <UFRecipes.ResumeRunDesc>Возобновить работу приостановленного верстака.</UFRecipes.ResumeRunDesc>
+
+  <UFRecipes.StateIdle>Простаивает</UFRecipes.StateIdle>
+  <UFRecipes.StateReady>Готов</UFRecipes.StateReady>
+  <UFRecipes.StateWorking>Работает</UFRecipes.StateWorking>
+  <UFRecipes.StateNeedsMaintenance>Требует обслуживания</UFRecipes.StateNeedsMaintenance>
+  <UFRecipes.StatePendingProduction>Ожидает завершения производства</UFRecipes.StatePendingProduction>
+  <UFRecipes.WorkerInvalid>Этот работник не может работать за этим верстаком</UFRecipes.WorkerInvalid>
+  <UFRecipes.WorkerAssigned>Назначенный исполнитель задания: {0}</UFRecipes.WorkerAssigned>
+  <UFRecipes.WorkerSlaves>Это задание могут выполнять только рабы</UFRecipes.WorkerSlaves>
+  <UFRecipes.WorkerMechs>Это задание могут выполнять только подконтрольные механоиды</UFRecipes.WorkerMechs>
+  <UFRecipes.WorkerNonMechs>Механоиды не могут выполнять это задание</UFRecipes.WorkerNonMechs>
+  <UFRecipes.WorkerMechanitor>Для этого рецепта нужен механитор</UFRecipes.WorkerMechanitor>
+  <UFRecipes.WorkerRestricted>Работник не соответствует ограничениям задания</UFRecipes.WorkerRestricted>
+  <UFRecipes.WorkerDisabled>Невозможно использовать: {0}</UFRecipes.WorkerDisabled>
+  <UFRecipes.WorkerRange>{0}: уровень {1}, а задание допускает {2}–{3}</UFRecipes.WorkerRange>
+  <UFRecipes.WorkerMinimum>{0}: уровень {1}, а для рецепта нужен не ниже {2}</UFRecipes.WorkerMinimum>
+  <UFRecipes.WorkerRequirements>Навыков работника недостаточно для этого рецепта</UFRecipes.WorkerRequirements>
+  <UFRecipes.WorkerUnsupported>Работник не способен выполнять работу, которой требует рецепт</UFRecipes.WorkerUnsupported>
+  <UFRecipes.StateOutputPending>Ожидает выдачи</UFRecipes.StateOutputPending>
+  <UFRecipes.OutputPendingDetail>Стопок изделий в буфере: {0}. Выдача повторится автоматически; новое производство начнётся, когда буфер опустеет.</UFRecipes.OutputPendingDetail>
+  <UFRecipes.StateProductionFault>Сбой производства</UFRecipes.StateProductionFault>
+  <UFRecipes.ProductionFaultDetail>Производство остановлено из-за ошибки. Текущая партия изолирована (возобновление или перезагрузка её не перезапустят), и неизвестно, были ли списаны материалы на изделия в буфере. Проверьте журнал ошибок, затем разберитесь с изделиями в буфере или сбросьте сбой.</UFRecipes.ProductionFaultDetail>
+  <UFRecipes.SequenceState>Состояние: {0}</UFRecipes.SequenceState>
+  <UFRecipes.CurrentRecipe>Текущий рецепт: {0}</UFRecipes.CurrentRecipe>
+  <UFRecipes.PausedReason>Пауза: {0}</UFRecipes.PausedReason>
+  <UFRecipes.PausedMaterials>Не хватает материалов</UFRecipes.PausedMaterials>
+  <UFRecipes.PausedPower>Нет питания</UFRecipes.PausedPower>
+  <UFRecipes.PausedStoredPower>Недостаточно запасённой энергии</UFRecipes.PausedStoredPower>
+  <UFRecipes.PausedFlicker>Выключен</UFRecipes.PausedFlicker>
+  <UFRecipes.PausedBreakdown>Поломка</UFRecipes.PausedBreakdown>
+  <UFRecipes.PausedManual>Приостановлен вручную</UFRecipes.PausedManual>
+  <UFRecipes.StageXofY>Этап {0}/{1}</UFRecipes.StageXofY>
+  <UFRecipes.StageIdle>Этап: нет доступных рецептов в очереди</UFRecipes.StageIdle>
+  <UFRecipes.TotalProgress>Общий прогресс: {0}%</UFRecipes.TotalProgress>
+  <UFRecipes.MaterialsReady>Материалы готовы</UFRecipes.MaterialsReady>
+  <UFRecipes.MaterialsMissing>Материалов не хватает</UFRecipes.MaterialsMissing>
+  <UFRecipes.MaintenanceHint>Объём работы на один этап: {0}.</UFRecipes.MaintenanceHint>
+  <UFRecipes.MissingMaterials>Не хватает материалов: {0}. Работа продолжится автоматически, когда их доставят.</UFRecipes.MissingMaterials>
+  <UFRecipes.WorkSpeedGrew>Скорость работы увеличена до {0}</UFRecipes.WorkSpeedGrew>
+  <UFRecipes.SkillGrew>Уровень навыка повышен до {0}</UFRecipes.SkillGrew>
+  <UFRecipes.GrowthSummary>Рост: скорость {0} · навык {1}</UFRecipes.GrowthSummary>
+  <UFRecipes.PowerStatus>Питание: {0} Вт · Запас в сети {1} Вт·д</UFRecipes.PowerStatus>
+  <UFRecipes.GizmoWorkProgress>Ход работы:</UFRecipes.GizmoWorkProgress>
+  <UFRecipes.GizmoEfficiency>Эффективность работы: {0}</UFRecipes.GizmoEfficiency>
+  <UFRecipes.GizmoSkillLevel>Уровень навыка: {0}</UFRecipes.GizmoSkillLevel>
+  <UFRecipes.GizmoQualityOffset>Смещение качества: {0}</UFRecipes.GizmoQualityOffset>
+  <UFRecipes.GizmoStatus>Состояние принтера:</UFRecipes.GizmoStatus>
+  <UFRecipes.GizmoProperties>Характеристики:</UFRecipes.GizmoProperties>
+
+  <UFRecipes.PanelLayoutInfo>Панель голопринтера UF: {0}×{1}</UFRecipes.PanelLayoutInfo>
+  <UFRecipes.ResetLayout>Сбросить расположение панелей</UFRecipes.ResetLayout>
+
+  <UFRecipes.Category.All>Все</UFRecipes.Category.All>
+  <UFRecipes.Category.Apparel>Одежда</UFRecipes.Category.Apparel>
+  <UFRecipes.Category.Weapon>Оружие</UFRecipes.Category.Weapon>
+  <UFRecipes.Category.Implant>Импланты</UFRecipes.Category.Implant>
+  <UFRecipes.Category.Medicine>Медицина</UFRecipes.Category.Medicine>
+  <UFRecipes.Category.Stuff>Материалы</UFRecipes.Category.Stuff>
+  <UFRecipes.Category.Breakdown>Разборка</UFRecipes.Category.Breakdown>
+  <UFRecipes.Category.Other>Прочее</UFRecipes.Category.Other>
+  <UFRecipes.Category.Favorite>Избранные рецепты</UFRecipes.Category.Favorite>
+  <UFRecipes.Category.Hidden>Скрытые рецепты</UFRecipes.Category.Hidden>
+
+  <UFRecipes.OpenTutorial>Открыть обучение</UFRecipes.OpenTutorial>
+  <UFRecipes.Tutorial.Title>Голопринтер — руководство по управлению</UFRecipes.Tutorial.Title>
+  <UFRecipes.Tutorial.BillOps.Title>Управление строками заданий</UFRecipes.Tutorial.BillOps.Title>
+  <UFRecipes.Tutorial.BillOps.1>Двойной щелчок по строке: сведения о рецепте</UFRecipes.Tutorial.BillOps.1>
+  <UFRecipes.Tutorial.BillOps.2>Правая кнопка по строке: меню действий</UFRecipes.Tutorial.BillOps.2>
+  <UFRecipes.Tutorial.BillOps.3>Shift + перетаскивание левой кнопкой: выбор нескольких строк</UFRecipes.Tutorial.BillOps.3>
+  <UFRecipes.Tutorial.BillOps.4>Shift + перетаскивание правой кнопкой: быстрое удаление строк</UFRecipes.Tutorial.BillOps.4>
+  <UFRecipes.Tutorial.BillOps.5>Shift / Ctrl / Alt + колесо мыши: изменить число повторов</UFRecipes.Tutorial.BillOps.5>
+  <UFRecipes.Tutorial.RecipeAdd.Title>Добавление рецептов — выбор и групповые действия</UFRecipes.Tutorial.RecipeAdd.Title>
+  <UFRecipes.Tutorial.RecipeAdd.1>Двойной щелчок по рецепту: добавить одно задание</UFRecipes.Tutorial.RecipeAdd.1>
+  <UFRecipes.Tutorial.RecipeAdd.2>Флажок или Shift + перетаскивание левой кнопкой: выбрать рецепты для групповых действий</UFRecipes.Tutorial.RecipeAdd.2>
+  <UFRecipes.Tutorial.RecipeAdd.3>Правая кнопка по выбранному рецепту: добавить, скрыть или занести в избранное все выбранные рецепты</UFRecipes.Tutorial.RecipeAdd.3>
+  <UFRecipes.Tutorial.Panel.Title>Панель и кнопки</UFRecipes.Tutorial.Panel.Title>
+  <UFRecipes.Tutorial.Panel.1>Панель команд верстака глобально переключает автоматический / полуавтоматический режим и открывает настройки мода</UFRecipes.Tutorial.Panel.1>
+  <UFRecipes.Tutorial.Panel.2>Это руководство можно снова открыть кнопкой «?» на панели или кнопкой «Открыть обучение» в настройках мода</UFRecipes.Tutorial.Panel.2>
+  <UFRecipes.Tutorial.Panel.3>Наведите курсор на любое значение панели, чтобы узнать, что оно означает</UFRecipes.Tutorial.Panel.3>
+
+  <UFRecipes.AltarMachineSpiritInspect>Очков сейчас: {0}, за цикл: +{1}</UFRecipes.AltarMachineSpiritInspect>
+  <UFRecipes.AltarMachineSpiritInspectDesc>Очки накапливаются, когда поселенцы развлекаются ритуалами духа машины</UFRecipes.AltarMachineSpiritInspectDesc>
+
+  <UFRecipes.AltarReport.0>болтает с сестрицей G</UFRecipes.AltarReport.0>
+  <UFRecipes.AltarReport.1>дообучает модель</UFRecipes.AltarReport.1>
+  <UFRecipes.AltarReport.2>предобучает модель</UFRecipes.AltarReport.2>
+  <UFRecipes.AltarReport.3>избавляет картофель от багов</UFRecipes.AltarReport.3>
+  <UFRecipes.AltarReport.4>читает литании</UFRecipes.AltarReport.4>
+  <UFRecipes.AltarReport.5>отлаживает инженерные промпты</UFRecipes.AltarReport.5>
+  <UFRecipes.AltarReport.6>поливает сестрицу G</UFRecipes.AltarReport.6>
+  <UFRecipes.AltarReport.7>ублажает духа машины</UFRecipes.AltarReport.7>
+  <UFRecipes.AltarReport.8>успокаивает духа машины</UFRecipes.AltarReport.8>
+  <UFRecipes.AltarReport.9>обрывает ростки картофеля</UFRecipes.AltarReport.9>
+
+  <UFRecipes.MoveBillsToTop>Переместить наверх (порядок выбранных заданий сохранится)</UFRecipes.MoveBillsToTop>
+  <UFRecipes.BillSuspend>Приостановить</UFRecipes.BillSuspend>
+  <UFRecipes.BillResume>Продолжить</UFRecipes.BillResume>
+  <UFRecipes.BillTop>Наверх</UFRecipes.BillTop>
+  <UFRecipes.BillGroup>Группа заданий</UFRecipes.BillGroup>
+  <UFRecipes.GroupBills>Сгруппировать задания...</UFRecipes.GroupBills>
+  <UFRecipes.NewBillGroup>Новая группа</UFRecipes.NewBillGroup>
+  <UFRecipes.UngroupBills>Убрать из группы</UFRecipes.UngroupBills>
+  <UFRecipes.DissolveBillGroup>Расформировать группу</UFRecipes.DissolveBillGroup>
+  <UFRecipes.BillGroupTip>Заданий: {0}\nЩелчок — свернуть/развернуть; правая кнопка — переименовать, сменить цвет или расформировать.\nСвёрнутые задания всё равно выполняются по порядку.</UFRecipes.BillGroupTip>
+
+  <UFRecipes.ResearchUnlockedItemLabel>Справка: «{0}»</UFRecipes.ResearchUnlockedItemLabel>
+  <UFRecipes.ResearchUnlockedItemText>Теперь доступно: {0}.</UFRecipes.ResearchUnlockedItemText>
+  <UFRecipes.UnlockedIntro_Printer>&lt;color=#FFAA00&gt;Автоматически производит предметы; поселенцам нужно лишь приносить материалы и обслуживать принтер.\nГибкие горячие клавиши: Shift/Ctrl/Alt + мышь для разных быстрых действий.\nЕсли установить поселенцу голографический терминал управления, можно включить автоматический режим, который дополнительно улучшает характеристики.\nПока это предварительная версия. Если вы заметите красные ошибки или баги, сообщите о них в Мастерской Steam.&lt;/color&gt;</UFRecipes.UnlockedIntro_Printer>
+  <UFRecipes.UnlockedIntro_Altar>&lt;color=#FFAA00&gt;Игровой эффект:\nКаждые 9 игровых дней случайный принтер на карте с вероятностью 50% получает вдохновение духа машины:\n 1. Щедрое вдохновение: удваивает выпуск продукции на заданный в настройках срок;\n 2. Ревностное вдохновение: удваивает скорость работы на заданный в настройках срок;\n 3. Пламенное вдохновение: мгновенно завершает текущий рецепт.\n 4. Жертвенное вдохновение: следующее изделие не требует материалов.\nПримечание: из-за нрава духа машины предметы, изготавливаемые из разных материалов (например, длинный меч), получат случайный материал, а некоторые изделия могут не появиться (или вызвать ошибку).\nИногда дух машины может быть не в настроении и устроить забастовку или истерику.\nНесколько процессоров «Поринг» не дают дополнительного эффекта.\nПараметры можно изменить в настройках.&lt;/color&gt;</UFRecipes.UnlockedIntro_Altar>
+  <UFRecipes.UnlockedIntro_Booster>&lt;color=#FFAA00&gt;Можно подключить не более трёх; потребляют энергию.&lt;/color&gt;</UFRecipes.UnlockedIntro_Booster>
+  <UFRecipes.UnlockedIntro_Terminal>&lt;color=#FFAA00&gt;Игровой эффект:\nНа принтеры влияют общая скорость работы, сознание, уровень навыка и смещение качества носителя.\nЕсли подходящего носителя нет либо он погиб, пропал, обращён в рабство или заключён под стражу, эффект немедленно прекращается, а автоматический режим включить нельзя.\nНоситель может быть только один; терминал второго носителя сразу исчезает.&lt;/color&gt;</UFRecipes.UnlockedIntro_Terminal>
+  <UFRecipes.UnlockedIntro_Ritual>&lt;color=#FFAA00&gt;Место ритуалов духа машины. Здесь поселенцы могут собраться и испросить благословение духов машин для всех принтеров.\nВ зависимости от исхода ритуала духи принтеров получают лучшее вдохновение, а их настроение улучшается.&lt;/color&gt;</UFRecipes.UnlockedIntro_Ritual>
+  <UFRecipes.ContentsLostOnDestroy>При сносе верстака не удалось выложить часть содержимого, и она уничтожена вместе с ним. Стопок: {0}.</UFRecipes.ContentsLostOnDestroy>
+  <UFRecipes.FaultProductsDiscarded>Изолированные из-за сбоя изделия не были извлечены и уничтожены вместе с верстаком. Стопок: {0}.</UFRecipes.FaultProductsDiscarded>
+  <UFRecipes.ProductionFaultBuffered>Буфер сбоя: стопок изделий, ожидающих решения, — {0}.</UFRecipes.ProductionFaultBuffered>
+  <UFRecipes.DeconstructBlockedByFault>Прежде чем разбирать верстак, разберитесь с изолированными изделиями (стопок: {0}).</UFRecipes.DeconstructBlockedByFault>
+  <UFRecipes.FaultDisposeDropLabel>Выложить изделия сбоя ({0})</UFRecipes.FaultDisposeDropLabel>
+  <UFRecipes.FaultDisposeDropDesc>Выложить все изолированные из-за сбоя изделия на землю, затем сбросить сбой и оставить верстак приостановленным вручную. Неизвестно, были ли списаны материалы на эти изделия; это не безопасный откат, и вы можете получить неоплаченные изделия.</UFRecipes.FaultDisposeDropDesc>
+  <UFRecipes.FaultDisposeDropConfirm>Выложить на землю изолированные из-за сбоя изделия? Стопок: {0}, предметов: {1}.\n\nНеизвестно, были ли списаны материалы (они могли не израсходоваться или израсходоваться лишь частично). Это не безопасный откат, и на земле могут оказаться неоплаченные изделия.\n\nЕсли удастся выложить все стопки, старая партия будет удалена, верстак останется приостановленным вручную, а сбой будет сброшен. Если какую-то стопку разместить не удастся, для оставшихся стопок сбой сохранится.</UFRecipes.FaultDisposeDropConfirm>
+  <UFRecipes.FaultDisposeDestroyLabel>Уничтожить изделия сбоя ({0})</UFRecipes.FaultDisposeDestroyLabel>
+  <UFRecipes.FaultDisposeDestroyDesc>Безвозвратно уничтожить все изолированные из-за сбоя изделия, затем сбросить сбой и оставить верстак приостановленным вручную. Неизвестно, были ли списаны материалы; вы можете потерять изделия, на которые материалы уже израсходованы.</UFRecipes.FaultDisposeDestroyDesc>
+  <UFRecipes.FaultDisposeDestroyConfirm>Безвозвратно уничтожить изолированные из-за сбоя изделия? Стопок: {0}, предметов: {1}.\n\nНеизвестно, были ли списаны материалы (часть или все они могли уже израсходоваться; уничтожение их не вернёт).\n\nЕсли удастся уничтожить все стопки, старая партия будет удалена, верстак останется приостановленным вручную, а сбой будет сброшен. Если какую-то стопку уничтожить не удастся, для оставшихся стопок сбой сохранится.</UFRecipes.FaultDisposeDestroyConfirm>
+  <UFRecipes.FaultDisposeClearLabel>Сбросить сбой</UFRecipes.FaultDisposeClearLabel>
+  <UFRecipes.FaultDisposeClearDesc>Сбросить сбой производства, когда буфер изолированных изделий пуст. Старая партия удаляется, материалы в верстаке сохраняются, а верстак остаётся приостановленным вручную.</UFRecipes.FaultDisposeClearDesc>
+  <UFRecipes.FaultDisposeClearConfirm>Сбросить сбой производства на этом верстаке?\n\nИзолированных изделий в буфере нет. Прогресс старой партии будет удалён, материалы в верстаке сохранятся, а сам он останется приостановленным, пока вы не возобновите работу вручную.</UFRecipes.FaultDisposeClearConfirm>
+  <UFRecipes.FaultDisposeDropSuccess>Изолированные изделия выложены (предметов: {0}), сбой сброшен. Верстак приостановлен вручную.</UFRecipes.FaultDisposeDropSuccess>
+  <UFRecipes.FaultDisposeDestroySuccess>Изолированные изделия уничтожены (предметов: {0}), сбой сброшен. Верстак приостановлен вручную.</UFRecipes.FaultDisposeDestroySuccess>
+  <UFRecipes.FaultDisposeClearedEmpty>Сбой производства сброшен. Верстак приостановлен вручную.</UFRecipes.FaultDisposeClearedEmpty>
+  <UFRecipes.FaultDisposeDropPartial>Не удалось выложить все изолированные изделия: в буфере осталось стопок — {0}. Сбой не сброшен; освободите место рядом и повторите попытку.</UFRecipes.FaultDisposeDropPartial>
+  <UFRecipes.FaultDisposeDestroyPartial>Не удалось уничтожить все изолированные изделия: в буфере осталось стопок — {0}. Сбой не сброшен; проверьте журнал ошибок.</UFRecipes.FaultDisposeDestroyPartial>
+  <UFRecipes.FaultDisposeBufferNotEmpty>Нельзя сбросить сбой: в буфере ещё есть изолированные изделия (стопок: {0}). Сначала выложите или уничтожьте их.</UFRecipes.FaultDisposeBufferNotEmpty>
+  <UFRecipes.EjectContentsLabel>Выгрузить материалы ({0})</UFRecipes.EjectContentsLabel>
+  <UFRecipes.EjectContentsDesc>Выложить на землю все материалы из верстака и приостановить его вручную. Изделия в буфере не затрагиваются. Текущая партия отменяется.</UFRecipes.EjectContentsDesc>
+  <UFRecipes.EjectContentsEmpty>В этом верстаке сейчас нет материалов.</UFRecipes.EjectContentsEmpty>
+  <UFRecipes.EjectContentsConfirmActive>Выгрузить материалы на землю? Стопок: {0}, предметов: {1}.\n\nТекущая партия будет отменена, а её прогресс потерян. Верстак останется приостановленным, пока вы не возобновите работу вручную.</UFRecipes.EjectContentsConfirmActive>
+  <UFRecipes.EjectContentsConfirmIdle>Выгрузить материалы на землю? Стопок: {0}, предметов: {1}.\n\nПрогресс работы не пострадает. Верстак останется приостановленным, пока вы не возобновите работу вручную.</UFRecipes.EjectContentsConfirmIdle>
+  <UFRecipes.EjectContentsSuccess>Материалы выгружены на землю (предметов: {0}). Верстак приостановлен вручную.</UFRecipes.EjectContentsSuccess>
+  <UFRecipes.EjectContentsPartial>Не удалось выгрузить все материалы: в верстаке осталось стопок — {0}. Верстак остаётся приостановленным вручную; освободите место рядом и повторите попытку.</UFRecipes.EjectContentsPartial>
+  <UFRecipes.UnsupportedAutonomousBillAdd>Нельзя добавить «{0}»: этот верстак не поддерживает автономные задания и задания для механоидов.</UFRecipes.UnsupportedAutonomousBillAdd>
+  <UFRecipes.UnsupportedAutonomousBillsSkipped>Пропущено неподдерживаемых автономных заданий и заданий для механоидов: {0}. Этот верстак не может их выполнить.</UFRecipes.UnsupportedAutonomousBillsSkipped>
+  <UFRecipes.UnsupportedAutonomousBillRuntime>Пропущено неподдерживаемое автономное задание «{0}»: этот верстак не выполняет автономные задания и задания для механоидов. Удалите его или используйте предназначенный для него верстак.</UFRecipes.UnsupportedAutonomousBillRuntime>
+  <UFRecipes.UnsupportedAutonomousBillRowTip>Не поддерживается этим верстаком (автономное задание или задание для механоидов). При производстве пропускается; удалите его или используйте предназначенный для него верстак.</UFRecipes.UnsupportedAutonomousBillRowTip>
+</LanguageData>

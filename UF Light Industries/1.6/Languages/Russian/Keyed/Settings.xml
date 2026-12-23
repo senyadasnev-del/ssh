@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFLIFB_SettingsCategory>UF Лёгкая промышленность</UFLIFB_SettingsCategory>
+  <UFLIFB_DisableStuffColorMask>Отключить окраску построек по материалу</UFLIFB_DisableStuffColorMask>
+  <UFLIFB_DisableStuffColorMaskDesc>Если включено, постройки с расширением StuffColorDisableExtension не будут менять цвет в зависимости от материала.</UFLIFB_DisableStuffColorMaskDesc>
+  
+  <Holographic.LabelNext>Сменить изображение</Holographic.LabelNext>
+  <Holographic.DescNext>Вручную переключить на следующее голографическое изображение.</Holographic.DescNext>
+  <Holographic.LabelAutoplay>Автосмена</Holographic.LabelAutoplay>
+  <Holographic.DescAutoplay>Включить или отключить автоматическую смену изображений.</Holographic.DescAutoplay>
+  <Holographic.DisableReasonNoPower>Недостаточно энергии для голографической проекции!</Holographic.DisableReasonNoPower>
+  <Holographic.DisableReasonChanging>Голографическая проекция переключается.</Holographic.DisableReasonChanging>
+  
+  <UFLIFB_IdeoReformatterStart>Начать переформатирование</UFLIFB_IdeoReformatterStart>
+  <UFLIFB_IdeoReformatterStartDesc>Подготовить постройку «{0}» к переформатированию человека. После постройки материалы не расходуются.\n\nДлительность: {1}</UFLIFB_IdeoReformatterStartDesc>
+  <UFLIFB_IdeoReformatterInsertDesc>Выберите поселенца, раба или пленника, чтобы поместить его в постройку «{0}».</UFLIFB_IdeoReformatterInsertDesc>
+  <UFLIFB_IdeoReformatterCancel>Отменить переформатирование</UFLIFB_IdeoReformatterCancel>
+  <UFLIFB_IdeoReformatterCancelDesc>Отменить текущее переформатирование и высвободить того, кто находится внутри.</UFLIFB_IdeoReformatterCancelDesc>
+  <UFLIFB_IdeoReformatterNotStarted>Переформатирование не запущено.</UFLIFB_IdeoReformatterNotStarted>
+  <UFLIFB_IdeoReformatterWaitingForPawn>Ожидание субъекта.</UFLIFB_IdeoReformatterWaitingForPawn>
+  <UFLIFB_IdeoReformatterNoPrimaryIdeo>У колонии нет основной идеолигии.</UFLIFB_IdeoReformatterNoPrimaryIdeo>
+  <UFLIFB_IdeoReformatterPawnHasNoIdeo>{PAWN_nameDef} не исповедует никакой идеолигии — переформатировать нечего.</UFLIFB_IdeoReformatterPawnHasNoIdeo>
+  <UFLIFB_IdeoReformatterNoPawns>Нет подходящих для переформатирования людей.</UFLIFB_IdeoReformatterNoPawns>
+  <UFLIFB_IdeoReformatterChooseStatusTitle>Переформатирование завершено</UFLIFB_IdeoReformatterChooseStatusTitle>
+  <UFLIFB_IdeoReformatterChooseStatusText>{PAWN_nameDef} теперь исповедует основную идеолигию колонии и больше не отличается непоколебимой верностью.\n\nВыберите итоговый статус.</UFLIFB_IdeoReformatterChooseStatusText>
+  <UFLIFB_IdeoReformatterStatusColonist>Поселенец</UFLIFB_IdeoReformatterStatusColonist>
+  <UFLIFB_IdeoReformatterStatusSlave>Раб</UFLIFB_IdeoReformatterStatusSlave>
+  <UFLIFB_IdeoReformatterStatusUnchanged>Без изменений</UFLIFB_IdeoReformatterStatusUnchanged>
+  <UFLIFB_IdeoReformatterOutcomeColonistMessage>{PAWN_nameDef} теперь поселенец.</UFLIFB_IdeoReformatterOutcomeColonistMessage>
+  <UFLIFB_IdeoReformatterOutcomeSlaveMessage>{PAWN_nameDef} теперь в рабстве.</UFLIFB_IdeoReformatterOutcomeSlaveMessage>
+  <UFLIFB_IdeoReformatterOutcomeUnchangedMessage>{PAWN_nameDef} сохраняет прежний статус.</UFLIFB_IdeoReformatterOutcomeUnchangedMessage>
+</LanguageData>
