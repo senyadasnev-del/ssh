@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_UFRecipes_WorkerProjectionImplant.label>изготовить голографический терминал управления UF</Make_UFRecipes_WorkerProjectionImplant.label>
+  <Make_UFRecipes_WorkerProjectionImplant.description>Изготовить голографический терминал управления UF.</Make_UFRecipes_WorkerProjectionImplant.description>
+  <Make_UFRecipes_WorkerProjectionImplant.jobString>изготавливает голографический терминал управления UF</Make_UFRecipes_WorkerProjectionImplant.jobString>
+
+  <Remove_UFRecipes_WorkerProjectionImplant.label>извлечь голографический терминал управления UF</Remove_UFRecipes_WorkerProjectionImplant.label>
+  <Remove_UFRecipes_WorkerProjectionImplant.description>Извлечь голографический терминал управления UF.</Remove_UFRecipes_WorkerProjectionImplant.description>
+  <Remove_UFRecipes_WorkerProjectionImplant.jobString>извлекает голографический терминал управления UF</Remove_UFRecipes_WorkerProjectionImplant.jobString>
+</LanguageData>

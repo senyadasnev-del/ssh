@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFLI_FLOOR.label>промышленный пол UF</UFLI_FLOOR.label>
+  <UFLI_FLOOR.description>Чистое, аккуратное высокотехнологичное покрытие, какое часто встречается на кораблях и промышленных объектах.</UFLI_FLOOR.description>
+
+  <UFLI_FLOORB.label>броневая палуба звездолёта UF (тёмная)</UFLI_FLOORB.label>
+  <UFLI_FLOORB.description>Одна из стандартных расцветок звездолётов UF.</UFLI_FLOORB.description>
+
+  <UFLI_FLOORC.label>броневая палуба звездолёта UF (светлая)</UFLI_FLOORC.label>
+  <UFLI_FLOORC.description>Одна из стандартных расцветок звездолётов UF.</UFLI_FLOORC.description>
+
+  <UFLI_FLOORD.label>сотовый пол UF</UFLI_FLOORD.label>
+  <UFLI_FLOORD.description>Загадочный чёрный пол с узором из сот, который используют в некоторых лабораториях.</UFLI_FLOORD.description>
+
+  <UFLI_FLOORE.label>пол из кубов UF</UFLI_FLOORE.label>
+  <UFLI_FLOORE.description>Загадочный чёрный пол из кубов, который используют на некоторых объектах.</UFLI_FLOORE.description>
+
+  <UFLI_FLOORS.label>пол из кубов UF II</UFLI_FLOORS.label>
+  <UFLI_FLOORS.description>Загадочный чёрный пол из кубов, который используют на некоторых объектах. Часто встречается в грузовых отсеках.</UFLI_FLOORS.description>
+
+  <UFLI_FLOORT.label>решётчатый пол UF (светлый)</UFLI_FLOORT.label>
+  <UFLI_FLOORT.description>Светлый решётчатый пол, пропускающий воздух и воду. Обычно используется там, где нужны сток и вентиляция.</UFLI_FLOORT.description>
+
+  <UFLI_FLOORU.label>решётчатый пол UF (тёмный)</UFLI_FLOORU.label>
+  <UFLI_FLOORU.description>Тёмный решётчатый пол, пропускающий воздух и воду. Обычно используется там, где нужны сток и вентиляция.</UFLI_FLOORU.description>
+
+  <UFLI_FLOORI.label>плитка с золотой каймой UF</UFLI_FLOORI.label>
+  <UFLI_FLOORI.description>Кайма всего лишь позолочена — даже не думайте соскрести её и продать.</UFLI_FLOORI.description>
+
+  <UFLI_FLOORJ.label>квадратная плитка UF (светлая)</UFLI_FLOORJ.label>
+  <UFLI_FLOORJ.description>Простая светлая плитка.</UFLI_FLOORJ.description>
+
+  <UFLI_FLOORP.label>квадратная плитка UF (тёмная)</UFLI_FLOORP.label>
+  <UFLI_FLOORP.description>Простая тёмная плитка.</UFLI_FLOORP.description>
+
+  <UFLI_FLOORM.label>мозаичная плитка UF</UFLI_FLOORM.label>
+  <UFLI_FLOORM.description>Отличный выбор для туалета и кухни. А чтобы дом стал раем для лентяев, плитка изготовлена по особой технологии и не пачкается.</UFLI_FLOORM.description>
+
+  <UFLI_FLOORH.label>деревянный пол UF</UFLI_FLOORH.label>
+  <UFLI_FLOORH.description>Первоклассный деревянный пол. По слухам, его делают из диковинного дерева, растущего в космосе. Плохо горит и почти не пачкается.</UFLI_FLOORH.description>
+
+  <UFLI_FLOORL.label>деревянный пол UF (тёмный)</UFLI_FLOORL.label>
+  <UFLI_FLOORL.description>Обычный деревянный пол, случайно залитый чёрными чернилами. На него просто наклеили ярлык «Чёрное алмазное дерево» и стали продавать дороже.</UFLI_FLOORL.description>
+
+  <UFLI_FLOORW.label>деревянный пол UF (сложный узор)</UFLI_FLOORW.label>
+  <UFLI_FLOORW.description>Первоклассный деревянный пол со сложным узором. По слухам, его делают из диковинного дерева, растущего в космосе. Плохо горит и почти не пачкается.</UFLI_FLOORW.description>
+
+  <UFLI_FLOORX.label>деревянный пол UF (сложный узор II)</UFLI_FLOORX.label>
+  <UFLI_FLOORX.description>Первоклассный деревянный пол со сложным узором. По слухам, его делают из диковинного дерева, растущего в космосе. Плохо горит и почти не пачкается.</UFLI_FLOORX.description>
+
+  <UFLI_FLOORY.label>деревянный пол UF (сложный узор III)</UFLI_FLOORY.label>
+  <UFLI_FLOORY.description>Первоклассный деревянный пол со сложным узором. По слухам, его делают из диковинного дерева, растущего в космосе. Плохо горит и почти не пачкается.</UFLI_FLOORY.description>
+
+  <UFLI_FLOORG.label>газон UF</UFLI_FLOORG.label>
+  <UFLI_FLOORG.description>Высокотехнологичный искусственный газон с очень высоким плодородием.</UFLI_FLOORG.description>
+
+  <UFLI_FLOORGII.label>газон UF (без посадок)</UFLI_FLOORGII.label>
+  <UFLI_FLOORGII.description>Высокотехнологичный искусственный газон. На нём нельзя ничего посадить, и растения на нём не растут.</UFLI_FLOORGII.description>
+
+  <UFLI_FLOORO.label>уличный деревянный настил UF</UFLI_FLOORO.label>
+  <UFLI_FLOORO.description>Деревянный настил для улицы, любимец рыболовов.</UFLI_FLOORO.description>
+
+  <UFLI_FLOORF.label>предупредительная разметка UF</UFLI_FLOORF.label>
+  <UFLI_FLOORF.description>Впереди запретная зона.</UFLI_FLOORF.description>
+
+  <UFLI_FLOORN.label>плитка под колотый камень UF</UFLI_FLOORN.label>
+  <UFLI_FLOORN.description>Мощение из искусственного камня неправильной формы. Подходит для парковых дорожек.</UFLI_FLOORN.description>
+
+  <UFLI_FLOORQ.label>плитка «рыбья чешуя» UF</UFLI_FLOORQ.label>
+  <UFLI_FLOORQ.description>Мощение из мелкой плитки, уложенной чешуёй. Подходит для парков в стиле ретро.</UFLI_FLOORQ.description>
+
+  <UFLI_FLOORK.label>уличная плитка UF</UFLI_FLOORK.label>
+  <UFLI_FLOORK.description>Плитка для улицы, которую часто можно увидеть на площадях и в изящных садиках.</UFLI_FLOORK.description>
+
+  <UFLI_FLOORR.label>уличная шестиугольная плитка UF</UFLI_FLOORR.label>
+  <UFLI_FLOORR.description>Шестиугольная плитка для улицы, которую часто можно увидеть на площадях и в изящных садиках.</UFLI_FLOORR.description>
+
+  <UFLI_FLOORV.label>дорожное покрытие UF</UFLI_FLOORV.label>
+  <UFLI_FLOORV.description>Хочешь разбогатеть — сначала построй дорогу.</UFLI_FLOORV.description>
+
+  <UFLI_Sand.label>искусственный песок UF</UFLI_Sand.label>
+  <UFLI_Sand.description>Искусственный песок. По сравнению с природным — на редкость чистый и опрятный.</UFLI_Sand.description>
+
+  <UFLI_WaterShallow.label>искусственное мелководье UF</UFLI_WaterShallow.label>
+  <UFLI_WaterShallow.description>Искусственный водоём. Не требует ресурсов, но строится дольше.</UFLI_WaterShallow.description>
+
+  <UFLI_HotSpring.label>искусственный горячий источник UF</UFLI_HotSpring.label>
+  <UFLI_HotSpring.description>Искусственный горячий источник. Не требует ресурсов, но строится дольше.</UFLI_HotSpring.description>
+
+  <UFLI_HeavyBridge.label>тяжёлый мост UF</UFLI_HeavyBridge.label>
+  <UFLI_HeavyBridge.description>Сверхпрочный мост, который можно проложить по воде, болоту и другой подобной местности. Выдерживает тяжёлые постройки, невосприимчив к взрывам и никогда не ломается.</UFLI_HeavyBridge.description>
+</LanguageData>

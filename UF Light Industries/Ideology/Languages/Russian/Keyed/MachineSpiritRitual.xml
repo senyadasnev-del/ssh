@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFRecipes.RitualResult>Устранено сбоев: {0}. Вдохновлено принтеров: {1}.</UFRecipes.RitualResult>
+  <UFRecipes.RitualAltarRoomTooSmall>{ALTAR}: для ритуала нужна комната размером не менее 5x5 клеток.</UFRecipes.RitualAltarRoomTooSmall>
+</LanguageData>

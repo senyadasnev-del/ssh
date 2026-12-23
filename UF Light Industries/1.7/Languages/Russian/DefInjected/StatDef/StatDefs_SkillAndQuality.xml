@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFRecipes_QualityOffset.label>смещение качества</UFRecipes_QualityOffset.label>
+  <UFRecipes_QualityOffset.description>Смещение качества предметов, изготовленных на голопринтере UF.</UFRecipes_QualityOffset.description>
+
+  <UFRecipes_SkillLevel.label>фиксированный уровень навыка</UFRecipes_SkillLevel.label>
+  <UFRecipes_SkillLevel.description>Уровень навыка голопринтера UF, влияющий на качество изделий.</UFRecipes_SkillLevel.description>
+</LanguageData>

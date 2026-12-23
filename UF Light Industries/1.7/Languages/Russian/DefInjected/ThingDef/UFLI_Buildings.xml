@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFLI_Bed.label>кровать UF</UFLI_Bed.label>
+  <UFLI_Bed.description>Невероятно удобная умная кровать с полностью адаптивной системой настройки. Жёсткость матраса можно подобрать под себя, а подъёмный механизм позволяет с комфортом смотреть телевизор лёжа. Умное одеяло само регулирует температуру по ощущениям тела. А главное, в комплект входят высокотехнологичные вспомогательные устройства (маска для сна и беруши), чтобы никто вам не мешал. С момента выхода этой кровати в продажу число людей, не желающих вставать, выросло на 200%.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Защита сна: окружающие не могут потревожить спящего&lt;/i&gt;&lt;/color&gt;\n&lt;color=#FFAA00&gt;&lt;i&gt;Терморегуляция: во сне поддерживается оптимальная температура, не давая перегреться или замёрзнуть&lt;/i&gt;&lt;/color&gt;</UFLI_Bed.description>
+
+  <UFLI_DoubleBed.label>двуспальная кровать UF</UFLI_DoubleBed.label>
+  <UFLI_DoubleBed.description>Невероятно удобная умная кровать с полностью адаптивной системой настройки. Жёсткость матраса можно подобрать под себя, а подъёмный механизм позволяет с комфортом смотреть телевизор лёжа. Умное одеяло само регулирует температуру по ощущениям тела. А главное, в комплект входят высокотехнологичные вспомогательные устройства (маска для сна и беруши), чтобы никто вам не мешал. С момента выхода этой кровати в продажу число людей, не желающих вставать, выросло на 200%.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Защита сна: окружающие не могут потревожить спящего&lt;/i&gt;&lt;/color&gt;\n&lt;color=#FFAA00&gt;&lt;i&gt;Терморегуляция: во сне поддерживается оптимальная температура, не давая перегреться или замёрзнуть&lt;/i&gt;&lt;/color&gt;\n&lt;color=#FFAA00&gt;&lt;i&gt;На двуспальных кроватях отдых эффективнее и комфортнее, чем на односпальных&lt;/i&gt;&lt;/color&gt;</UFLI_DoubleBed.description>
+
+  <UFLI_TripleBed.label>трёхспальная кровать UF</UFLI_TripleBed.label>
+  <UFLI_TripleBed.description>И зачем вам, ребята, трёхспальная кровать?\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Защита сна: окружающие не могут потревожить спящего&lt;/i&gt;&lt;/color&gt;\n&lt;color=#FFAA00&gt;&lt;i&gt;Терморегуляция: во сне поддерживается оптимальная температура, не давая перегреться или замёрзнуть&lt;/i&gt;&lt;/color&gt;\n&lt;color=#FFAA00&gt;&lt;i&gt;На двуспальных кроватях отдых эффективнее и комфортнее, чем на односпальных&lt;/i&gt;&lt;/color&gt;</UFLI_TripleBed.description>
+
+  <UFLI_4PBed.label>четырёхместная кровать UF</UFLI_4PBed.label>
+  <UFLI_4PBed.description>Ересь!\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Защита сна: окружающие не могут потревожить спящего&lt;/i&gt;&lt;/color&gt;\n&lt;color=#FFAA00&gt;&lt;i&gt;Терморегуляция: во сне поддерживается оптимальная температура, не давая перегреться или замёрзнуть&lt;/i&gt;&lt;/color&gt;\n&lt;color=#FFAA00&gt;&lt;i&gt;На двуспальных кроватях отдых эффективнее и комфортнее, чем на односпальных&lt;/i&gt;&lt;/color&gt;</UFLI_4PBed.description>
+
+  <UF_Petbed.label>лежанка для животных UF</UF_Petbed.label>
+  <UF_Petbed.description>Мягкая лежанка, на которой спят животные. Подходит любому животному.</UF_Petbed.description>
+
+  <UFLI_Crib.label>детская кроватка UF</UFLI_Crib.label>
+  <UFLI_Crib.description>Производитель этой детской кроватки — та же компания, что выпускает лежанки для животных.</UFLI_Crib.description>
+
+  <UFLI_CabinetA.label>служебный шкафчик UF</UFLI_CabinetA.label>
+  <UFLI_CabinetA.description>Стандартный шкаф для одежды сотрудников корпораций и членов экипажа. Здесь можно хранить и личные вещи, хотя начальство знает коды от всех замков.</UFLI_CabinetA.description>
+
+  <UFLI_CabinetB.label>гардероб UF</UFLI_CabinetB.label>
+  <UFLI_CabinetB.description>Сочетание высокого и низкого шкафов. В высоком много места для одежды на вешалках, и он как раз достаточно просторен, чтобы спрятать внутри человека.</UFLI_CabinetB.description>
+
+  <UFLI_CabinetC.label>высокий шкаф UF</UFLI_CabinetC.label>
+  <UFLI_CabinetC.description>Вариант гардероба с дополнительной витриной, заставленной книгами для солидности и дешёвыми поделками.</UFLI_CabinetC.description>
+
+  <UFLI_CabinetD.label>низкий шкаф UF</UFLI_CabinetD.label>
+  <UFLI_CabinetD.description>Низкий шкаф высотой по пояс, на котором удобно выставлять разные вещицы. Впрочем, в спальне он, скорее всего, превратится в место для кучи одежды.</UFLI_CabinetD.description>
+
+  <UFLI_CabinetE.label>одинарный шкаф UF</UFLI_CabinetE.label>
+  <UFLI_CabinetE.description>Одинарный шкаф для небольшой комнаты.</UFLI_CabinetE.description>
+
+  <UFLI_CabinetF.label>декоративный книжный шкаф UF</UFLI_CabinetF.label>
+  <UFLI_CabinetF.description>Заставлен непонятными книгами, которые стоят тут для солидности. Впрочем, среди них попадаются сборники готовых ответов, и если не лениться искать, это поможет исследованиям.\n\nМожет заменять ширму для знати из DLC Royalty.</UFLI_CabinetF.description>
+
+  <UFLI_Endtable.label>прикроватная тумбочка UF</UFLI_Endtable.label>
+  <UFLI_Endtable.description>Края тумбочки усилены, что сделало её не только прочнее, но и смертоноснее для мизинцев на ногах.</UFLI_Endtable.description>
+
+  <UFLI_Bookshelf_AS.label>книжный шкаф UF</UFLI_Bookshelf_AS.label>
+  <UFLI_Bookshelf_AS.description>Настоящий книжный шкаф. В отличие от своего собрата, занятого самообманом, его нужно заполнять настоящими книгами.\n\nВместимость: 15</UFLI_Bookshelf_AS.description>
+
+  <UFLI_Brainwasher.label>кресло для промывки мозгов UF</UFLI_Brainwasher.label>
+  <UFLI_Brainwasher.description>Когда-то одна из стран Пакта применяла эту машину, чтобы промывать мозги инакомыслящим и перевербовывать пленных. Позднее её признали негуманной и запретили.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Обращает подопытного в основную идеолигию игрока&lt;/i&gt;&lt;/color&gt;\n&lt;color=#FFAA00&gt;&lt;i&gt;Лишает непоколебимой верности и позволяет выбрать статус после завершения&lt;/i&gt;&lt;/color&gt;</UFLI_Brainwasher.description>
+
+  <UFLI_Big_Window.label>панорамное окно UF</UFLI_Big_Window.label>
+  <UFLI_Big_Window.description>Большое окно до самого пола. Занавески не нужны: освещение регулируется прозрачностью стекла, вплоть до односторонней видимости.</UFLI_Big_Window.description>
+
+  <UFLI_Window.label>окно UF</UFLI_Window.label>
+  <UFLI_Window.description>Окно, встроенное в стену. Служит только украшением.</UFLI_Window.description>
+
+  <UFLI_TempControler.label>терминал климат-контроля UF</UFLI_TempControler.label>
+  <UFLI_TempControler.description>Эта система климат-контроля напрямую подключена к гиперпространственной сети, но имеет доступ лишь к тепловому движению в пределах своей комнаты. Позволяет свободно регулировать температуру в помещении.</UFLI_TempControler.description>
+
+  <UFLI_groundlight.label>напольный светильник UF</UFLI_groundlight.label>
+  <UFLI_groundlight.description>Светильник, встраиваемый в пол.</UFLI_groundlight.description>
+
+  <UFLI_groundlight_line.label>световая линия UF</UFLI_groundlight_line.label>
+  <UFLI_groundlight_line.description>Световая линия на полу. Её можно проложить вдоль стены или обвести ею нужную область.</UFLI_groundlight_line.description>
+
+  <UFLI_Walllamp.label>настенная лампа UF</UFLI_Walllamp.label>
+  <UFLI_Walllamp.description>В эту лампу встроена батарея, а вовсе не заточён дух света.</UFLI_Walllamp.description>
+
+  <UFLI_SUNLIGHT.label>подвесная солнечная лампа UF</UFLI_SUNLIGHT.label>
+  <UFLI_SUNLIGHT.description>Сверхъяркая подвесная лампа, света которой хватает для выращивания растений. В продаже есть и обычная версия.</UFLI_SUNLIGHT.description>
+  <UFLI_SUNLIGHT.comps.CompSchedule.offMessage>Отключена во время сна растений</UFLI_SUNLIGHT.comps.CompSchedule.offMessage>
+
+  <UFLI_PendantLIGHT.label>подвесная лампа UF</UFLI_PendantLIGHT.label>
+  <UFLI_PendantLIGHT.description>Подвесная лампа, которая не занимает места на полу. Её можно повесить где угодно.</UFLI_PendantLIGHT.description>
+
+  <UFLI_Gardenlight.label>садовый фонарь UF</UFLI_Gardenlight.label>
+  <UFLI_Gardenlight.description>Небольшой садовый фонарь, создающий уютную атмосферу.</UFLI_Gardenlight.description>
+
+  <UFLI_Floorlight.label>торшер UF</UFLI_Floorlight.label>
+  <UFLI_Floorlight.description>Небольшой торшер, создающий уютную атмосферу.</UFLI_Floorlight.description>
+
+  <UFLI_StreetlightA.label>уличный фонарь UF</UFLI_StreetlightA.label>
+  <UFLI_StreetlightA.description>Уличный фонарь с очень большим радиусом освещения.</UFLI_StreetlightA.description>
+
+  <UFLI_StreetlightB.label>уличный фонарь UF (реклама)</UFLI_StreetlightB.label>
+  <UFLI_StreetlightB.description>Уличный фонарь с рекламными щитами.</UFLI_StreetlightB.description>
+
+  <UFLI_StreetlightC.label>уличный фонарь UF (односторонний)</UFLI_StreetlightC.label>
+  <UFLI_StreetlightC.description>Уличный фонарь, который светит в одну сторону.</UFLI_StreetlightC.description>
+
+  <UFLI_treelight.label>дерево-фонарь UF</UFLI_treelight.label>
+  <UFLI_treelight.description>Биотехнологии заставили растение светиться: оно и украшает улицу, и служит фонарём.</UFLI_treelight.description>
+
+  <UFLI_treelight_yellow.label>дерево-фонарь UF (жёлтое)</UFLI_treelight_yellow.label>
+  <UFLI_treelight_yellow.description>Биотехнологии заставили растение светиться: оно и украшает улицу, и служит фонарём.</UFLI_treelight_yellow.description>
+
+  <UFLI_treelight_sakura.label>дерево-фонарь UF (сакура)</UFLI_treelight_sakura.label>
+  <UFLI_treelight_sakura.description>Биотехнологии заставили растение светиться: оно и украшает улицу, и служит фонарём.</UFLI_treelight_sakura.description>
+
+  <UFLI_treelight_shrub.label>куст-фонарь UF</UFLI_treelight_shrub.label>
+  <UFLI_treelight_shrub.description>Биотехнологии заставили этот кустарник светиться: он и украшает улицу, и освещает её. Радиус освещения чуть меньше, чем у деревьев.</UFLI_treelight_shrub.description>
+
+  <UFLI_treelight_big.label>гигантское дерево-фонарь UF</UFLI_treelight_big.label>
+  <UFLI_treelight_big.description>Говорите, у соседней империи дерево выше нашего? Что ж, теперь гонки вооружений не избежать.</UFLI_treelight_big.description>
+
+  <UFLI_Column.label>колонна-светильник UF</UFLI_Column.label>
+  <UFLI_Column.description>Колонна со встроенной лампой. Может поддерживать крышу.</UFLI_Column.description>
+
+  <UFLI_Column_sun.label>колонна с солнечной лампой UF</UFLI_Column_sun.label>
+  <UFLI_Column_sun.description>Колонна со встроенной солнечной лампой. Может поддерживать крышу и давать свет растениям.</UFLI_Column_sun.description>
+  <UFLI_Column_sun.comps.CompSchedule.offMessage>Отключена во время сна растений</UFLI_Column_sun.comps.CompSchedule.offMessage>
+
+  <UFLI_Column_Invisible.label>невидимая колонна UF</UFLI_Column_Invisible.label>
+  <UFLI_Column_Invisible.description>Удерживает крышу силовым полем. Не бойтесь, лоб об неё вы не расшибёте.</UFLI_Column_Invisible.description>
+
+  <UFLI_1X1_Table.label>стол UF 1x1</UFLI_1X1_Table.label>
+  <UFLI_1X1_Table.description>Самый маленький стол, какие часто встречаются в закусочных. На нём как раз помещаются «комплексный обед на одного» и сопутствующее ему лёгкое чувство одиночества.</UFLI_1X1_Table.description>
+
+  <UFLI_1X2_Table.label>стол UF 1x2</UFLI_1X2_Table.label>
+  <UFLI_1X2_Table.description>Компактный и прочный стол. Хорош как личное рабочее место, ведь попытка разделить его с кем-то неизбежно закончится битвой на локтях.</UFLI_1X2_Table.description>
+
+  <UFLI_2X2_Table.label>стол UF 2x2</UFLI_2X2_Table.label>
+  <UFLI_2X2_Table.description>Стандартный квадратный стол на четверых, за которым можно вместе работать и обедать. Классическая конструкция отвечает самым разным социальным потребностям: «мирно разделить трапезу», «устроить мозговой штурм» и «тайком пинать друг друга под столом».</UFLI_2X2_Table.description>
+
+  <UFLI_2X4_Table.label>стол UF 2x4</UFLI_2X4_Table.label>
+  <UFLI_2X4_Table.description>Большой удлинённый стол, незаменимый для корпоративов. Угадайте, кого не пригласили.</UFLI_2X4_Table.description>
+
+  <UFLI_Linked_Table.label>составной стол UF</UFLI_Linked_Table.label>
+  <UFLI_Linked_Table.description>Столы, которые можно соединять друг с другом.</UFLI_Linked_Table.description>
+
+  <UFLI_SchoolDesk.label>парта UF</UFLI_SchoolDesk.label>
+  <UFLI_SchoolDesk.description>Парта, за которой взрослые могут учить детей.</UFLI_SchoolDesk.description>
+  <UFLI_SchoolDesk.comps.CompStatEntrySchoolDesk.statLabel>Множитель качества обучения</UFLI_SchoolDesk.comps.CompStatEntrySchoolDesk.statLabel>
+  <UFLI_SchoolDesk.comps.CompStatEntrySchoolDesk.reportText>Насколько быстро дети обучаются на уроках при использовании этой парты.</UFLI_SchoolDesk.comps.CompStatEntrySchoolDesk.reportText>
+  <UFLI_SchoolDesk.comps.CompInspectStringSchooldesk.inspectString>Множитель качества обучения</UFLI_SchoolDesk.comps.CompInspectStringSchooldesk.inspectString>
+
+  <UFLI_TinyChair.label>табурет UF</UFLI_TinyChair.label>
+  <UFLI_TinyChair.description>Табурет для маленьких квартир с удобным мягким сиденьем. Под сиденьем есть место для хранения, но очевидно, что всё положенное туда будет забыто навсегда.</UFLI_TinyChair.description>
+
+  <UFLI_Chair.label>кресло UF</UFLI_Chair.label>
+  <UFLI_Chair.description>Это футуристичное кресло создано для тех, кто подолгу сидит. Оно автоматически подстраивается под естественный изгиб поясницы.</UFLI_Chair.description>
+
+  <UFLI_Couch.label>мягкое кресло UF</UFLI_Couch.label>
+  <UFLI_Couch.description>Удобное мягкое кресло на одного с подогревом сиденья и регулируемой спинкой. С устройством погружения в сны можно в одиночку испытать острые ощущения в виртуальной реальности.</UFLI_Couch.description>
+
+  <UFLI_CouchDouble.label>двухместный диван UF</UFLI_CouchDouble.label>
+  <UFLI_CouchDouble.description>Удобный двухместный диван с подогревом сидений и регулируемой спинкой. Идеален, чтобы смотреть телевизор или играть со своей второй половинкой — если, конечно, он у вас есть (я про телевизор).</UFLI_CouchDouble.description>
+
+  <UFLI_OutdoorDouble.label>двухместная скамейка UF</UFLI_OutdoorDouble.label>
+  <UFLI_OutdoorDouble.description>Уличная скамейка, какие часто встречаются в парках.</UFLI_OutdoorDouble.description>
+
+  <UFLI_Beach_lounger.label>шезлонг UF</UFLI_Beach_lounger.label>
+  <UFLI_Beach_lounger.description>Удобный пляжный шезлонг. Не забудьте про зонт, а то засохнете на солнце.</UFLI_Beach_lounger.description>
+
+  <UFLI_Sunshader.label>пляжный зонт UF</UFLI_Sunshader.label>
+  <UFLI_Sunshader.description>Зонт от солнца для пляжа или уличной торговли.</UFLI_Sunshader.description>
+
+  <UFLI_Shelf.label>стеллаж UF</UFLI_Shelf.label>
+  <UFLI_Shelf.description>Стеллаж, добавленный для количества. Вряд ли его кто-то и правда станет строить.</UFLI_Shelf.description>
+
+  <UFLI_Bookcase.label>книжная полка UF</UFLI_Bookcase.label>
+  <UFLI_Bookcase.description>Говорят, книги — ступени к прогрессу. Держите парочку под рукой, чтобы было что подложить, когда понадобится стать повыше.</UFLI_Bookcase.description>
+
+  <UFLI_Vent.label>вентиляция UF</UFLI_Vent.label>
+  <UFLI_Vent.description>Вентиляция для обмена воздухом между двумя комнатами. Несколько решёток вдоль стены ускоряют теплообмен. Эта модель не заменяет стену, а крепится прямо на неё.</UFLI_Vent.description>
+
+  <UFLI_Battery.label>бронированный аккумулятор UF</UFLI_Battery.label>
+  <UFLI_Battery.description>Запасает излишки энергии и отдаёт их, когда её не хватает. Защищён улучшенной бронёй, а водонепроницаемая крышка сверху не даёт ему замкнуть под дождём.</UFLI_Battery.description>
+
+  <UFLI_Container_1X2_AS.label>складской стеллаж UF (1x2)</UFLI_Container_1X2_AS.label>
+  <UFLI_Container_1X2_AS.description>Ящики надёжно закреплены на стеллаже — очень практично. Что до размера 2x3, то, по слухам, дизайнер объявил забастовку.\n&lt;color=#FFAA00&gt;&lt;i&gt;Хранение более 25 стопок на одной клетке может снизить производительность игры&lt;/i&gt;&lt;/color&gt;\n\nВместимость: 50</UFLI_Container_1X2_AS.description>
+
+  <UFLI_Container_2X2_AS.label>складской стеллаж UF (2x2)</UFLI_Container_2X2_AS.label>
+  <UFLI_Container_2X2_AS.description>Ящики надёжно закреплены на стеллаже — очень практично. Что до размера 2x3, то, по слухам, дизайнер объявил забастовку.\n&lt;color=#FFAA00&gt;&lt;i&gt;Хранение более 25 стопок на одной клетке может снизить производительность игры&lt;/i&gt;&lt;/color&gt;\n\nВместимость: 100</UFLI_Container_2X2_AS.description>
+
+  <UFLI_Container_4X8_AS.label>грузовой контейнер UF (4x8)</UFLI_Container_4X8_AS.label>
+  <UFLI_Container_4X8_AS.description>Огромный контейнер, в который поместится целая гора припасов. Вещи внутри не портятся под открытым небом.\n&lt;color=#FFAA00&gt;&lt;i&gt;Хранение более 25 стопок на одной клетке может снизить производительность игры&lt;/i&gt;&lt;/color&gt;\n\nВместимость: 800</UFLI_Container_4X8_AS.description>
+
+  <UFLI_ground_line.label>разделительная линия UF</UFLI_ground_line.label>
+  <UFLI_ground_line.description>Декоративная линия для перехода между разными покрытиями: например, между дорогой и тротуаром или между водой бассейна и бортиком.</UFLI_ground_line.description>
+
+  <UFLI_ground_line_corner.label>разделительная линия UF (угол)</UFLI_ground_line_corner.label>
+  <UFLI_ground_line_corner.description>Декоративная линия для перехода между разными покрытиями: например, между дорогой и тротуаром или между водой бассейна и бортиком.</UFLI_ground_line_corner.description>
+
+  <UFLI_Decoration_Flower.label>декор: растение</UFLI_Decoration_Flower.label>
+  <UFLI_Decoration_Flower.description>Искусственное растение в горшке. Можно поставить на любую поверхность.</UFLI_Decoration_Flower.description>
+
+  <UFLI_Decoration_Model.label>декор: модели</UFLI_Decoration_Model.label>
+  <UFLI_Decoration_Model.description>Модели летательных аппаратов и древних кораблей.</UFLI_Decoration_Model.description>
+
+  <UFLI_Decoration_Model_II.label>декор: модели II</UFLI_Decoration_Model_II.label>
+  <UFLI_Decoration_Model_II.description>Модели техники.</UFLI_Decoration_Model_II.description>
+
+  <UFLI_Decoration_Model_III.label>декор: модели III</UFLI_Decoration_Model_III.label>
+  <UFLI_Decoration_Model_III.description>Ещё немного моделей техники.</UFLI_Decoration_Model_III.description>
+
+  <UFLI_Decoration_Goldencube.label>декор: золотой куб</UFLI_Decoration_Goldencube.label>
+  <UFLI_Decoration_Goldencube.description>О-о-о-о-о-о... Он само совершенство, правда?</UFLI_Decoration_Goldencube.description>
+
+  <UFLI_Decoration_device.label>декор: электроника</UFLI_Decoration_device.label>
+  <UFLI_Decoration_device.description>Устаревшие модели, на них даже воры не позарятся.</UFLI_Decoration_device.description>
+
+  <UFLI_Decoration_Holographic.label>декор: голоэкран</UFLI_Decoration_Holographic.label>
+  <UFLI_Decoration_Holographic.description>Небольшой настольный голографический экран. Сойдёт за часы, а за едой на нём можно смотреть сериалы.</UFLI_Decoration_Holographic.description>
+
+  <UFLI_Decoration_tablelamp.label>декор: настольная лампа</UFLI_Decoration_tablelamp.label>
+  <UFLI_Decoration_tablelamp.description>Настольная лампа, освещающая небольшое пространство.</UFLI_Decoration_tablelamp.description>
+
+  <UFLI_Decoration_Spaceking.label>декор: Космический Король</UFLI_Decoration_Spaceking.label>
+  <UFLI_Decoration_Spaceking.description>ХВАЛА КОСМИЧЕСКОМУ КОРОЛЮ!!!</UFLI_Decoration_Spaceking.description>
+
+  <UFLI_Decoration_Waterequipment.label>декор: водные игрушки</UFLI_Decoration_Waterequipment.label>
+  <UFLI_Decoration_Waterequipment.description>Веселитесь!</UFLI_Decoration_Waterequipment.description>
+
+  <UFLI_Decoration_Soap.label>декор: мыло</UFLI_Decoration_Soap.label>
+  <UFLI_Decoration_Soap.description>Мыло! Только не поднимайте его!</UFLI_Decoration_Soap.description>
+
+  <UFLI_SurveillanceCamera.label>декор: камера наблюдения</UFLI_SurveillanceCamera.label>
+  <UFLI_SurveillanceCamera.description>Современная камера наблюдения. Бесплатно хранит последние 7 наносекунд записи; чтобы хранить больше, оформите подписку на облако.</UFLI_SurveillanceCamera.description>
+
+  <UFLI_Decoration_Other.label>декор: прочее</UFLI_Decoration_Other.label>
+  <UFLI_Decoration_Other.description>Просто всякий хлам.</UFLI_Decoration_Other.description>
+
+  <UFLI_Decoration_microwave.label>декор: микроволновка</UFLI_Decoration_microwave.label>
+  <UFLI_Decoration_microwave.description>Ненастоящая микроволновка.</UFLI_Decoration_microwave.description>
+
+  <UFLI_Decoration_rickcooker.label>декор: рисоварка</UFLI_Decoration_rickcooker.label>
+  <UFLI_Decoration_rickcooker.description>Рисоварка. Пожалуйста, не варите в ней эликсир бессмертия.</UFLI_Decoration_rickcooker.description>
+
+  <UFLI_Decoration_juicer.label>декор: соковыжималка</UFLI_Decoration_juicer.label>
+  <UFLI_Decoration_juicer.description>Соковыжималка весьма высокотехнологичного вида — правда, почему-то кажется знакомой.</UFLI_Decoration_juicer.description>
+
+  <UFLI_Decoration_pot.label>декор: кастрюли</UFLI_Decoration_pot.label>
+  <UFLI_Decoration_pot.description>Несколько кастрюль для готовки.</UFLI_Decoration_pot.description>
+
+  <UFLI_Decoration_knife.label>декор: кухонные ножи</UFLI_Decoration_knife.label>
+  <UFLI_Decoration_knife.description>Мономолекулярные кухонные ножи. Впрочем, эта функция доступна только по подписке.</UFLI_Decoration_knife.description>
+
+  <UFLI_Decoration_Tablefood.label>декор: еда</UFLI_Decoration_Tablefood.label>
+  <UFLI_Decoration_Tablefood.description>Всё это муляжи для красоты — настоящая еда давно испортилась.</UFLI_Decoration_Tablefood.description>
+
+  <UFLI_Decoration_Tablefood_II.label>декор: еда II</UFLI_Decoration_Tablefood_II.label>
+  <UFLI_Decoration_Tablefood_II.description>Всё это муляжи для красоты — настоящая еда давно испортилась.</UFLI_Decoration_Tablefood_II.description>
+
+  <UFLI_Decoration_Tableware.label>декор: посуда</UFLI_Decoration_Tableware.label>
+  <UFLI_Decoration_Tableware.description>Даже на краю Галактики надо соблюдать приличия, не так ли?</UFLI_Decoration_Tableware.description>
+
+  <UFLI_Decoration_Big_Flower.label>декор: напольная ваза</UFLI_Decoration_Big_Flower.label>
+  <UFLI_Decoration_Big_Flower.description>Напольная ваза с растением.</UFLI_Decoration_Big_Flower.description>
+
+  <UFLI_Decoration_Big_Waterdispenser.label>декор: кулер для воды</UFLI_Decoration_Big_Waterdispenser.label>
+  <UFLI_Decoration_Big_Waterdispenser.description>Высокотехнологичный кулер, который якобы пополняется сам, собирая влагу из воздуха. На деле за неделю не набирается и стакана, так что бак сбоку приходится менять вручную, а подходит только фирменный, который продаётся отдельно.</UFLI_Decoration_Big_Waterdispenser.description>
+
+  <UFLI_Decoration_Big_Fishtank.label>декор: аквариум</UFLI_Decoration_Big_Fishtank.label>
+  <UFLI_Decoration_Big_Fishtank.description>Как известно, секрет успешного разведения рыбок — почаще менять рыбок. Этот аквариум со встроенными бионическими рыбками решает главную проблему аквариумистов.</UFLI_Decoration_Big_Fishtank.description>
+
+  <UFLI_Decoration_Big_garbagecan.label>декор: мусорное ведро</UFLI_Decoration_Big_garbagecan.label>
+  <UFLI_Decoration_Big_garbagecan.description>В этом мусорном ведре применены передовые технологии вроде сжигания отходов и барьера от запахов. Главная проблема в том, что людям лень бросать в него мусор.</UFLI_Decoration_Big_garbagecan.description>
+
+  <UFLI_Decoration_Big_Weightplaterack.label>декор: стойка для блинов</UFLI_Decoration_Big_Weightplaterack.label>
+  <UFLI_Decoration_Big_Weightplaterack.description>Стойка с блинами для штанги разного веса.</UFLI_Decoration_Big_Weightplaterack.description>
+
+  <UFLI_Decoration_Big_Holographic.label>декор: большой голоэкран</UFLI_Decoration_Big_Holographic.label>
+  <UFLI_Decoration_Big_Holographic.description>Большой голографический экран, какие встречаются в командных центрах, на мостиках кораблей и даже в придорожной рекламе. Здесь он показывает данные, никак не связанные с делами колонии, зато выглядит очень высокотехнологично.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Можно подключить к парте UF и использовать как классную доску&lt;/i&gt;&lt;/color&gt;</UFLI_Decoration_Big_Holographic.description>
+
+  <UFLI_Decoration_Big_models.label>декор: модель корабля UF</UFLI_Decoration_Big_models.label>
+  <UFLI_Decoration_Big_models.description>Модель корабля Объединённого флота.</UFLI_Decoration_Big_models.description>
+
+  <UFLI_Decoration_Big_ecotank.label>декор: палюдариум UF</UFLI_Decoration_Big_ecotank.label>
+  <UFLI_Decoration_Big_ecotank.description>Большой палюдариум с замкнутой экосистемой. Сверху его накрывает силовой щит с регулируемой светопроницаемостью: он не мешает наблюдать, имитирует солнечный свет, поддерживает температуру и не даёт рыбам выпрыгнуть, а животным — сбежать.</UFLI_Decoration_Big_ecotank.description>
+
+  <UFLI_Decoration_Big_garbagebin.label>декор: мусорный бак UF</UFLI_Decoration_Big_garbagebin.label>
+  <UFLI_Decoration_Big_garbagebin.description>Большой уличный бак, вмещающий огромное количество мусора. Системы подавления бактерий и запахов следят за гигиеной. Беда в том, что у туземцев окраинных миров вообще нет привычки выбрасывать мусор.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;В реальности это роскошный особняк для мышей — к счастью, в игре это не так.&lt;/i&gt;&lt;/color&gt;</UFLI_Decoration_Big_garbagebin.description>
+
+  <UFLI_ATfountain.label>фонтан «АТ-поле» UF</UFLI_ATfountain.label>
+  <UFLI_ATfountain.description>Никому не известный дизайнер по имени Вань Цин наделал шуму, переделав списанный генератор АТ-поля в фонтан. Дело было не в выдающемся дизайне и не в революционной идее: он просто забыл слить охлаждающую жидкость, прежде чем пустить воду, и та стала светиться.</UFLI_ATfountain.description>
+
+  <UFLI_AGravefountain.label>фонтан «Гравидвигатель» UF</UFLI_AGravefountain.label>
+  <UFLI_AGravefountain.description>Фонтан из полностью вышедшего из строя антигравитационного ядра. Воплощает дух бережного отношения к природе, который всё так же ярко сияет и в сияющих мирах.</UFLI_AGravefountain.description>
+
+  <UFLI_MEKiiro.label>скульптура «Битва героинь»</UFLI_MEKiiro.label>
+  <UFLI_MEKiiro.description>Эта реалистичная скульптура изображает тренировочный поединок легендарной героини Ули и юной героини-стажёрки Селианы на арене звездолёта «Звёздный Шрам». Две героини-киро пустили в ход всё своё мастерство, и милира, снимавшая этот бой, в финальных титрах дала ему самую высокую оценку.\n\nВо время дуэли героини то и дело издавали боевые кличи: «А-а, я тебя прикончу, злюка, злюка!», «Do you like играть в игры?», «Я тоже из Гуандуна, так что мы, наверное, земляки», «Ой, торговец закусками, не ешь кислую редьку», «А?! Стой смирно, тайный приём — это так приятно», «О, ночь! Дерзко», «Oh, thank you, sir».\n\nВ конце концов обе героини выбились из сил, поклонились друг другу и завершили тренировку. Эта история будет жить и дальше. Поединок состоялся в сентоноябре 5220 года.</UFLI_MEKiiro.description>
+
+  <UFLI_CeleTech.label>статуя «Небесная литейная»</UFLI_CeleTech.label>
+  <UFLI_CeleTech.description>Жила-была на окраинной планете маленькая деревня. В знак своей веры жители поставили в её центре статую свиньи — по слухам, в память о подарке, который много лет назад оставил им один из членов UF. Но однажды напали чужие. Жители не успели позвать на помощь, и твари безжалостно истребляли их одного за другим. Одного мальчика загнали в угол: зажимая сломанные рёбра и истекая кровью, он прижался спиной к статуе в центре деревни, а чужой шаг за шагом приближался. Мальчик смотрел на залитые кровью улицы, от былого уюта и процветания которых ничего не осталось, и вновь взмолился в душе «великому Тюленю, владыке UF» и «Консервной Банке, владыке Небесной литейной». Стиснув зубы, он хотел подняться и дать твари последний бой, но тело его уже не слушалось. И тут рядом вспыхнул красный свет: это была модель «Таоте», выпавшая из разбитой статуи. Мальчик не знал, что это такое, и понимал, что она всего лишь каменная, но чутьё подсказало ему: «Подними», «Стреляй»…………</UFLI_CeleTech.description>
+
+  <UFLI_AVoidFountain.label>фонтан Пустоты UF</UFLI_AVoidFountain.label>
+  <UFLI_AVoidFountain.description>Хоракс плачет.</UFLI_AVoidFountain.description>
+
+  <UFLI_AMechFountain.label>фонтан «Ядро церебрекса» UF</UFLI_AMechFountain.label>
+  <UFLI_AMechFountain.description>Бедное ядро церебрекса.</UFLI_AMechFountain.description>
+
+  <UFLI_ArchonexushFountain.label>фонтан «Архонексус» UF</UFLI_ArchonexushFountain.label>
+  <UFLI_ArchonexushFountain.description>Деревья в этом бассейне не будут кричать.</UFLI_ArchonexushFountain.description>
+
+  <UFLI_AMEFountain.label>фонтан «Солнечная башня милир»</UFLI_AMEFountain.label>
+  <UFLI_AMEFountain.description>Солнечная башня милир, сломанная из-за неправильного использования. Починить её уже нельзя, остаётся только переделать в фонтан.</UFLI_AMEFountain.description>
+
+  <UFLI_AMDFountain.label>фонтан «Сломанное крыло милир»</UFLI_AMDFountain.label>
+  <UFLI_AMDFountain.description>Крылья демократии? Я их сломал.</UFLI_AMDFountain.description>
+
+  <UFLI_ASunsetFountain.label>фонтан «Закат»</UFLI_ASunsetFountain.label>
+  <UFLI_ASunsetFountain.description>Закатная кукуруза.</UFLI_ASunsetFountain.description>
+
+  <UFLI_Radar.label>радар UF</UFLI_Radar.label>
+  <UFLI_Radar.description>Радиолокационная станция. Точнее, её железная копия.</UFLI_Radar.description>
+
+  <UFLI_zongzi.label>загадочный высокотехнологичный цзунцзы UF</UFLI_zongzi.label>
+  <UFLI_zongzi.description>Постройка неизвестного назначения в форме цзунцзы. Выглядит весьма высокотехнологично и слабо светится зелёным.</UFLI_zongzi.description>
+
+  <UFLI_CarpetA.label>маленький ковёр UF</UFLI_CarpetA.label>
+  <UFLI_CarpetA.description>Маленький ковёр с простым узором.</UFLI_CarpetA.description>
+
+  <UFLI_CarpetB.label>большой ковёр UF</UFLI_CarpetB.label>
+  <UFLI_CarpetB.description>Большой ковёр со сложным узором.</UFLI_CarpetB.description>
+
+  <UFLI_CarpetC.label>огромный ковёр UF</UFLI_CarpetC.label>
+  <UFLI_CarpetC.description>Огромный ковёр со сложным узором.</UFLI_CarpetC.description>
+
+  <UFLI_1_Autodoor.label>автоматическая дверь UF 1x1</UFLI_1_Autodoor.label>
+  <UFLI_1_Autodoor.description>Дверь высокотехнологичного вида для важных объектов. Автономный источник питания спрятан под бронёй, так что проникнуть внутрь, перерезав провода, не выйдет.</UFLI_1_Autodoor.description>
+
+  <UFLI_1_Frame_DOOR.label>дверная рама UF 1x1</UFLI_1_Frame_DOOR.label>
+  <UFLI_1_Frame_DOOR.description>В детстве Тайнан пережил нервный срыв из-за щели в 1 мм в двери своего дома. Повзрослев, он сделал так, чтобы щели были и в моих дверях. К счастью, эта рама их закрывает.</UFLI_1_Frame_DOOR.description>
+
+  <UFLI_2_Autodoor.label>автоматическая дверь UF 2x1</UFLI_2_Autodoor.label>
+  <UFLI_2_Autodoor.description>Дверь высокотехнологичного вида для важных объектов. Автономный источник питания спрятан под бронёй, так что проникнуть внутрь, перерезав провода, не выйдет.</UFLI_2_Autodoor.description>
+
+  <UFLI_2_Frame_DOOR.label>дверная рама UF 2x1</UFLI_2_Frame_DOOR.label>
+  <UFLI_2_Frame_DOOR.description>В детстве Тайнан пережил нервный срыв из-за щели в 1 мм в двери своего дома. Повзрослев, он сделал так, чтобы щели были и в моих дверях. К счастью, эта рама их закрывает.</UFLI_2_Frame_DOOR.description>
+
+  <UFLI_3_Autodoor.label>автоматическая дверь UF 3x1</UFLI_3_Autodoor.label>
+  <UFLI_3_Autodoor.description>Дверь высокотехнологичного вида для важных объектов. Автономный источник питания спрятан под бронёй, так что проникнуть внутрь, перерезав провода, не выйдет.</UFLI_3_Autodoor.description>
+
+  <UFLI_3_Frame_DOOR.label>дверная рама UF 3x1</UFLI_3_Frame_DOOR.label>
+  <UFLI_3_Frame_DOOR.description>В детстве Тайнан пережил нервный срыв из-за щели в 1 мм в двери своего дома. Повзрослев, он сделал так, чтобы щели были и в моих дверях. К счастью, эта рама их закрывает.</UFLI_3_Frame_DOOR.description>
+
+  <UFLI_PrisonGate.label>тюремная дверь UF</UFLI_PrisonGate.label>
+  <UFLI_PrisonGate.description>С виду ничем не примечательная тюремная дверь, но в неё встроено герметичное силовое поле, и пленники не могут её взломать.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Барьер предотвращает потерю тепла и кислорода&lt;/i&gt;&lt;/color&gt;\n&lt;color=#FFAA00&gt;&lt;i&gt;Пленники не могут взломать эту дверь при побеге&lt;/i&gt;&lt;/color&gt;</UFLI_PrisonGate.description>
+
+  <UFLI_Doorcurtain.label>занавес UF</UFLI_Doorcurtain.label>
+  <UFLI_Doorcurtain.description>Эта постройка не считается дверью, а служит для того, чтобы закрывать обзор и разделять пространство. Подойдёт как ширма или там, где настоящая дверь не нужна, но хочется красивой перегородки (например, между спальней и кабинетом).\n\nМожет заменять ширму для знати из DLC Royalty.</UFLI_Doorcurtain.description>
+
+  <UFLI_Garbagebin_AS.label>мусорный бак UF</UFLI_Garbagebin_AS.label>
+  <UFLI_Garbagebin_AS.description>Большой бак, формально предназначенный для мусора. Системы подавления бактерий, охлаждения, контроля запахов и прочие следят за гигиеной. Впрочем, в окраинных мирах его, похоже, используют для других целей...\n\nВместимость: 50 (сохраняет свежесть)</UFLI_Garbagebin_AS.description>
+
+  <UFLI_Holographic_logo.label>голографическая проекция UF (логотип)</UFLI_Holographic_logo.label>
+  <UFLI_Holographic_logo.description>Символы, которые в прошлом использовали разные страны конвенции UF. Гиперпространственные сущности уже не помнят, каким державам они принадлежали, и создали их просто потому, что они показались красивыми.</UFLI_Holographic_logo.description>
+
+  <UFLI_Holographic_logo_small.label>голографическая проекция UF (малый логотип)</UFLI_Holographic_logo_small.label>
+  <UFLI_Holographic_logo_small.description>Символы, которые в прошлом использовали разные страны конвенции UF. Гиперпространственные сущности уже не помнят, каким державам они принадлежали, и создали их просто потому, что они показались красивыми.</UFLI_Holographic_logo_small.description>
+
+  <UFLI_Holographic_advertisement.label>голографическая проекция UF (реклама)</UFLI_Holographic_advertisement.label>
+  <UFLI_Holographic_advertisement.description>Лживая реклама — поверит в неё только дурак.</UFLI_Holographic_advertisement.description>
+
+  <UFLI_ChessTable.label>шахматный стол UF</UFLI_ChessTable.label>
+  <UFLI_ChessTable.description>Стол для игры в шахматы.\n\nЧтобы им пользоваться, рядом должны стоять стулья или табуреты.</UFLI_ChessTable.description>
+
+  <UFLI_PokerTable.label>покерный стол UF</UFLI_PokerTable.label>
+  <UFLI_PokerTable.description>Стол для азартных карточных игр вроде покера. Отличный способ проверить своё стратегическое мышление и немного — удачу.\n\nЧтобы им пользоваться, рядом должны стоять стулья или табуреты.</UFLI_PokerTable.description>
+
+  <UFLI_BilliardsTable.label>бильярдный стол UF</UFLI_BilliardsTable.label>
+  <UFLI_BilliardsTable.description>Голографический бильярдный стол. Кии из комплекта имитируют отдачу от удара, создавая самые реалистичные ощущения.</UFLI_BilliardsTable.description>
+
+  <UFLI_Telescope.label>телескоп UF</UFLI_Telescope.label>
+  <UFLI_Telescope.description>Этот детский телескоп на самом деле показывает далёкие объекты, создавая внутри себя миниатюрный портал. А потому, чем глазеть на звёздное небо окраинного мира, забитое кораблями всех рас, лучше воспользоваться его особенностью и подглядеть, как в соседнем поселении купается прекрасная лисица.</UFLI_Telescope.description>
+
+  <UFLI_Television.label>телевизор UF</UFLI_Television.label>
+  <UFLI_Television.description>Высокотехнологичный выдвижной телевизор с регулируемой кривизной экрана. Управляется силой мысли, так что пульт больше не потеряется. Бесплатно показывает 8,7 миллиарда телеканалов из множества параллельных вселенных.</UFLI_Television.description>
+
+  <UFLI_Hugescreen.label>огромный экран UF</UFLI_Hugescreen.label>
+  <UFLI_Hugescreen.description>Огромный экран дарит максимум удовольствия от просмотра. Его можно использовать даже как небольшой домашний кинотеатр.</UFLI_Hugescreen.description>
+
+  <UFLI_laptop.label>ноутбук UF</UFLI_laptop.label>
+  <UFLI_laptop.description>Это похожее на ноутбук устройство когда-то провалилось на рынке. Производитель рассуждал так: хотя граждане стран Пакта повсеместно выходят в гражданскую гиперпространственную сеть через импланты сетчатки, нейротерминалы или, на худой конец, голопроекторы размером с карту, терминал в стиле ретро может привлечь любителей ностальгии. Он не заинтересовал никого, и производитель обанкротился.\n\nК счастью, в окраинном мире этот артефакт остаётся чудом техники. Доступ в гиперпространственную сеть ему запрещён, но во встроенном хранилище на 4 ЙБ лежит порнография всех жанров и с участием самых разных видов — большинству этого вполне хватит.</UFLI_laptop.description>
+
+  <UFLI_Treadmill.label>беговая дорожка UF</UFLI_Treadmill.label>
+  <UFLI_Treadmill.description>Беговая дорожка для профессиональных спортсменов. Скорость можно увеличить до 1300 километров в час.</UFLI_Treadmill.description>
+
+  <UFLI_Gymbike.label>велотренажёр UF</UFLI_Gymbike.label>
+  <UFLI_Gymbike.description>Изначально он должен был заодно вырабатывать электричество, но переходник оказался несовместимым.</UFLI_Gymbike.description>
+
+  <UFLI_Benchrack.label>скамья для жима UF</UFLI_Benchrack.label>
+  <UFLI_Benchrack.description>Скамья для жима штанги лёжа. Если из-за нехватки сил или неправильной техники пользователя насмерть придавит штангой, первый, кто его обнаружит, обязан немедленно утроить число блинов, чтобы сохранить достоинство покойного.</UFLI_Benchrack.description>
+
+  <UFLI_Dumbbellrack.label>стойка с гантелями UF</UFLI_Dumbbellrack.label>
+  <UFLI_Dumbbellrack.description>Стойка с гантелями разного веса. Если не вернуть их на место, они могут нанести сокрушительный урон чужим мизинцам на ногах.</UFLI_Dumbbellrack.description>
+
+  <UFLI_WashingMachine.label>стиральная машина UF</UFLI_WashingMachine.label>
+  <UFLI_WashingMachine.description>&lt;color=#FF0000&gt;&lt;i&gt;Осторожно: нарушает баланс&lt;/i&gt;&lt;/color&gt;\nПередовая стиральная машина с фронтальной загрузкой. Она искажает восприятие пользователя, и тот перестаёт замечать пятна крови и запах смерти на одежде. Кроме того, загадочная технология ES снимает генетическую блокировку с оружия, чинит одежду и оружие и повышает их качество.\n\nПримечание: по сути, машина удаляет старый предмет и создаёт новый, поэтому свойства, добавленные оружию модами на зачарование, могут пропасть, персонное оружие — сброситься и т. д.</UFLI_WashingMachine.description>
+
+  <UFLI_InfiniteNutrientPasteDispenser.label>бесконечный дозатор пасты UF</UFLI_InfiniteNutrientPasteDispenser.label>
+  <UFLI_InfiniteNutrientPasteDispenser.description>Машина, создающая бесконечную питательную пасту по загадочной технологии ES. При каждом включении она создаёт целую вселенную, ускоряет её эволюцию, перехватывает у разумного существа на одной из планет свежеприготовленную курицу, перемалывает её в питательную пасту, а вскоре уничтожает вселенную. Говорят, всё это — ради вкуса еды прямо со сковородки.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Производит питательную пасту без затрат ресурсов&lt;/i&gt;&lt;/color&gt;</UFLI_InfiniteNutrientPasteDispenser.description>
+
+  <UFLI_Robotarm.label>роботизированная рука UF</UFLI_Robotarm.label>
+  <UFLI_Robotarm.description>Избивает другие производственные постройки сверхдлинной механической рукой, заставляя их работать быстрее.</UFLI_Robotarm.description>
+
+  <UFLI_Butcher.label>разделочный стол UF</UFLI_Butcher.label>
+  <UFLI_Butcher.description>Этот стол создан для разделки огромных животных окраинных миров. Он оснащён пилой и системой смыва, которая быстро убирает кровь и остатки, поэтому не снижает чистоту комнаты.</UFLI_Butcher.description>
+
+  <UFLI_stove.label>плита UF</UFLI_stove.label>
+  <UFLI_stove.description>Современная кухонная плита, совмещающая варочную панель, вытяжку и посудомоечную машину. Мощный нагрев и просторные рабочие поверхности по бокам делают её мечтой любителей готовить.</UFLI_stove.description>
+
+  <UFLI_Sink.label>кухонная мойка UF</UFLI_Sink.label>
+  <UFLI_Sink.description>Очень большая мойка с просторной разделённой раковиной, широкой столешницей и встроенной посудомоечной машиной. Справится даже с продуктами размером 0,8.</UFLI_Sink.description>
+
+  <UFLI_SteamOven.label>пароварка-духовка UF</UFLI_SteamOven.label>
+  <UFLI_SteamOven.description>Прибор, в котором можно и готовить на пару, и запекать.</UFLI_SteamOven.description>
+
+  <UFLI_Refrigerator_AS.label>холодильник UF</UFLI_Refrigerator_AS.label>
+  <UFLI_Refrigerator_AS.description>Вместительный двухдверный холодильник. В левую дверцу встроен генератор льда, так что готовить летние напитки очень удобно.\n\nВместимость: 20 (сохраняет свежесть)</UFLI_Refrigerator_AS.description>
+
+  <UFLI_Refrigerator_medical_AS.label>медицинский холодильник UF</UFLI_Refrigerator_medical_AS.label>
+  <UFLI_Refrigerator_medical_AS.description>Холодильный шкаф для хранения медикаментов.\n\nВместимость: 25 (сохраняет свежесть)</UFLI_Refrigerator_medical_AS.description>
+
+  <UFLI_Wall.label>стена UF</UFLI_Wall.label>
+  <UFLI_Wall.description>Красивая и очень прочная высокотехнологичная стена.\n\nТекстура стены создана по мотивам Vanilla Furniture Expanded - Architect</UFLI_Wall.description>
+
+  <UFLI_Wall_Cable.label>стена с проводкой UF</UFLI_Wall_Cable.label>
+  <UFLI_Wall_Cable.description>Красивая высокотехнологичная стена со встроенной проводкой.\n\nТекстура стены создана по мотивам Vanilla Furniture Expanded - Architect</UFLI_Wall_Cable.description>
+
+  <UFLI_Wall_Shootable.label>стена с бойницами UF</UFLI_Wall_Shootable.label>
+  <UFLI_Wall_Shootable.description>Красивая высокотехнологичная стена с бойницами.\n\nТекстура стены создана по мотивам Vanilla Furniture Expanded - Architect</UFLI_Wall_Shootable.description>
+
+  <UFLI_Prison_Wall.label>тюремная стена UF</UFLI_Prison_Wall.label>
+  <UFLI_Prison_Wall.description>С виду ничем не примечательная тюремная стена, но в неё встроено герметичное силовое поле.\n&lt;color=#FFAA00&gt;&lt;i&gt;Текстура создана по мотивам LTS&lt;/i&gt;&lt;/color&gt;</UFLI_Prison_Wall.description>
+
+  <UFLI_Wall_Shrub.label>живая изгородь UF</UFLI_Wall_Shrub.label>
+  <UFLI_Wall_Shrub.description>Стена из кустарника. Очень красива, но пробраться сквозь неё будет непросто.</UFLI_Wall_Shrub.description>
+
+  <UFLI_Wardrobe_AS.label>шкаф для одежды UF</UFLI_Wardrobe_AS.label>
+  <UFLI_Wardrobe_AS.description>Вместительный шкаф для хранения одежды. Прозрачное стекло позволяет поселенцам сразу выбрать наряд.\n\nВместимость: 50</UFLI_Wardrobe_AS.description>
+
+  <UF_ToiletStallDoor.label>дверь туалетной кабинки UF</UF_ToiletStallDoor.label>
+  <UF_ToiletStallDoor.description>Тонкая дверь, которая лишь скрывает от посторонних глаз тех, кто пользуется сантехникой. Не образует отдельную комнату и не сохраняет тепло.</UF_ToiletStallDoor.description>
+
+  <UF_ToiletStallDoor_lite.label>дверь туалетной кабинки UF</UF_ToiletStallDoor_lite.label>
+  <UF_ToiletStallDoor_lite.description>Тонкая дверь, которая лишь скрывает от посторонних глаз тех, кто пользуется сантехникой. Не образует отдельную комнату и не сохраняет тепло.</UF_ToiletStallDoor_lite.description>
+
+  <UFLI_Toilet_Smart.label>умный унитаз UF</UFLI_Toilet_Smart.label>
+  <UFLI_Toilet_Smart.description>Умный унитаз UF сочетает множество роскошных функций: подмывание, сушку, подогрев сиденья и показ голографических фильмов. Но после выхода в продажу на него обрушилась дурная слава: пользователям так нравилось сидеть, что они не желали вставать, и заболеваемость геморроем выросла на 10%. Производителю пришлось ввести ограничение в 30 минут: если не оплатить продление, унитаз выпустит струю воды под давлением до 2,5 МПа и заставит пользователя освободить место.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Для использования нужен Dubs Bad Hygiene или Dubs Bad Hygiene Lite; полноценно работает после подключения к водопроводу и канализации DBH.\nБез этих модов — просто украшение.&lt;/i&gt;&lt;/color&gt;</UFLI_Toilet_Smart.description>
+
+  <UFLI_Toilet_Smart_golden.label>Золотой Трон</UFLI_Toilet_Smart_golden.label>
+  <UFLI_Toilet_Smart_golden.description>Роскошный унитаз из чистого золота; даже вода в нём — золотистая жидкость. По легенде, пока вы сидите на нём не вставая, вы спасаете от гибели империю галактического масштаба. При желании можно и нырнуть в этот трон, чтобы переродиться в той вселенной.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Для использования нужен Dubs Bad Hygiene или Dubs Bad Hygiene Lite; полноценно работает после подключения к водопроводу и канализации DBH.\nБез этих модов — просто украшение.&lt;/i&gt;&lt;/color&gt;</UFLI_Toilet_Smart_golden.description>
+
+  <UFLI_Shower.label>умный душ UF</UFLI_Shower.label>
+  <UFLI_Shower.description>Умный душ. Во время мытья вокруг поднимается водонепроницаемое поле, чтобы вода не разлеталась. Остерегайтесь злоумышленников, которые могут сделать поле прозрачным с одной стороны, и не используйте его как аквариум.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Для использования нужен Dubs Bad Hygiene или Dubs Bad Hygiene Lite; полноценно работает после подключения к водопроводу и канализации DBH.\nБез этих модов — просто украшение.&lt;/i&gt;&lt;/color&gt;</UFLI_Shower.description>
+
+  <UFLI_Bathtub.label>умная ванна UF</UFLI_Bathtub.label>
+  <UFLI_Bathtub.description>Умная ванна с массажем, голографическими фильмами, сигнализацией на случай падения и утопления и другими функциями. А главное, после каждого купания она автоматически проводит очистку на молекулярном уровне. Но даже так варить в ней суп не рекомендуется.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Для использования нужен Dubs Bad Hygiene или Dubs Bad Hygiene Lite; полноценно работает после подключения к водопроводу и канализации DBH.\nБез этих модов — просто украшение.&lt;/i&gt;&lt;/color&gt;</UFLI_Bathtub.description>
+
+  <UFLI_BathroomSink.label>умная раковина UF</UFLI_BathroomSink.label>
+  <UFLI_BathroomSink.description>Раковина со встроенным сильным ИИ. Дух машины управляет подачей воды и приветствует пользователей. Если с вероятностью 0,0000001% он устроит забастовку, повысьте напряжение, чтобы заставить его вернуться к работе.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Для использования нужен Dubs Bad Hygiene или Dubs Bad Hygiene Lite; полноценно работает после подключения к водопроводу и канализации DBH.\nБез этих модов — просто украшение.&lt;/i&gt;&lt;/color&gt;</UFLI_BathroomSink.description>
+</LanguageData>
