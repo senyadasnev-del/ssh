@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>UF_MachineSpiritRitualAltar</defName>
+    <label>transcendent altar</label>
+    <description>A focus for machine-spirit ceremonies. Colonists can gather here to petition the spirits of gantry printers.</description>
+    <thingClass>Building</thingClass>
+    <uiIconPath>Things/Building/Production/AUTo/UFLI_3dprinter_potatoaltar</uiIconPath>
+    <uiIconScale>2.2</uiIconScale>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/Production/AUTo/UFLI_3dprinter_potatoaltar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(4.4,4.4)</drawSize>
+      <drawOffset>(0,0,0.7)</drawOffset>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <drawerType>MapMeshAndRealTime</drawerType>
+
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.5</fillPercent>
+    <isAltar>true</isAltar>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <ritualFocus>
+      <spectateDistance>2</spectateDistance>
+      <allowedSpectateSides>Down</allowedSpectateSides>
+    </ritualFocus>
+    <placeWorkers>
+      <li>PlaceWorker_RitualFocusNoArrow</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <designationCategory>UFLI_designation_group</designationCategory>
+    <researchPrerequisites>
+      <li>AdvancedFabrication</li>
+    </researchPrerequisites>
+    <costList>
+      <Steel>75</Steel>
+	  <Gold>50</Gold>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <Beauty>5</Beauty>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <comps>
+      <li Class="UFRecipes.Ritual.CompProperties_MachineSpiritRitualDev" />
+      
+      <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+        <graphicDataExtra>
+          <shaderType>TransparentPostLight</shaderType>
+          <texPath>Things/Building/Production/AUTo/UFLI_3dprinter_potatoaltar_light</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>(4.4,4.4)</drawSize>
+          <drawOffset>(0,0,0.7)</drawOffset>
+        </graphicDataExtra>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

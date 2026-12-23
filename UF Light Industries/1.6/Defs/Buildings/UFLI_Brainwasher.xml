@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="SubcoreScannerBase" MayRequire="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Ideology">
+    <defName>UFLI_Brainwasher</defName>
+    <label>UF Brainwasher</label>
+    <description>This machine was once used by a Pact Nation for brainwashing dissidents or turned captured personnel, later prohibited as non-humanitarian equipment.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Converts the subject's culture to the player's primary ideology&lt;/i&gt;&lt;/color&gt;\n&lt;color=#FFAA00&gt;&lt;i&gt;Removes loyalty and allows choice of allegiance upon completion&lt;/i&gt;&lt;/color&gt;</description>
+    <thingClass>UFLIFB.Building_IdeoReformatter</thingClass>
+	<uiIconPath>Things/Building/Production/Special/UFLI_Brainwasher_east</uiIconPath>
+    <graphicData Inherit="False">
+      <texPath>Things/Building/Production/Special/UFLI_Brainwasher</texPath>
+	  <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+	  <drawSize>(2.3)</drawSize>  
+    </graphicData>
+    <statBases>
+      <WorkToBuild>8000</WorkToBuild>
+      <MaxHitPoints>250</MaxHitPoints>
+    </statBases>
+	<size>(1,2)</size> 
+	<researchPrerequisites Inherit="False"></researchPrerequisites>
+    <costList>
+      <Steel>250</Steel>
+      <Plasteel>50</Plasteel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+	  <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1582</uiOrder>
+    <building>
+      <subcoreScannerFixedIngredients Inherit="False" />
+      <subcoreScannerTicks>7500</subcoreScannerTicks>
+	  <subcoreScannerOutputDef>SubcoreRegular</subcoreScannerOutputDef>
+      <subcoreScannerStartEffect>SubcoreSoftscanner_Start</subcoreScannerStartEffect>
+      <subcoreScannerWorking>SubcoreSoftscanner_Working</subcoreScannerWorking>
+      <subcoreScannerComplete>SubcoreSoftscanner_Complete</subcoreScannerComplete>
+    </building>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+	<defaultPlacingRot>East</defaultPlacingRot>
+	<modExtensions>
+      <li Class="UFLIFB.IdeoReformatterExtension">
+       <softScannerGlowSouth>UFLI_Brainwasher_ScannerGlow_South</softScannerGlowSouth>
+       <softScannerGlowEast>UFLI_Brainwasher_ScannerGlow_East</softScannerGlowEast>
+       <softScannerGlowWest>UFLI_Brainwasher_ScannerGlow_West</softScannerGlowWest>
+       <softScannerGlowNorth>UFLI_Brainwasher_ScannerGlow_North</softScannerGlowNorth>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

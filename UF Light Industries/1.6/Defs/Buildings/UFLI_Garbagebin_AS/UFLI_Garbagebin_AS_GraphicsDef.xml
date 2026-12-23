@@ -1,0 +1,25 @@
+<Defs>
+  <AdaptiveStorage.GraphicsDef  MayRequire="adaptive.storage.framework">
+    <defName>UFLI_Garbagebin_AS_Graphics</defName>
+    <targetDef>UFLI_Garbagebin_AS</targetDef>
+    <showContainedItems>false</showContainedItems>
+    <useDominantContentColor>false</useDominantContentColor>
+    <randomSelectionWeight>1</randomSelectionWeight>
+    <contentLabelStyle>TotalCount</contentLabelStyle>
+    <graphics>
+      <li>
+        <graphicData>
+           <texPath>Things/Building/Storage/UFLI_Garbagebin_AS/UFLI_Garbagebin_AS</texPath>
+           <graphicClass>Graphic_Multi</graphicClass>
+           <shaderType>CutoutComplex</shaderType>
+           <drawSize>(2,2)</drawSize>
+	       <drawOffsetNorth>(0,0,-0.05)</drawOffsetNorth>
+           <drawOffsetSouth>(0,0,0.20)</drawOffsetSouth>
+           <drawOffsetWest>(-0.05,0,0)</drawOffsetWest>
+           <drawOffsetEast>(0.05,0,0)</drawOffsetEast>
+        </graphicData>
+        <minimumStackCount>0</minimumStackCount>
+      </li>
+    </graphics>
+  </AdaptiveStorage.GraphicsDef>
+</Defs>

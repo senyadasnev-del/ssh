@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <Swanix_AbilityDisallowedUnderRoof>지붕 밑에서 사용할 수 없습니다.</Swanix_AbilityDisallowedUnderRoof>
-<Vivian_PorterlineLifter_TargetLabel>유지 개체 수: {0}</Vivian_PorterlineLifter_TargetLabel>
-<Vivian_PorterlineLifter_TargetDesc>설정된 수 만큼 스위프터를 유지합니다.\n스위프터는 작업이 없을 경우 포터라인 곁에서 대기합니다.\n내장된 배터리가 소모될 경우 포터라인의 격납고로 복귀합니다.</Vivian_PorterlineLifter_TargetDesc>
-  <Vivian_KillOwnerGizmo_Label>행동 정지</Vivian_KillOwnerGizmo_Label>
-  <Vivian_KillOwnerGizmo_Desc>이 소모품 유닛의 전원을 차단합니다.</Vivian_KillOwnerGizmo_Desc>
-<ALisa_Ability_InvalidTarget>유효하지 않은 대상입니다.</ALisa_Ability_InvalidTarget>
-</LanguageData>

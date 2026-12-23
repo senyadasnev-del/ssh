@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <StatDef>
+    <defName>UFRecipes_SkillLevel</defName>
+    <label>Fixed Skill Level</label>
+    <description>The skill level of the workbench (0~20).</description>
+    <category>Building</category>
+    <workerClass>UFRecipes.UFStatWorker</workerClass>
+    <defaultBaseValue>10</defaultBaseValue>
+    <minValue>0</minValue>
+    <maxValue>20</maxValue>
+    <toStringStyle>Integer</toStringStyle>
+    <showIfUndefined>true</showIfUndefined>
+    <displayPriorityInCategory>3052</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>UFRecipes_QualityOffset</defName>
+    <label>Quality Offset</label>
+    <description>The quality offset when producing items at the workbench, default value is 1.</description>
+    <category>Building</category>
+    <workerClass>UFRecipes.UFStatWorker</workerClass>
+    <defaultBaseValue>1</defaultBaseValue>
+    <toStringStyle>Integer</toStringStyle>
+    <showIfUndefined>true</showIfUndefined>
+    <displayPriorityInCategory>3053</displayPriorityInCategory>
+  </StatDef>
+
+</Defs>

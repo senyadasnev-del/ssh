@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ThingDef ParentName="AdaptiveStorageBase"  MayRequire="adaptive.storage.framework">
+        <defName>UFLI_Bookshelf_AS</defName>
+        <label>UF Book shelf</label>
+        <graphicData>
+           <texPath>Things/Building/Storage/UFLI_Bookshelf_AS/UFLI_Bookshelf_AS_Base</texPath>
+           <graphicClass>Graphic_Multi</graphicClass>
+           <shaderType>CutoutComplex</shaderType>
+           <drawSize>(2.45,2.45)</drawSize>
+	       <drawOffsetNorth>(0,0,0.49)</drawOffsetNorth>
+           <drawOffsetSouth>(0,0,0.60)</drawOffsetSouth>
+           <drawOffsetWest>(0.07,0,0.6)</drawOffsetWest>
+           <drawOffsetEast>(-0.07,0,0.6)</drawOffsetEast>
+        </graphicData>
+        <description>A genuine bookshelf, unlike its self-deceptive counterpart, this bookcase requires actual books to fill.\n\nStorage Capacity: 15</description>
+        <fillPercent>0.7</fillPercent>
+        <uiIconPath>Things/Building/Storage/UFLI_Bookshelf_AS/UFLI_Bookshelf_AS_7_south</uiIconPath>
+        <uiIconScale>1</uiIconScale>
+        <size>(1,1)</size>
+        <defaultPlacingRot>South</defaultPlacingRot>
+        <rotatable>true</rotatable>
+        <altitudeLayer>Building</altitudeLayer>
+        <statBases>
+            <Beauty>10</Beauty>
+            <MaxHitPoints>100</MaxHitPoints>
+            <WorkToBuild>450</WorkToBuild>
+            <Flammability>0</Flammability>
+            <Mass>10</Mass>
+        </statBases>
+		<modExtensions>
+      		<li Class="UFLIFB.StuffColorDisableExtension" />
+   	 	</modExtensions>
+		<comps> 
+      		<li Class="CompProperties_Facility">
+        		<statOffsets>
+          		<ResearchSpeedFactor>0.12</ResearchSpeedFactor>
+		  		<Comfort>0.12</Comfort> 
+        		</statOffsets>
+        		<maxSimultaneous>4</maxSimultaneous>
+				<maxDistance>8</maxDistance>
+      		</li>
+   		</comps>
+		
+		<stuffCategories> 
+          <li>Metallic</li>
+        </stuffCategories>
+        <costStuffCount>45</costStuffCount> 
+        <leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+        <building>
+            <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+            <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+            <maxItemsInCell>15</maxItemsInCell>
+			<fixedStorageSettings>
+                <filter>
+                <categories>
+                    <li>Books</li>
+                </categories>
+                </filter>
+            </fixedStorageSettings>
+        </building>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsFurniture</li>
+        </thingCategories>
+		
+		<designationCategory>UFLI_designation_group_II</designationCategory>
+    	<uiOrder>1601</uiOrder>
+    </ThingDef>
+</Defs>

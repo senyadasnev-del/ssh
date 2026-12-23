@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <UFRecipes_QualityOffset.label>產出品質偏移</UFRecipes_QualityOffset.label>
+  <UFRecipes_QualityOffset.description>聯合全息打印機產出時的品質偏移量。</UFRecipes_QualityOffset.description>
+
+  <UFRecipes_SkillLevel.label>固定技能等級</UFRecipes_SkillLevel.label>
+  <UFRecipes_SkillLevel.description>聯合全息打印機的技能等級，影響產出品質。</UFRecipes_SkillLevel.description>
+  
+</LanguageData>

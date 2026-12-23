@@ -1,0 +1,569 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="DoorBase">
+    <defName>UFLI_1_Autodoor</defName>
+    <label>UF Automatic Door 1X1</label>
+    <description>A door with a high-tech appearance for important facilities, featuring an independent power source concealed beneath armor, with no possibility of forced entry by cutting power lines.</description>
+	<uiOrder>1520</uiOrder>
+	<thingClass>UFLIFB.Building_VacDoor</thingClass>
+    <statBases>
+      <WorkToBuild>800</WorkToBuild>
+	  <Beauty>1</Beauty>
+      <MaxHitPoints>1200</MaxHitPoints>
+	  <Flammability>0</Flammability>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Door/UFLI_1_DOOR_MOVER</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Door/UFLI_1_DOOR_north</uiIconPath>
+    <costList>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+	  <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>40</costStuffCount>
+    <comps>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Styleable"/>
+	  <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>50</basePowerConsumption>
+      </li>
+    </comps>
+	
+	<damageMultipliers>
+      <li>
+        <damageDef>Flame</damageDef>
+        <multiplier>0</multiplier>
+      </li>
+      <li>
+        <damageDef>Bomb</damageDef>
+        <multiplier>0.15</multiplier>
+      </li>
+      <li>
+        <damageDef>Thump</damageDef>
+        <multiplier>0.15</multiplier>
+      </li>
+    </damageMultipliers>
+	
+    <designationHotKey>Misc2</designationHotKey>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <constructionSkillPrerequisite>2</constructionSkillPrerequisite>
+    <building>
+      <isStuffableAirtight>true</isStuffableAirtight>
+	  <relatedBuildCommands>
+        <li>UFLI_Wall</li>
+		<li>UFLI_Wall_Cable</li>
+		<li>UFLI_Wall_Shootable</li>
+		<li>UFLI_1_Frame_DOOR</li>
+      </relatedBuildCommands>
+	  <isAirtight>true</isAirtight>
+    </building>
+    <modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+	  <li Class="UFLIFB.VacDoorExtension">
+        <preventPrisonerPrying>true</preventPrisonerPrying>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  
+  <ThingDef ParentName="FurnitureBase">
+    <defName>UFLI_1_Frame_DOOR</defName>
+    <label>UF Door Frame 1X1</label>
+    <description>When Tynan was a child, a 1mm gap in his home door caused a mental breakdown. As an adult, he made my doors also have gaps, but fortunately there's a door frame here to fill the void.</description>
+    <uiOrder>1521</uiOrder>
+    <designationCategory>UFLI_designation_group</designationCategory>
+    <graphicData>
+      <texPath>Things/Door/UFLI_1_Frame_DOOR</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawOffsetSouth>(0,0,0)</drawOffsetSouth>
+	  <drawOffsetNorth>(0,0,0)</drawOffsetNorth>
+	  <drawOffsetEast>(0,0,0.05)</drawOffsetEast>
+	  <drawOffsetWest>(0,0,0.05)</drawOffsetWest>
+      <drawSize>(1.2)</drawSize>
+    </graphicData>
+	<useHitPoints>false</useHitPoints>
+    <uiIconPath>Things/Door/UFLI_1_Frame_DOOR_north</uiIconPath>
+    <altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <fillPercent>0.35</fillPercent>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+	  <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>2</costStuffCount>
+	<tickerType>Normal</tickerType>
+    <drawerType>MapMeshAndRealTime</drawerType>
+	<comps>
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Door/UFLI_1_Frame_DOOR_light</texPath>
+			<drawSize>(1.2,1.2)</drawSize>
+			<drawOffsetSouth>(0,0,0)</drawOffsetSouth>
+			<drawOffsetNorth>(0,0,0)</drawOffsetNorth>
+			<drawOffsetEast>(0,0,0)</drawOffsetEast>
+			<drawOffsetWest>(0,0,0)</drawOffsetWest>
+		</graphicDataExtra>
+	  </li>
+    </comps>
+    <statBases>
+      <WorkToBuild>1</WorkToBuild>
+	  <Mass>1</Mass>
+	  <Beauty>1</Beauty>
+	  <Flammability>0</Flammability>
+    </statBases>
+    <pathCost>0</pathCost>
+    <passability>Standable</passability>
+    <size>(1,1)</size>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+    <constructionSkillPrerequisite>2</constructionSkillPrerequisite>
+    <building>
+      <isEdifice>false</isEdifice>
+	  <canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
+	  <relatedBuildCommands>
+        <li>UFLI_Wall</li>
+		<li>UFLI_Wall_Cable</li>
+		<li>UFLI_Wall_Shootable</li>
+		<li>UFLI_1_Autodoor</li>
+		<li>UFLI_PrisonGate</li>
+      </relatedBuildCommands>
+    </building>
+    <clearBuildingArea>false</clearBuildingArea>
+    <modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+  </ThingDef>
+  
+  <ThingDef ParentName="DoorBase">
+    <defName>UFLI_2_Autodoor</defName>
+    <label>UF Automatic Door 2X1</label>
+    <description>A door with a high-tech appearance for important facilities, featuring an independent power source concealed beneath armor, with no possibility of forced entry by cutting power lines.</description>
+	<uiOrder>1520</uiOrder>
+	<thingClass>UFLIFB.Building_VacDoor</thingClass>
+	<size>(2,1)</size>
+	<rotatable>true</rotatable>
+    <statBases>
+      <WorkToBuild>900</WorkToBuild>
+	  <Beauty>1</Beauty>
+      <MaxHitPoints>1400</MaxHitPoints>
+	  <Flammability>0</Flammability>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Door/UFLI_2_DOOR_MOVER</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+	  <drawSize>(2,1)</drawSize>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Door/UFLI_2_DOOR_north</uiIconPath>
+    <costList>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+	  <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>80</costStuffCount>
+    <comps>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Styleable"/>
+	  <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>50</basePowerConsumption>
+      </li>
+    </comps>
+	
+	<damageMultipliers>
+      <li>
+        <damageDef>Flame</damageDef>
+        <multiplier>0</multiplier>
+      </li>
+      <li>
+        <damageDef>Bomb</damageDef>
+        <multiplier>0.15</multiplier>
+      </li>
+      <li>
+        <damageDef>Thump</damageDef>
+        <multiplier>0.15</multiplier>
+      </li>
+    </damageMultipliers>
+	
+    <designationHotKey>Misc3</designationHotKey>
+    <placeWorkers>
+      <li>PlaceWorker_MultiCellDoor</li>
+    </placeWorkers>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <constructionSkillPrerequisite>2</constructionSkillPrerequisite>
+    <building>
+      <isStuffableAirtight>true</isStuffableAirtight>	 
+	  <relatedBuildCommands>
+        <li>UFLI_Wall</li>
+		<li>UFLI_Wall_Cable</li>
+		<li>UFLI_Wall_Shootable</li>
+		<li>UFLI_2_Frame_DOOR</li>
+      </relatedBuildCommands>
+	  <isAirtight>true</isAirtight>
+    </building>
+    <modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+	  <li Class="UFLIFB.VacDoorExtension">
+        <preventPrisonerPrying>true</preventPrisonerPrying>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  
+  <ThingDef ParentName="FurnitureBase">
+    <defName>UFLI_2_Frame_DOOR</defName>
+    <label>UF Door Frame 2X1</label>
+    <description>When Tynan was a child, a 1mm gap in his home door caused a mental breakdown. As an adult, he made my doors also have gaps, but fortunately there's a door frame here to fill the void.</description>
+    <uiOrder>1521</uiOrder>
+	<size>(2,1)</size>
+    <designationCategory>UFLI_designation_group</designationCategory>
+    <graphicData>
+      <texPath>Things/Door/UFLI_2_Frame_DOOR</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawOffsetSouth>(0,0,0)</drawOffsetSouth>
+	  <drawOffsetNorth>(0,0,0)</drawOffsetNorth>
+	  <drawOffsetEast>(0,0,0.15)</drawOffsetEast>
+	  <drawOffsetWest>(0,0,0.15)</drawOffsetWest>
+      <drawSize>(2.4, 1.2)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Door/UFLI_2_Frame_DOOR_north</uiIconPath>
+    <altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>
+	<useHitPoints>false</useHitPoints>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <fillPercent>0.35</fillPercent>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+	  <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>4</costStuffCount>
+	<tickerType>Normal</tickerType>
+    <drawerType>MapMeshAndRealTime</drawerType>
+	<comps>
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Door/UFLI_2_Frame_DOOR_light</texPath>
+			<drawSize>(2.4, 1.2)</drawSize>
+			<drawOffsetSouth>(0,0,0)</drawOffsetSouth>
+			<drawOffsetNorth>(0,0,0)</drawOffsetNorth>
+			<drawOffsetEast>(0,0,0)</drawOffsetEast>
+			<drawOffsetWest>(0,0,0)</drawOffsetWest>
+		</graphicDataExtra>
+	  </li>
+    </comps>
+    <statBases>
+      <WorkToBuild>1</WorkToBuild>
+	  <Mass>1</Mass>
+	  <Beauty>1</Beauty>
+	  <Flammability>0</Flammability>
+    </statBases>
+    <pathCost>0</pathCost>
+    <passability>Standable</passability>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+    <constructionSkillPrerequisite>2</constructionSkillPrerequisite>
+    <building>
+      <isEdifice>false</isEdifice>
+	  <isPlaceOverableWall>false</isPlaceOverableWall>
+	  <canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
+	  <relatedBuildCommands>
+        <li>UFLI_Wall</li>
+		<li>UFLI_Wall_Cable</li>
+		<li>UFLI_Wall_Shootable</li>
+		<li>UFLI_2_Autodoor</li>
+      </relatedBuildCommands>
+    </building>
+    <clearBuildingArea>false</clearBuildingArea>
+    <modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+  </ThingDef>
+  
+  <ThingDef ParentName="DoorBase">
+    <defName>UFLI_3_Autodoor</defName>
+    <label>UF Automatic Door 3X1</label>
+    <description>A door with a high-tech appearance for important facilities, featuring an independent power source concealed beneath armor, with no possibility of forced entry by cutting power lines.</description>
+	<uiOrder>1520</uiOrder>
+	<thingClass>UFLIFB.Building_VacDoor</thingClass>
+	<size>(3,1)</size>
+	<rotatable>true</rotatable>
+    <statBases>
+      <WorkToBuild>900</WorkToBuild>
+	  <Beauty>1</Beauty>
+      <MaxHitPoints>1500</MaxHitPoints>
+	  <Flammability>0</Flammability>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Door/UFLI_3_DOOR_MOVER</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+	  <drawSize>(3,1)</drawSize>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Door/UFLI_3_DOOR_north</uiIconPath>
+    <costList>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+	  <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>120</costStuffCount>
+    <comps>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Styleable"/>
+	  <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>50</basePowerConsumption>
+      </li>
+    </comps>
+	<placeWorkers>
+      <li>PlaceWorker_MultiCellDoor</li>
+    </placeWorkers>
+	<damageMultipliers>
+      <li>
+        <damageDef>Flame</damageDef>
+        <multiplier>0</multiplier>
+      </li>
+      <li>
+        <damageDef>Bomb</damageDef>
+        <multiplier>0.15</multiplier>
+      </li>
+      <li>
+        <damageDef>Thump</damageDef>
+        <multiplier>0.15</multiplier>
+      </li>
+    </damageMultipliers>
+	
+    <designationHotKey>Misc2</designationHotKey>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <constructionSkillPrerequisite>2</constructionSkillPrerequisite>
+    <building>
+      <isStuffableAirtight>true</isStuffableAirtight>
+	  <relatedBuildCommands>
+        <li>UFLI_Wall</li>
+		<li>UFLI_Wall_Cable</li>
+		<li>UFLI_Wall_Shootable</li>
+		<li>UFLI_3_Frame_DOOR</li>
+      </relatedBuildCommands>
+	  <isAirtight>true</isAirtight>
+    </building>
+    <modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+	  <li Class="UFLIFB.VacDoorExtension">
+        <preventPrisonerPrying>true</preventPrisonerPrying>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  
+  <ThingDef ParentName="FurnitureBase">
+    <defName>UFLI_3_Frame_DOOR</defName>
+    <label>UF Door Frame 3X1</label>
+    <description>When Tynan was a child, a 1mm gap in his home door caused a mental breakdown. As an adult, he made my doors also have gaps, but fortunately there's a door frame here to fill the void.</description>
+    <uiOrder>1521</uiOrder>
+	<size>(3,1)</size>
+    <designationCategory>UFLI_designation_group</designationCategory>
+	<useHitPoints>false</useHitPoints>
+    <graphicData>
+      <texPath>Things/Door/UFLI_3_Frame_DOOR</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawOffsetSouth>(0,0,0)</drawOffsetSouth>
+	  <drawOffsetNorth>(0,0,0)</drawOffsetNorth>
+	  <drawOffsetEast>(0,0,0.15)</drawOffsetEast>
+	  <drawOffsetWest>(0,0,0.15)</drawOffsetWest>
+      <drawSize>(3.6, 1.2)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Door/UFLI_3_Frame_DOOR_north</uiIconPath>
+    <altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <fillPercent>0.35</fillPercent>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+	  <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>6</costStuffCount>
+	<tickerType>Normal</tickerType>
+    <drawerType>MapMeshAndRealTime</drawerType>
+	<comps>
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Door/UFLI_3_Frame_DOOR_light</texPath>
+			<drawSize>(3.6, 1.2)</drawSize>
+			<drawOffsetSouth>(0,0,0)</drawOffsetSouth>
+			<drawOffsetNorth>(0,0,0)</drawOffsetNorth>
+			<drawOffsetEast>(0,0,0)</drawOffsetEast>
+			<drawOffsetWest>(0,0,0)</drawOffsetWest>
+		</graphicDataExtra>
+	  </li>
+    </comps>
+    <statBases>
+      <WorkToBuild>1</WorkToBuild>
+	  <Mass>1</Mass>
+	  <Beauty>1</Beauty>
+	  <Flammability>0</Flammability>
+    </statBases>
+    <pathCost>0</pathCost>
+    <passability>Standable</passability>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+    <constructionSkillPrerequisite>2</constructionSkillPrerequisite>
+    <building>
+      <isEdifice>false</isEdifice>
+	  <isPlaceOverableWall>false</isPlaceOverableWall>
+	  <canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
+	  <relatedBuildCommands>
+        <li>UFLI_Wall</li>
+		<li>UFLI_Wall_Cable</li>
+		<li>UFLI_Wall_Shootable</li>
+		<li>UFLI_3_Autodoor</li>
+      </relatedBuildCommands>
+    </building>
+    <clearBuildingArea>false</clearBuildingArea>
+    <modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+  </ThingDef>
+  
+  <ThingDef ParentName="DoorBase">
+    <defName>UFLI_PrisonGate</defName>
+    <label>UF Prison Gate</label>
+    <description>An unremarkable prison door, yet it contains a built-in field with an airtight seal that prisoners cannot pry open.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Features a barrier that prevents temperature and oxygen loss&lt;/i&gt;&lt;/color&gt;\n&lt;color=#FFAA00&gt;&lt;i&gt;Prisoners cannot directly pry this door during escape attempts&lt;/i&gt;&lt;/color&gt;</description>
+	<uiOrder>1521</uiOrder>
+	<thingClass>UFLIFB.Building_VacDoor</thingClass>
+    <statBases>
+      <WorkToBuild>800</WorkToBuild>
+	  <Beauty>0</Beauty>
+      <MaxHitPoints>800</MaxHitPoints>
+	  <Flammability>0</Flammability>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Door/UFLI_PrisonGate_MOVER</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Door/UFLI_PrisonGate_north</uiIconPath>
+    <blockLight>false</blockLight>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+	  <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>30</costStuffCount>
+	<damageMultipliers>
+      <li>
+        <damageDef>Flame</damageDef>
+        <multiplier>0</multiplier>
+      </li>
+      <li>
+        <damageDef>Bomb</damageDef>
+        <multiplier>0.15</multiplier>
+      </li>
+      <li>
+        <damageDef>Thump</damageDef>
+        <multiplier>0.15</multiplier>
+      </li>
+    </damageMultipliers>
+	
+    <designationHotKey>Misc2</designationHotKey>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <constructionSkillPrerequisite>2</constructionSkillPrerequisite>
+    <building>
+      <isStuffableAirtight>true</isStuffableAirtight>
+	  <relatedBuildCommands>
+        <li>UFLI_Prison_Wall</li>
+		<li>UFLI_1_Frame_DOOR</li>
+      </relatedBuildCommands>
+	  <isAirtight>true</isAirtight>
+    </building>
+    <modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+	  <li Class="UFLIFB.VacDoorExtension">
+        <preventPrisonerPrying>true</preventPrisonerPrying>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  
+  <ThingDef ParentName="FurnitureBase">
+    <defName>UFLI_Doorcurtain</defName>
+    <label>UFLI Door Curtain</label>
+    <description>When Tynan was a child, a 1mm gap in his home door caused a mental breakdown. As an adult, he made my doors also have gaps, but fortunately there's a door frame here to fill the void.\n\nCan be used as a drape for nobles in the Royalty DLC.</description>
+    <uiOrder>1521</uiOrder>
+    <designationCategory>UFLI_designation_group</designationCategory>
+    <graphicData>
+      <texPath>Things/Door/UFLI_Doorcurtain</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawOffsetSouth>(0,0,0)</drawOffsetSouth>
+	  <drawOffsetNorth>(0,0,0)</drawOffsetNorth>
+	  <drawOffsetEast>(0,0,0.05)</drawOffsetEast>
+	  <drawOffsetWest>(0,0,0.05)</drawOffsetWest>
+      <drawSize>(1.2)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Door/UFLI_Doorcurtain_north</uiIconPath>
+    <altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <fillPercent>0.35</fillPercent>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>50</costStuffCount>
+	<tickerType>Normal</tickerType>
+    <drawerType>MapMeshAndRealTime</drawerType>
+
+    <statBases>
+      <WorkToBuild>1</WorkToBuild>
+	  <Mass>1</Mass>
+	  <Beauty>10</Beauty>
+      <MaxHitPoints>60</MaxHitPoints>
+	  <Flammability>0.1</Flammability>
+    </statBases>
+    <pathCost>0</pathCost>
+    <passability>Standable</passability>
+    <size>(1,1)</size>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+    <constructionSkillPrerequisite>2</constructionSkillPrerequisite>
+    <building>
+      <isEdifice>false</isEdifice>
+	  <canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
+	  <relatedBuildCommands>
+        <li>UFLI_Wall</li>
+		<li>UFLI_Wall_Cable</li>
+		<li>UFLI_Wall_Shootable</li>
+      </relatedBuildCommands>
+    </building>
+    <clearBuildingArea>false</clearBuildingArea>
+    <modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+  </ThingDef>
+</Defs>

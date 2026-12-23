@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<LanguageData>
-
-  <ST01connect.label>接続：ST-01</ST01connect.label>
-  <ST01connect.description>軌道上で待機中のST-01が、このメイドノイドの演算を代行します。</ST01connect.description>
-  <ST01connect.stages.0.label>同期</ST01connect.stages.0.label>
-
-</LanguageData>

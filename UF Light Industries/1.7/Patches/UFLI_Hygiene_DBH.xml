@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Dubs Bad Hygiene</li>
+      <li>Dubs Bad Hygiene Lite</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="UFLI_Toilet_Smart"]/thingClass</xpath>
+          <value><thingClass>DubsBadHygiene.Building_AdvToilet</thingClass></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="UFLI_Toilet_Smart"]</xpath>
+          <value>
+            <comps>
+              <li Class="CompProperties_Forbiddable"/>
+              <li><compClass>CompQuality</compClass></li>
+              <li Class="CompProperties_Art">
+                <nameMaker>NamerArtFurniture</nameMaker>
+                <descriptionMaker>ArtDescription_Furniture</descriptionMaker>
+                <minQualityForArtistic>Excellent</minQualityForArtistic>
+              </li>
+              <li><compClass>CompColorable</compClass></li>
+              <li Class="DubsBadHygiene.CompProperties_Pipe">
+                <mode>Sewage</mode>
+              </li>
+              <li Class="DubsBadHygiene.CompProperties_Blockage"/>
+              <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>75</basePowerConsumption>
+              </li>
+              <li Class="CompProperties_Flickable"/>
+            </comps>
+          </value>
+        </li>
+		
+		<li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="UFLI_Toilet_Smart_golden"]/thingClass</xpath>
+          <value><thingClass>DubsBadHygiene.Building_AdvToilet</thingClass></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="UFLI_Toilet_Smart_golden"]</xpath>
+          <value>
+            <comps>
+              <li Class="CompProperties_Forbiddable"/>
+              <li><compClass>CompQuality</compClass></li>
+              <li Class="CompProperties_Art">
+                <nameMaker>NamerArtFurniture</nameMaker>
+                <descriptionMaker>ArtDescription_Furniture</descriptionMaker>
+                <minQualityForArtistic>Excellent</minQualityForArtistic>
+              </li>
+              <li><compClass>CompColorable</compClass></li>
+              <li Class="DubsBadHygiene.CompProperties_Pipe">
+                <mode>Sewage</mode>
+              </li>
+              <li Class="DubsBadHygiene.CompProperties_Blockage"/>
+              <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>75</basePowerConsumption>
+              </li>
+              <li Class="CompProperties_Flickable"/>
+            </comps>
+          </value>
+        </li>
+
+
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="UFLI_Shower"]/thingClass</xpath>
+          <value><thingClass>DubsBadHygiene.Building_PowerShower</thingClass></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="UFLI_Shower"]</xpath>
+          <value>
+            <comps>
+              <li Class="CompProperties_Forbiddable"/>
+              <li><compClass>CompQuality</compClass></li>
+              <li Class="CompProperties_Art">
+                <nameMaker>NamerArtFurniture</nameMaker>
+                <descriptionMaker>ArtDescription_Furniture</descriptionMaker>
+                <minQualityForArtistic>Excellent</minQualityForArtistic>
+              </li>
+              <li><compClass>CompColorable</compClass></li>
+              <li Class="DubsBadHygiene.CompProperties_Pipe">
+                <mode>Sewage</mode>
+              </li>
+              <li Class="DubsBadHygiene.CompProperties_Blockage"/>
+              <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>75</basePowerConsumption>
+              </li>
+              <li Class="CompProperties_Flickable"/>
+            </comps>
+          </value>
+        </li>
+
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="UFLI_Bathtub"]/thingClass</xpath>
+          <value><thingClass>DubsBadHygiene.Building_bath</thingClass></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="UFLI_Bathtub"]</xpath>
+          <value>
+            <comps>
+              <li Class="CompProperties_Forbiddable"/>
+              <li><compClass>CompQuality</compClass></li>
+              <li Class="CompProperties_Art">
+                <nameMaker>NamerArtFurniture</nameMaker>
+                <descriptionMaker>ArtDescription_Furniture</descriptionMaker>
+                <minQualityForArtistic>Excellent</minQualityForArtistic>
+              </li>
+              <li><compClass>CompColorable</compClass></li>
+              <li Class="DubsBadHygiene.CompProperties_Pipe">
+                <mode>Sewage</mode>
+              </li>
+              <li Class="DubsBadHygiene.CompProperties_Blockage"/>
+            </comps>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="UFLI_Bathtub"]</xpath>
+          <value>
+            <modExtensions>
+              <li Class="DubsBadHygiene.BathHeaterExt">
+                <HeatSources>
+                  <li>Campfire</li>
+                  <li>LogBoiler</li>
+                </HeatSources>
+              </li>
+            </modExtensions>
+          </value>
+        </li>
+
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="UFLI_BathroomSink"]/thingClass</xpath>
+          <value><thingClass>DubsBadHygiene.Building_basin</thingClass></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="UFLI_BathroomSink"]</xpath>
+          <value>
+            <comps>
+              <li Class="CompProperties_Forbiddable"/>
+              <li><compClass>CompQuality</compClass></li>
+              <li Class="CompProperties_Art">
+                <nameMaker>NamerArtFurniture</nameMaker>
+                <descriptionMaker>ArtDescription_Furniture</descriptionMaker>
+                <minQualityForArtistic>Excellent</minQualityForArtistic>
+              </li>
+              <li><compClass>CompColorable</compClass></li>
+              <li Class="DubsBadHygiene.CompProperties_Pipe">
+                <mode>Sewage</mode>
+              </li>
+              <li Class="DubsBadHygiene.CompProperties_Blockage"/>
+            </comps>
+          </value>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>

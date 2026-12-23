@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_UFRecipes_WorkerProjectionImplant.label>制作联合全息控制终端</Make_UFRecipes_WorkerProjectionImplant.label>
+  <Make_UFRecipes_WorkerProjectionImplant.description>制作联合全息控制终端。</Make_UFRecipes_WorkerProjectionImplant.description>
+  <Make_UFRecipes_WorkerProjectionImplant.jobString>正在制作联合全息控制终端。</Make_UFRecipes_WorkerProjectionImplant.jobString>
+  
+  <Remove_UFRecipes_WorkerProjectionImplant.label>移除联合全息控制终端</Remove_UFRecipes_WorkerProjectionImplant.label>
+  <Remove_UFRecipes_WorkerProjectionImplant.description>移除联合全息控制终端</Remove_UFRecipes_WorkerProjectionImplant.description>
+  <Remove_UFRecipes_WorkerProjectionImplant.jobString>移除联合全息控制终端</Remove_UFRecipes_WorkerProjectionImplant.jobString>
+</LanguageData>

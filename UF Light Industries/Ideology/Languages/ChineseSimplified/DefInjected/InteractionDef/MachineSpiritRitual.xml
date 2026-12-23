@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UF_MachineSpiritInvocation.label>二进制祷文</UF_MachineSpiritInvocation.label>
+  <UF_MachineSpiritInvocation.logRulesInitiator.rulesStrings><li>r_logentry->[INITIATOR_nameDef]向[RECIPIENT_nameDef]吟诵了二进制祷文。</li></UF_MachineSpiritInvocation.logRulesInitiator.rulesStrings>
+</LanguageData>

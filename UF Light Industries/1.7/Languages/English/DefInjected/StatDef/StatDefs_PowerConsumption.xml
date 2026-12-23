@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <UFRecipes_PowerConsumption.label>recipe power consumption</UFRecipes_PowerConsumption.label>
+  <UFRecipes_PowerConsumption.description>The amount of power consumed by the recipe.</UFRecipes_PowerConsumption.description>
+  <UFRecipes_PowerConsumption.formatString>{0} W</UFRecipes_PowerConsumption.formatString>
+  
+  <UFRecipes_PowerConsumptionMultiplier.label>recipe power consumption multiplier</UFRecipes_PowerConsumptionMultiplier.label>
+  <UFRecipes_PowerConsumptionMultiplier.description>The post-processing multiplier for recipe power consumption.</UFRecipes_PowerConsumptionMultiplier.description>
+  
+</LanguageData>

@@ -1,0 +1,5 @@
+1.联合围墙贴图参考了VFE建筑的贴图
+2.部分设计参考了太空家具，SCIFI家具，LTS家具，塔林家具
+
+1. UF wall textures reference VFE architectural textures
+2. Some designs reference space Base furniture, SCIFI furniture, LTS furniture, and Daily furniture.

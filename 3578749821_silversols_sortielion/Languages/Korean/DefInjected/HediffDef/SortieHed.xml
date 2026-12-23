@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-
-  <ST01connect.label>연결 :  ST-01</ST01connect.label>
-  <ST01connect.description>궤도 위에서 대기중인 ST-01의 본체가 이 메카노이드의 연산을 대신합니다.</ST01connect.description>
-  <ST01connect.stages.0.label>동기화</ST01connect.stages.0.label>
-
-</LanguageData>

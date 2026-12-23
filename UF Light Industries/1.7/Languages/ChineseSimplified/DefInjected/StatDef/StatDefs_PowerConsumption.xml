@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <UFRecipes_PowerConsumption.label>配方电力消耗</UFRecipes_PowerConsumption.label>
+  <UFRecipes_PowerConsumption.description>该配方所需消耗的电力。</UFRecipes_PowerConsumption.description>
+  <UFRecipes_PowerConsumption.formatString>{0} W</UFRecipes_PowerConsumption.formatString>
+  
+  <UFRecipes_PowerConsumptionMultiplier.label>配方电力消耗乘数</UFRecipes_PowerConsumptionMultiplier.label>
+  <UFRecipes_PowerConsumptionMultiplier.description>配方电力消耗的后处理乘数。</UFRecipes_PowerConsumptionMultiplier.description>
+  
+</LanguageData>

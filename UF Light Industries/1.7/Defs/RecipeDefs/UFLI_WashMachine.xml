@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef>
+    <defName>UFLI_WashApparel_Recipe</defName>
+    <label>wash apparel</label>
+    <description>Wash a piece of apparel to remove the 'tainted' tag.</description>
+    <jobString>Washing apparel.</jobString>
+    <workerClass>UFLIFB.Recipe_WashApparel</workerClass>
+    <workAmount>120</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Apparel</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+
+    <fixedIngredientFilter>
+      <categories>
+        <li>Apparel</li>
+      </categories>
+      <specialFiltersToDisallow>
+        <li>AllowNonDeadmansApparel</li>
+      </specialFiltersToDisallow>
+      <specialFiltersToAllow>
+        <li>AllowDeadmansApparel</li>
+      </specialFiltersToAllow>
+    </fixedIngredientFilter>
+
+    <defaultIngredientFilter>
+      <categories>
+        <li>Apparel</li>
+      </categories>
+      <specialFiltersToDisallow>
+        <li>AllowNonDeadmansApparel</li>
+      </specialFiltersToDisallow>
+      <specialFiltersToAllow>
+        <li>AllowDeadmansApparel</li>
+      </specialFiltersToAllow>
+    </defaultIngredientFilter>
+
+    <recipeUsers>
+      <li>UFLI_WashingMachine</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>UFLI_WashWeapon_Recipe</defName>
+    <label>Wash Weapon</label>
+    <description>Force the Catgirl slave in the washing machine to scrape off the "biocoded weapon" label with its claws.</description>
+    <jobString>Washing weapon</jobString>
+    <workerClass>UFLIFB.Recipe_WashApparel</workerClass>
+    <workAmount>120</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Weapons</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+
+    <fixedIngredientFilter>
+      <categories>
+        <li>Weapons</li>
+      </categories>
+      <specialFiltersToDisallow>
+        <li>AllowNonBiocodedWeapons</li>
+      </specialFiltersToDisallow>
+      <specialFiltersToAllow>
+        <li>AllowBiocodedWeapons</li>
+      </specialFiltersToAllow>
+    </fixedIngredientFilter>
+
+    <defaultIngredientFilter>
+      <categories>
+        <li>Weapons</li>
+      </categories>
+      <specialFiltersToDisallow>
+        <li>AllowNonBiocodedWeapons</li>
+      </specialFiltersToDisallow>
+      <specialFiltersToAllow>
+        <li>AllowBiocodedWeapons</li>
+      </specialFiltersToAllow>
+    </defaultIngredientFilter>
+
+    <recipeUsers>
+      <li>UFLI_WashingMachine</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>UFLI_SetQualityApparel_Recipe</defName>
+    <label>Upgrade Apparel</label>
+    <description>Force the Dwarf slave in the washing machine to upgrade an apparel item to legendary quality.</description>
+    <jobString>Upgrading apparel</jobString>
+    <workerClass>UFLIFB.Recipe_SetQualityApparel</workerClass>
+    <workAmount>120</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Apparel</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+
+    <fixedIngredientFilter>
+      <categories>
+        <li>Apparel</li>
+      </categories>
+      <allowedQualities>
+        <min>Awful</min>
+        <max>Masterwork</max>
+      </allowedQualities>
+      <specialFiltersToDisallow>
+        <li>UFLI_AllowNonWashableApparel</li>
+      </specialFiltersToDisallow>
+    </fixedIngredientFilter>
+
+    <defaultIngredientFilter>
+      <categories>
+        <li>Apparel</li>
+      </categories>
+      <allowedQualities>
+        <min>Awful</min>
+        <max>Masterwork</max>
+      </allowedQualities>
+      <specialFiltersToDisallow>
+        <li>UFLI_AllowNonWashableApparel</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+
+    <recipeUsers>
+      <li>UFLI_WashingMachine</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  
+  <RecipeDef>
+    <defName>UFLI_SetQualityWeapons_Recipe</defName>
+    <label>Upgrade Weapon</label>
+    <description>Force the rat girl slave in the washing machine to upgrade a weapon to legendary quality.</description>
+    <jobString>Upgrading weapon</jobString>
+    <workerClass>UFLIFB.Recipe_SetQualityApparel</workerClass>
+    <workAmount>120</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Weapons</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+
+    <fixedIngredientFilter>
+      <categories>
+        <li>Weapons</li>
+      </categories>
+      <allowedQualities>
+        <min>Awful</min>
+        <max>Masterwork</max>
+      </allowedQualities>
+      <specialFiltersToDisallow>
+        <li>UFLI_AllowNonWashableWeapons</li>
+      </specialFiltersToDisallow>
+    </fixedIngredientFilter>
+
+    <defaultIngredientFilter>
+      <categories>
+        <li>Weapons</li>
+      </categories>
+      <allowedQualities>
+        <min>Awful</min>
+        <max>Masterwork</max>
+      </allowedQualities>
+      <specialFiltersToDisallow>
+        <li>UFLI_AllowNonWashableWeapons</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+
+    <recipeUsers>
+      <li>UFLI_WashingMachine</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>

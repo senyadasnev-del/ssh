@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <WorkGiverDef>
+        <defName>UF_DoBillsSuperWorkbench</defName>
+        <giverClass>UFRecipes.WorkGiver_DoSuperWorkbenchBill</giverClass>
+        <workType>Crafting</workType>
+        <priorityInType>115</priorityInType>
+        <fixedBillGiverDefs>
+            <li>UFLlA0Tome</li>
+        </fixedBillGiverDefs>
+        <verb>work at</verb>
+        <gerund>working at</gerund>
+        <requiredCapacities>
+            <li>Manipulation</li>
+        </requiredCapacities>
+        <prioritizeSustains>true</prioritizeSustains>
+    </WorkGiverDef>
+
+</Defs>

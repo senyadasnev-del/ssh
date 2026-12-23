@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFLIFB_SettingsCategory>联合轻工设置</UFLIFB_SettingsCategory>
+  <UFLIFB_DisableStuffColorMask>禁用已标记家具的材料染色遮罩</UFLIFB_DisableStuffColorMask>
+  <UFLIFB_DisableStuffColorMaskDesc>启用后，带有 UFLIFB.StuffColorDisableExtension 的建筑会忽略材料带来的绘制颜色。</UFLIFB_DisableStuffColorMaskDesc>
+  
+  <Holographic.LabelNext>“切换影像”</Holographic.LabelNext>
+  <Holographic.DescNext>“手动切换到下一个全息影像。”</Holographic.DescNext>
+  <Holographic.LabelAutoplay>“自动循环”</Holographic.LabelAutoplay>
+  <Holographic.DescAutoplay>“开启或关闭自动循环播放。”</Holographic.DescAutoplay>
+  <Holographic.DisableReasonNoPower>“全息投影供电不足！”</Holographic.DisableReasonNoPower>
+  <Holographic.DisableReasonChanging>“正在切换全息投影。”</Holographic.DisableReasonChanging>
+	
+  <UFLIFB_IdeoReformatterStart>开始洗脑</UFLIFB_IdeoReformatterStart>
+  <UFLIFB_IdeoReformatterStartDesc>准备让 {0} 重塑一名角色。建成后每次处理不消耗材料。\n\n耗时：{1}</UFLIFB_IdeoReformatterStartDesc>
+  <UFLIFB_IdeoReformatterInsertDesc>选择一名殖民者、奴隶或囚犯放入 {0}。</UFLIFB_IdeoReformatterInsertDesc>
+  <UFLIFB_IdeoReformatterCancel>取消洗脑</UFLIFB_IdeoReformatterCancel>
+  <UFLIFB_IdeoReformatterCancelDesc>取消当前洗脑流程，并弹出内部角色。</UFLIFB_IdeoReformatterCancelDesc>
+  <UFLIFB_IdeoReformatterNotStarted>洗脑仪尚未启动。</UFLIFB_IdeoReformatterNotStarted>
+  <UFLIFB_IdeoReformatterWaitingForPawn>正在等待放入角色。</UFLIFB_IdeoReformatterWaitingForPawn>
+  <UFLIFB_IdeoReformatterNoPrimaryIdeo>殖民地没有主要意识形态。</UFLIFB_IdeoReformatterNoPrimaryIdeo>
+  <UFLIFB_IdeoReformatterPawnHasNoIdeo>{PAWN_nameDef} 没有可重塑的意识形态。</UFLIFB_IdeoReformatterPawnHasNoIdeo>
+  <UFLIFB_IdeoReformatterNoPawns>没有可重塑的角色。</UFLIFB_IdeoReformatterNoPawns>
+  <UFLIFB_IdeoReformatterChooseStatusTitle>洗脑完成</UFLIFB_IdeoReformatterChooseStatusTitle>
+  <UFLIFB_IdeoReformatterChooseStatusText>{PAWN_nameDef} 已改信殖民地主要意识形态，并且不再死忠。\n\n选择其最终身份。</UFLIFB_IdeoReformatterChooseStatusText>
+  <UFLIFB_IdeoReformatterStatusColonist>殖民者</UFLIFB_IdeoReformatterStatusColonist>
+  <UFLIFB_IdeoReformatterStatusSlave>奴隶</UFLIFB_IdeoReformatterStatusSlave>
+  <UFLIFB_IdeoReformatterStatusUnchanged>不变</UFLIFB_IdeoReformatterStatusUnchanged>
+  <UFLIFB_IdeoReformatterOutcomeColonistMessage>{PAWN_nameDef} 已作为殖民者加入。</UFLIFB_IdeoReformatterOutcomeColonistMessage>
+  <UFLIFB_IdeoReformatterOutcomeSlaveMessage>{PAWN_nameDef} 已被奴役。</UFLIFB_IdeoReformatterOutcomeSlaveMessage>
+  <UFLIFB_IdeoReformatterOutcomeUnchangedMessage>{PAWN_nameDef} 的身份保持不变。</UFLIFB_IdeoReformatterOutcomeUnchangedMessage>
+</LanguageData>

@@ -1,0 +1,828 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BedWithQualityBase" Name="UFLI_Bed">
+    <defName>UFLI_Bed</defName>
+    <label>UF Bed</label>
+    <description>This ultra-comfortable smart bed features a fully adaptive adjustment system. The mattress firmness can be customized to your liking, and it also has a lift function, allowing you to watch TV in bed comfortably. The intelligent thermostatic blanket automatically adjusts the temperature based on your body's sensation. Most importantly, it comes with high-tech assistive devices (eye mask and earplugs) to prevent you from being disturbed by others. Since its release, this bed has been observed to increase the overall rate of people staying in bed by 200%.\n\n&lt;color=#FFAA00>&lt;i>Sleep protection: Users cannot be disturbed by others during sleep&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>Thermoregulated sleep: Maintains optimal temperature during sleep, preventing overheating or chilling&lt;/i>&lt;/color></description>
+    <graphicData>
+      <texPath>Things/Building/BedRoom/UFLI_Bed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2,2)</drawSize>
+	  <drawOffsetSouth>(0,0,0.05)</drawOffsetSouth>
+	  <drawOffsetNorth>(0,0,-0.1)</drawOffsetNorth>
+      <damageData>
+        <rect>(0,0.05,1,1.95)</rect>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <Beauty>5</Beauty>
+	  <Comfort>1.0</Comfort>
+      <WorkToBuild>800</WorkToBuild>
+      <Mass>45</Mass>
+      <BedRestEffectiveness>1.8</BedRestEffectiveness>
+	  <ImmunityGainSpeedFactor>2.0</ImmunityGainSpeedFactor>
+      <MedicalTendQualityOffset>0.30</MedicalTendQualityOffset>
+      <SurgerySuccessChanceFactor>1.4</SurgerySuccessChanceFactor>
+      <BirthRitualQualityOffset MayRequire="Ludeon.RimWorld.Biotech">7</BirthRitualQualityOffset>
+    </statBases>
+    <size>(1,2)</size>
+    <costList>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+	<stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>80</costStuffCount>
+    <designationHotKey>Misc2</designationHotKey>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <uiOrder>1560</uiOrder>
+    <building>
+      <paintable>true</paintable>
+	  <bed_healPerDay>15</bed_healPerDay>
+    </building>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps>
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/BedRoom/UFLI_Bed_light</texPath>
+			<drawSize>(2,2)</drawSize>
+      		<graphicClass>Graphic_Multi</graphicClass>
+      		<drawOffsetSouth>(0,0,0.05)</drawOffsetSouth>
+	  		<drawOffsetNorth>(0,0,-0.1)</drawOffsetNorth>
+      		<drawOffsetWest>(0,0,0)</drawOffsetWest>
+      		<drawOffsetEast>(0,0,0)</drawOffsetEast>
+		</graphicDataExtra>
+	  </li>
+	  <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>VitalsMonitor</li>
+		  <li MayRequire="VanillaExpanded.VFEMedical">Facility_VitalsCentre</li>
+          <li MayRequire="VanillaExpanded.VFEMedical">Facility_IVDrip</li>
+          <li>EndTable</li>
+          <li>Dresser</li>
+		  <li>UFLI_CabinetA</li>
+		  <li>UFLI_CabinetB</li>
+		  <li>UFLI_CabinetC</li>
+		  <li>UFLI_CabinetD</li>
+		  <li>UFLI_CabinetE</li> 
+		  <li>UFLI_CabinetF</li> 
+		  <li>UFLI_Endtable</li>
+		  <li>UFLI_Floorlight</li>
+		  <li MayRequire="adaptive.storage.framework">UFLI_Wardrobe_AS</li>
+		  <li MayRequire="adaptive.storage.framework">UFLI_Bookshelf_AS</li>
+          <li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
+        </linkableFacilities>
+      </li>
+    </comps>
+	
+	<modExtensions>
+		<li Class="UFLIFB.SmartBedProperties">
+			<preventsDisturbedSleep>true</preventsDisturbedSleep>
+			<preventsTemperatureThoughts>true</preventsTemperatureThoughts>
+		</li>
+	</modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BedWithQualityBase" Name="UFLI_DoubleBed">
+    <defName>UFLI_DoubleBed</defName>
+    <label>UF Double Bed</label>
+    <description>This ultra-comfortable smart bed features a fully adaptive adjustment system. The mattress firmness can be customized to your liking, and it also has a lift function, allowing you to watch TV in bed comfortably. The intelligent thermostatic blanket automatically adjusts the temperature based on your body's sensation. Most importantly, it comes with high-tech assistive devices (eye mask and earplugs) to prevent you from being disturbed by others. Since its release, this bed has been observed to increase the overall rate of people staying in bed by 200%.\n\n&lt;color=#FFAA00>&lt;i>Sleep protection: Users cannot be disturbed by others during sleep&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>Thermoregulated sleep: Maintains optimal temperature during sleep, preventing overheating or chilling&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>Double beds provide better rest efficiency and comfort than single beds&lt;/i>&lt;/color></description>
+    <graphicData>
+      <texPath>Things/Building/BedRoom/UFLI_DoubleBed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2,2)</drawSize>
+	  <drawOffsetSouth>(0,0,0.05)</drawOffsetSouth>
+	  <drawOffsetNorth>(0,0,-0.1)</drawOffsetNorth>
+      <damageData>
+        <rect>(0,0.05,1,1.95)</rect>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <Beauty>10</Beauty>
+	  <Comfort>1.1</Comfort>
+      <WorkToBuild>1200</WorkToBuild>
+      <Mass>90</Mass>
+      <BedRestEffectiveness>1.85</BedRestEffectiveness>
+	  <ImmunityGainSpeedFactor>2.0</ImmunityGainSpeedFactor>
+      <MedicalTendQualityOffset>0.30</MedicalTendQualityOffset>
+      <SurgerySuccessChanceFactor>1.4</SurgerySuccessChanceFactor>
+      <BirthRitualQualityOffset MayRequire="Ludeon.RimWorld.Biotech">7</BirthRitualQualityOffset>
+    </statBases>
+    <size>(2,2)</size>
+    <costList>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+	<stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>160</costStuffCount>
+    <designationHotKey>Misc3</designationHotKey>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <uiOrder>1560</uiOrder>
+    <building>
+      <paintable>true</paintable>
+	  <bed_healPerDay>15</bed_healPerDay>
+    </building>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps>
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/BedRoom/UFLI_DoubleBed_light</texPath>
+			<drawSize>(2,2)</drawSize>
+      		<graphicClass>Graphic_Multi</graphicClass>
+      		<drawOffsetSouth>(0,0,0.05)</drawOffsetSouth>
+	  		<drawOffsetNorth>(0,0,-0.1)</drawOffsetNorth>
+      		<drawOffsetWest>(0,0,0)</drawOffsetWest>
+      		<drawOffsetEast>(0,0,0)</drawOffsetEast>
+		</graphicDataExtra>
+	  </li>
+	  <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>VitalsMonitor</li>
+		  <li MayRequire="VanillaExpanded.VFEMedical">Facility_VitalsCentre</li>
+          <li MayRequire="VanillaExpanded.VFEMedical">Facility_IVDrip</li>
+          <li>EndTable</li>
+          <li>Dresser</li>
+		  <li>UFLI_CabinetA</li>
+		  <li>UFLI_CabinetB</li>
+		  <li>UFLI_CabinetC</li>
+		  <li>UFLI_CabinetD</li>
+		  <li>UFLI_CabinetE</li> 
+		  <li>UFLI_CabinetF</li> 
+		  <li>UFLI_Endtable</li>
+		  <li>UFLI_Floorlight</li>
+		  <li MayRequire="adaptive.storage.framework">UFLI_Wardrobe_AS</li>
+		  <li MayRequire="adaptive.storage.framework">UFLI_Bookshelf_AS</li>
+          <li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
+        </linkableFacilities>
+      </li>
+    </comps>
+	
+	<modExtensions>
+		<li Class="UFLIFB.SmartBedProperties">
+			<preventsDisturbedSleep>true</preventsDisturbedSleep>
+			<preventsTemperatureThoughts>true</preventsTemperatureThoughts>
+		</li>
+	</modExtensions>
+  </ThingDef>
+  
+  <ThingDef ParentName="BedWithQualityBase" Name="UFLI_TripleBed">
+    <defName>UFLI_TripleBed</defName>
+    <label>UF Triple Bed</label>
+    <description>Why you guys require a triple bed?\n\n&lt;color=#FFAA00>&lt;i>Sleep protection: Users cannot be disturbed by others during sleep&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>Thermoregulated sleep: Maintains optimal temperature during sleep, preventing overheating or chilling&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>Double beds provide better rest efficiency and comfort than single beds&lt;/i>&lt;/color></description>
+    <graphicData>
+      <texPath>Things/Building/BedRoom/UFLI_TripleBed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(3.1,2)</drawSize>
+	  <drawOffsetSouth>(0,0,0.05)</drawOffsetSouth>
+	  <drawOffsetNorth>(0,0,-0.1)</drawOffsetNorth>
+	  <drawOffsetWest>(0,0,0)</drawOffsetWest>
+      <drawOffsetEast>(0,0,0)</drawOffsetEast>
+      <damageData>
+        <rect>(0,0.05,1,1.95)</rect>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <Beauty>10</Beauty>
+	  <Comfort>1.1</Comfort>
+      <WorkToBuild>1400</WorkToBuild>
+      <Mass>120</Mass>
+      <BedRestEffectiveness>1.85</BedRestEffectiveness>
+	  <ImmunityGainSpeedFactor>2.0</ImmunityGainSpeedFactor>
+      <MedicalTendQualityOffset>0.30</MedicalTendQualityOffset>
+      <SurgerySuccessChanceFactor>1.4</SurgerySuccessChanceFactor>
+      <BirthRitualQualityOffset MayRequire="Ludeon.RimWorld.Biotech">7</BirthRitualQualityOffset>
+    </statBases>
+    <size>(3,2)</size>
+    <costList>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+	<stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>240</costStuffCount>
+    <designationHotKey>Misc3</designationHotKey>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <uiOrder>1560</uiOrder>
+    <building>
+      <paintable>true</paintable>
+	  <bed_healPerDay>15</bed_healPerDay>
+    </building>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps>
+	  <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>VitalsMonitor</li>
+		  <li MayRequire="VanillaExpanded.VFEMedical">Facility_VitalsCentre</li>
+          <li MayRequire="VanillaExpanded.VFEMedical">Facility_IVDrip</li>
+          <li>EndTable</li>
+          <li>Dresser</li>
+		  <li>UFLI_CabinetA</li>
+		  <li>UFLI_CabinetB</li>
+		  <li>UFLI_CabinetC</li>
+		  <li>UFLI_CabinetD</li>
+		  <li>UFLI_CabinetE</li> 
+		  <li>UFLI_CabinetF</li> 
+		  <li>UFLI_Endtable</li>
+		  <li>UFLI_Floorlight</li>
+		  <li MayRequire="adaptive.storage.framework">UFLI_Wardrobe_AS</li>
+		  <li MayRequire="adaptive.storage.framework">UFLI_Bookshelf_AS</li>
+          <li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
+        </linkableFacilities>
+      </li>
+    </comps>
+	
+	<modExtensions>
+		<li Class="UFLIFB.SmartBedProperties">
+			<preventsDisturbedSleep>true</preventsDisturbedSleep>
+			<preventsTemperatureThoughts>true</preventsTemperatureThoughts>
+		</li>
+	</modExtensions>
+  </ThingDef>
+  
+  <ThingDef ParentName="BedWithQualityBase" Name="UFLI_4PBed">
+    <defName>UFLI_4PBed</defName>
+    <label>UF Four-Person Bed</label>
+    <description>Heresy!\n\n&lt;color=#FFAA00>&lt;i>Sleep protection: Users cannot be disturbed by others during sleep&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>Thermoregulated sleep: Maintains optimal temperature during sleep, preventing overheating or chilling&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>Double beds provide better rest efficiency and comfort than single beds&lt;/i>&lt;/color></description>
+    <graphicData>
+      <texPath>Things/Building/BedRoom/UFLI_4PBed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(4.3,2)</drawSize>
+	  <drawOffsetSouth>(0,0,0.05)</drawOffsetSouth>
+	  <drawOffsetNorth>(0,0,-0.1)</drawOffsetNorth>
+	  <drawOffsetWest>(0,0,0.10)</drawOffsetWest>
+      <drawOffsetEast>(0,0,0.10)</drawOffsetEast>
+      <damageData>
+        <rect>(0,0.05,1,1.95)</rect>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <Beauty>10</Beauty>
+	  <Comfort>1.1</Comfort>
+      <WorkToBuild>1400</WorkToBuild>
+      <Mass>120</Mass>
+      <BedRestEffectiveness>1.85</BedRestEffectiveness>
+	  <ImmunityGainSpeedFactor>2.0</ImmunityGainSpeedFactor>
+      <MedicalTendQualityOffset>0.30</MedicalTendQualityOffset>
+      <SurgerySuccessChanceFactor>1.4</SurgerySuccessChanceFactor>
+      <BirthRitualQualityOffset MayRequire="Ludeon.RimWorld.Biotech">7</BirthRitualQualityOffset>
+    </statBases>
+    <size>(4,2)</size>
+    <costList>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+	<stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>320</costStuffCount>
+    <designationHotKey>Misc3</designationHotKey>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <uiOrder>1560</uiOrder>
+    <building>
+      <paintable>true</paintable>
+	  <bed_healPerDay>15</bed_healPerDay>
+    </building>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps>
+	  <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>VitalsMonitor</li>
+		  <li MayRequire="VanillaExpanded.VFEMedical">Facility_VitalsCentre</li>
+          <li MayRequire="VanillaExpanded.VFEMedical">Facility_IVDrip</li>
+          <li>EndTable</li>
+          <li>Dresser</li>
+		  <li>UFLI_CabinetA</li>
+		  <li>UFLI_CabinetB</li>
+		  <li>UFLI_CabinetC</li>
+		  <li>UFLI_CabinetD</li>
+		  <li>UFLI_CabinetE</li> 
+		  <li>UFLI_CabinetF</li> 
+		  <li>UFLI_Endtable</li>
+		  <li>UFLI_Floorlight</li>
+		  <li MayRequire="adaptive.storage.framework">UFLI_Wardrobe_AS</li>
+		  <li MayRequire="adaptive.storage.framework">UFLI_Bookshelf_AS</li>
+          <li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
+        </linkableFacilities>
+      </li>
+    </comps>
+	
+	<modExtensions>
+		<li Class="UFLIFB.SmartBedProperties">
+			<preventsDisturbedSleep>true</preventsDisturbedSleep>
+			<preventsTemperatureThoughts>true</preventsTemperatureThoughts>
+		</li>
+	</modExtensions>
+  </ThingDef>
+  
+    <ThingDef ParentName="AnimalBedFurnitureBase">
+    <defName>UF_Petbed</defName>
+    <label>UF Pet bed</label>
+    <description>A soft bed for animals to sleep on. Fits any animal.</description>
+    <graphicData>
+      <texPath>Things/Building/BedRoom/UFLI_Petbed</texPath>
+      <graphicClass>Graphic_Single</graphicClass> 
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.3</drawSize>
+	  <drawOffset>(0,0,0)</drawOffset>
+    </graphicData>
+    <uiIconScale>0.80</uiIconScale>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>40</costStuffCount>
+	<costList>
+      <Steel>10</Steel>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Soft_Small</destroySound>
+    </building>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Flammability>0.1</Flammability>
+      <WorkToBuild>400</WorkToBuild>
+      <Mass>5</Mass>
+      <BedRestEffectiveness>1</BedRestEffectiveness>
+      <Comfort>1</Comfort>
+      <ImmunityGainSpeedFactor>2</ImmunityGainSpeedFactor>
+      <SurgerySuccessChanceFactor>1.1</SurgerySuccessChanceFactor>
+    </statBases>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <uiOrder>1560</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="SansComfortBedBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>UFLI_Crib</defName>
+    <label>UF Crib</label>
+    <description>The manufacturer of this crib is the same company that produces pet beds.</description>
+    <graphicData> 
+      <texPath>Things/Building/BedRoom/UFLI_Crib</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+	<altitudeLayer>Building</altitudeLayer>
+    <statBases>
+      <BirthRitualQualityOffset MayRequire="Ludeon.RimWorld.Biotech">0</BirthRitualQualityOffset>
+      <MaxHitPoints>250</MaxHitPoints>
+	  <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <WorkToBuild>500</WorkToBuild>
+      <Mass>15</Mass>
+      <BedRestEffectiveness>1.5</BedRestEffectiveness> 
+    </statBases>
+    <size>(1,1)</size> 
+    <costStuffCount>20</costStuffCount>
+	<costList>
+	  <Steel>5</Steel>
+    </costList>
+    <uiOrder>1560</uiOrder>
+    <building> 
+      <bed_maxBodySize>0.25</bed_maxBodySize> 
+      <bed_showSleeperBody>True</bed_showSleeperBody>
+      <bed_emptyCountsForBarracks>false</bed_emptyCountsForBarracks>
+      <bed_crib>True</bed_crib> 
+      <bed_pawnDrawOffset>-0.15</bed_pawnDrawOffset> 
+      <bed_DisplayOwnerType>false</bed_DisplayOwnerType>
+      <paintable>true</paintable>
+    </building>
+	<comps> 
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
+        </linkableFacilities>
+      </li>
+    </comps>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite> 
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_CabinetA</defName> 
+    <label>UF Employee Wardrobe</label>
+    <description>Standard wardrobe for corporate employees and ship crew, also capable of storing some personal items, though supervisors know all locker combinations.</description> 
+    <surfaceType>Item</surfaceType> 
+    <graphicData>
+      <texPath>Things/Building/BedRoom/UFLI_CabinetA</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.45,2.45)</drawSize>
+	  <drawOffsetNorth>(0,0,0.5)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.6)</drawOffsetSouth>
+      <drawOffsetWest>(0.05,0,0.30)</drawOffsetWest>
+      <drawOffsetEast>(-0.05,0,0.30)</drawOffsetEast>
+    </graphicData>
+	<altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+	<uiIconScale>0.8</uiIconScale>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints>
+      <WorkToBuild>500</WorkToBuild> 
+      <Mass>20</Mass> 
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+    </statBases>
+    <pathCost>30</pathCost>
+	<castEdgeShadows>True</castEdgeShadows>
+	<fillPercent>0.40</fillPercent>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<size>(2,1)</size> 
+	<stuffCategories> 
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>30</costStuffCount> 
+	<building> 
+	  <paintable>true</paintable> 
+    </building>
+    <placeWorkers> 
+      <li>PlaceWorker_ShowFacilitiesConnections</li> 
+    </placeWorkers>
+    <comps> 
+      <li Class="CompProperties_Facility"> 
+        <statOffsets> 
+          <Comfort>0.05</Comfort> 
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+		<maxDistance>6</maxDistance>
+      </li>
+    </comps>
+	
+	<modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+	
+	<constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <uiOrder>1561</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_CabinetB</defName> 
+    <label>UF Wardrobe</label>
+    <description>A combination of tall and short wardrobes. The tall unit provides ample hanging space for garments and happens to be just spacious enough to hide a person inside.</description> 
+    <surfaceType>Item</surfaceType> 
+    <graphicData>
+      <texPath>Things/Building/BedRoom/UFLI_CabinetB</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.45,2.45)</drawSize>
+	  <drawOffsetNorth>(0,0,0.5)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.6)</drawOffsetSouth>
+      <drawOffsetWest>(0.07,0,0.25)</drawOffsetWest>
+      <drawOffsetEast>(-0.07,0,0.25)</drawOffsetEast>
+    </graphicData>
+	<altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+	<uiIconScale>0.8</uiIconScale>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>500</WorkToBuild> 
+      <Mass>15</Mass> 
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+    </statBases>
+    <pathCost>30</pathCost>
+	<castEdgeShadows>True</castEdgeShadows>
+	<fillPercent>0.40</fillPercent>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<size>(2,1)</size> 
+	<stuffCategories> 
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount> 
+	<building> 
+	  <paintable>true</paintable> 
+    </building>
+    <placeWorkers> 
+      <li>PlaceWorker_ShowFacilitiesConnections</li> 
+    </placeWorkers>
+    <comps> 
+      <li Class="CompProperties_Facility"> 
+        <statOffsets> 
+          <Comfort>0.05</Comfort> 
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+		<maxDistance>6</maxDistance>
+      </li>
+    </comps>
+	
+	<modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+	
+	<constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <uiOrder>1561</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_CabinetC</defName> 
+    <label>UF Cabinet</label>
+    <description>Built upon the wardrobe design, this variant incorporates an extra display case stocked with面子books and inexpensive handicrafts for presentation purposes.</description> 
+    <surfaceType>Item</surfaceType> 
+    <graphicData>
+      <texPath>Things/Building/BedRoom/UFLI_CabinetC</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.45,2.45)</drawSize>
+	  <drawOffsetNorth>(0,0,0.5)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.6)</drawOffsetSouth>
+      <drawOffsetWest>(0.07,0,0.25)</drawOffsetWest>
+      <drawOffsetEast>(-0.07,0,0.25)</drawOffsetEast>
+    </graphicData>
+	<altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+	<uiIconScale>0.8</uiIconScale>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>500</WorkToBuild> 
+      <Mass>30</Mass> 
+      <Flammability>0.1</Flammability>
+      <Beauty>15</Beauty>
+    </statBases>
+    <pathCost>30</pathCost>
+	<castEdgeShadows>True</castEdgeShadows>
+	<fillPercent>0.40</fillPercent>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<size>(2,1)</size> 
+	<stuffCategories> 
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>35</costStuffCount> 
+	<building> 
+	  <paintable>true</paintable> 
+    </building>
+    <placeWorkers> 
+      <li>PlaceWorker_ShowFacilitiesConnections</li> 
+    </placeWorkers>
+    <comps> 
+      <li Class="CompProperties_Facility"> 
+        <statOffsets> 
+          <Comfort>0.10</Comfort> 
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+		<maxDistance>6</maxDistance>
+      </li>
+    </comps>
+	
+	<modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+	
+	<constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <uiOrder>1561</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_CabinetD</defName> 
+    <label>UF Low cabinet</label>
+    <description>A waist-high low cabinet suitable for displaying items, though if placed in a bedroom, it will most likely end up serving as a clothes pile in the end.</description> 
+    <surfaceType>Item</surfaceType> 
+    <graphicData>
+      <texPath>Things/Building/BedRoom/UFLI_CabinetD</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.45,2.45)</drawSize>
+	  <drawOffsetNorth>(0,0,0.5)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.55)</drawOffsetSouth>
+      <drawOffsetWest>(-0.05,0,0)</drawOffsetWest>
+      <drawOffsetEast>(0.05,0,0)</drawOffsetEast>
+    </graphicData>
+	<altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+	<uiIconScale>0.8</uiIconScale>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints>
+      <WorkToBuild>500</WorkToBuild> 
+      <Mass>12</Mass> 
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+    </statBases>
+    <pathCost>30</pathCost>
+	<castEdgeShadows>True</castEdgeShadows>
+	<fillPercent>0.40</fillPercent>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<size>(2,1)</size> 
+	<stuffCategories> 
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>35</costStuffCount> 
+	<building> 
+	  <paintable>true</paintable> 
+    </building>
+    <placeWorkers> 
+      <li>PlaceWorker_ShowFacilitiesConnections</li> 
+    </placeWorkers>
+    <comps> 
+      <li Class="CompProperties_Facility"> 
+        <statOffsets> 
+          <Comfort>0.05</Comfort> 
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+		<maxDistance>6</maxDistance>
+      </li>
+    </comps>
+	
+	<modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+	
+	<constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <uiOrder>1561</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_CabinetE</defName> 
+    <label>UF Single cabinet</label>
+    <description>A single cabinet for small room.</description> 
+    <surfaceType>Item</surfaceType> 
+    <graphicData>
+      <texPath>Things/Building/BedRoom/UFLI_CabinetE</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.45,2.45)</drawSize>
+	  <drawOffsetNorth>(0,0,0.49)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.60)</drawOffsetSouth>
+      <drawOffsetWest>(0.07,0,0.6)</drawOffsetWest>
+      <drawOffsetEast>(-0.07,0,0.6)</drawOffsetEast>
+    </graphicData>
+	<altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+	<uiIconScale>0.6</uiIconScale>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>350</WorkToBuild> 
+      <Mass>10</Mass> 
+      <Flammability>0.1</Flammability>
+      <Beauty>7</Beauty>
+    </statBases>
+    <pathCost>30</pathCost>
+	<castEdgeShadows>True</castEdgeShadows>
+	<fillPercent>0.40</fillPercent>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<size>(1,1)</size> 
+	<stuffCategories> 
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount> 
+	<building> 
+	  <paintable>true</paintable> 
+    </building>
+    <placeWorkers> 
+      <li>PlaceWorker_ShowFacilitiesConnections</li> 
+    </placeWorkers>
+    <comps> 
+      <li Class="CompProperties_Facility"> 
+        <statOffsets> 
+          <Comfort>0.05</Comfort> 
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+		<maxDistance>6</maxDistance>
+      </li>
+    </comps>
+	
+	<modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+	
+	<constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <uiOrder>1561</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_CabinetF</defName> 
+    <label>UF Book shelf</label>
+    <description>This structure does not function as a door but is designed to block sightlines and divide areas. It can serve as a screen or be used in indoor spaces where an actual door isn't needed but decorative separation is desired (such as partitions between bedrooms and studies).\n\nCan be used as a drape for nobles in the Royalty DLC.</description> 
+    <surfaceType>Item</surfaceType> 
+    <graphicData>
+      <texPath>Things/Building/BedRoom/UFLI_CabinetF</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.45,2.45)</drawSize>
+	  <drawOffsetNorth>(0,0,0.49)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.60)</drawOffsetSouth>
+      <drawOffsetWest>(0.07,0,0.6)</drawOffsetWest>
+      <drawOffsetEast>(-0.07,0,0.6)</drawOffsetEast>
+    </graphicData>
+	<altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+	<uiIconScale>0.6</uiIconScale>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>350</WorkToBuild> 
+      <Mass>10</Mass> 
+      <Flammability>0.1</Flammability>
+      <Beauty>7</Beauty>
+    </statBases>
+    <pathCost>30</pathCost>
+	<castEdgeShadows>True</castEdgeShadows>
+	<fillPercent>0.40</fillPercent>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<size>(1,1)</size> 
+	<stuffCategories> 
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>100</costStuffCount> 
+	<costList>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+	<building> 
+	  <paintable>true</paintable> 
+    </building>
+    <placeWorkers> 
+      <li>PlaceWorker_ShowFacilitiesConnections</li> 
+    </placeWorkers>
+    <comps> 
+	  <li Class="CompProperties_Facility">
+        <statOffsets>
+          <ResearchSpeedFactor>0.08</ResearchSpeedFactor>
+		  <Comfort>0.08</Comfort> 
+        </statOffsets>
+        <maxSimultaneous>4</maxSimultaneous>
+		<maxDistance>8</maxDistance>
+      </li>
+    </comps>
+	
+	<modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+	
+	<constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <uiOrder>1561</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_Endtable</defName> 
+    <label>UF Bedside table</label>
+    <description>The cabinet's perimeter has been reinforced, achieving structural robustness while simultaneously enhancing its lethality against small toe impacts.</description> 
+    <surfaceType>Item</surfaceType> 
+    <graphicData>
+      <texPath>Things/Building/BedRoom/UFLI_Endtable</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(1.2,1.2)</drawSize>
+	  <drawOffsetNorth>(0,0,0.05)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.15)</drawOffsetSouth>
+      <drawOffsetWest>(0,0,0)</drawOffsetWest>
+      <drawOffsetEast>(0,0,0)</drawOffsetEast>
+    </graphicData>
+	<altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+	<uiIconScale>0.8</uiIconScale>
+    <statBases>
+      <MaxHitPoints>90</MaxHitPoints>
+      <WorkToBuild>350</WorkToBuild> 
+      <Mass>5</Mass> 
+      <Flammability>0.1</Flammability>
+      <Beauty>5</Beauty>
+    </statBases>
+    <pathCost>30</pathCost>
+	<castEdgeShadows>True</castEdgeShadows>
+	<fillPercent>0.25</fillPercent>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<size>(1,1)</size> 
+	<stuffCategories> 
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>10</costStuffCount> 
+	<building> 
+	  <paintable>true</paintable> 
+    </building>
+    <placeWorkers> 
+      <li>PlaceWorker_ShowFacilitiesConnections</li> 
+    </placeWorkers>
+    <comps> 
+      <li Class="CompProperties_Facility"> 
+        <statOffsets> 
+          <Comfort>0.05</Comfort> 
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+		<maxDistance>6</maxDistance>
+      </li>
+    </comps>
+	
+	<modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+	
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group</designationCategory>
+    <uiOrder>1562</uiOrder>
+  </ThingDef>
+</Defs>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <Swanix_AbilityDisallowedUnderRoof>室内では使用できません。</Swanix_AbilityDisallowedUnderRoof>
-<Vivian_PorterlineLifter_TargetLabel>維持個体数: {0}</Vivian_PorterlineLifter_TargetLabel>
-<Vivian_PorterlineLifter_TargetDesc>設定された数だけスウィフターを維持します。\nスウィフターは作業がない場合、ポーターラインのそばで待機します。\n内蔵バッテリーが消耗すると、ポーターラインの格納庫へ帰還します。</Vivian_PorterlineLifter_TargetDesc>
-  <Vivian_KillOwnerGizmo_Label>停止</Vivian_KillOwnerGizmo_Label>
-  <Vivian_KillOwnerGizmo_Desc>この消耗型ユニットの電源を遮断します。</Vivian_KillOwnerGizmo_Desc>
-<ALisa_Ability_InvalidTarget>無効な対象です。</ALisa_Ability_InvalidTarget>
-</LanguageData>

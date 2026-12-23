@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThingDef ParentName="MoteBase" Name="UFLI_Brainwasher_ScannerMoteBase" Abstract="True">
+    <thingClass>MoteAttached</thingClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <mote>
+      <fadeInTime>0.35</fadeInTime>
+      <fadeOutTime>0.35</fadeOutTime>
+      <solidTime>999999</solidTime>
+      <needsMaintenance>True</needsMaintenance>
+      <fadeOutUnmaintained>True</fadeOutUnmaintained>
+    </mote>
+    <graphicData>
+      <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+      <color>(0, 0.5, 0.9, 0.85)</color>
+      <shaderType>MoteSoftScannerGlow</shaderType>
+      <shaderParameters>
+        <_ScanSpeed>1.0</_ScanSpeed>
+        <_ScanPow>7</_ScanPow>
+      </shaderParameters>
+    </graphicData>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_Brainwasher_ScannerMoteBase">
+    <defName>UFLI_Brainwasher_ScannerGlow_North</defName>
+    <graphicData>
+      <texPath>Things/Mote/UFLI_Brainwasher_ScannerGlow_north</texPath>
+      <drawSize>(3, 2)</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="UFLI_Brainwasher_ScannerMoteBase">
+    <defName>UFLI_Brainwasher_ScannerGlow_South</defName>
+    <graphicData>
+      <texPath>Things/Mote/UFLI_Brainwasher_ScannerGlow_south</texPath>
+      <drawSize>(3, 2)</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="UFLI_Brainwasher_ScannerMoteBase">
+    <defName>UFLI_Brainwasher_ScannerGlow_East</defName>
+    <graphicData>
+      <texPath>Things/Mote/UFLI_Brainwasher_ScannerGlow_east</texPath>
+      <drawSize>(2, 3)</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="UFLI_Brainwasher_ScannerMoteBase">
+    <defName>UFLI_Brainwasher_ScannerGlow_West</defName>
+    <graphicData>
+      <texPath>Things/Mote/UFLI_Brainwasher_ScannerGlow_east</texPath>
+      <drawSize>(2, 3)</drawSize>
+      <shaderParameters>
+        <_FlipHorizontally>1</_FlipHorizontally>
+      </shaderParameters>
+    </graphicData>
+  </ThingDef>
+</Defs>

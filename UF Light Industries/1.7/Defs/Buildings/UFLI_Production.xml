@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BenchBase">
+    <defName>UFLI_Butcher</defName>
+    <label>UF butcher table</label>
+    <description>Designed for butchering the oversized animals of the RimWorld, this table is equipped with a saw blade and a flushing system for rapid blood and debris removal, ensuring it does not reduce room cleanliness.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/Kitchen/UFLI_Butcher</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(4.04,4.04)</drawSize>
+      <drawOffsetNorth>(0,0,0.05)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.05)</drawOffsetSouth>
+      <drawOffsetWest>(0,0,-0.04)</drawOffsetWest>
+      <drawOffsetEast>(0,0,-0.04)</drawOffsetEast>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.20</staticSunShadowHeight>
+    <costList>
+      <Steel>80</Steel>
+    </costList>
+    <altitudeLayer>Building</altitudeLayer>
+    <fillPercent>0.5</fillPercent>
+    <useHitPoints>True</useHitPoints>
+    <statBases>
+      <WorkToBuild>1500</WorkToBuild>
+      <MaxHitPoints>250</MaxHitPoints>
+      <Flammability>0.1</Flammability>
+      <Mass>20</Mass>
+    </statBases>
+    <size>(3,1)</size>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <uiOrder>1599</uiOrder>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <hasInteractionCell>True</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <paintable>true</paintable>
+      <workTableRoomRole />
+    </building>
+    <comps>
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>ToolCabinet</li>
+          <li>UFLI_Sink</li>
+        </linkableFacilities>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+
+    <modExtensions>
+      <li Class="UFRecipes.RecipeEnumeratorExtension">
+        <workSpeedStatDefNames>
+          <li>ButcheryFleshSpeed</li>
+        </workSpeedStatDefNames>
+        <buildingDefNames>
+          <li>TableButcher</li>
+          <li>ButcherSpot</li>
+        </buildingDefNames>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>UFLI_stove</defName>
+    <label>UF Stove</label>
+    <description>An advanced stove integrating a cooktop, range hood, and dishwasher. With powerful
+      heat output and spacious counter space on both sides, it is the dream stove for cooking
+      enthusiasts.</description>
+    <thingClass>Building_WorkTable_HeatPush</thingClass>
+    <uiIconScale>1.15</uiIconScale>
+    <graphicData>
+      <texPath>Things/Building/Production/Kitchen/UFLI_stove</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(4.04,4.04)</drawSize>
+      <drawOffsetNorth>(0,0,0.05)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.05)</drawOffsetSouth>
+      <drawOffsetWest>(0,0,-0.04)</drawOffsetWest>
+      <drawOffsetEast>(0,0,-0.04)</drawOffsetEast>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.20</staticSunShadowHeight>
+    <constructEffect>ConstructMetal</constructEffect>
+    <costList>
+      <Steel>80</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <altitudeLayer>Building</altitudeLayer>
+    <fillPercent>0.5</fillPercent>
+    <useHitPoints>True</useHitPoints>
+    <statBases>
+      <WorkToBuild>1500</WorkToBuild>
+      <MaxHitPoints>250</MaxHitPoints>
+      <Flammability>0.1</Flammability>
+      <Mass>20</Mass>
+    </statBases>
+    <size>(3,1)</size>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <uiOrder>1599</uiOrder>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <hasInteractionCell>True</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+
+    <recipes>
+      <li MayRequire="KindSeal.LOL">Make_KTNutrientPaste</li>
+      <li MayRequire="KindSeal.LOL">Make_KTNutrientPaste_ten</li>
+    </recipes>
+
+    <modExtensions>
+      <li Class="UFRecipes.RecipeEnumeratorExtension">
+        <workTypeDefNames>
+          <li>Cooking</li>
+        </workTypeDefNames>
+        <excludeWorkTypeDefNames>
+          <li>Smithing</li>
+          <li>Crafting</li>
+          <li>Tailoring</li>
+        </excludeWorkTypeDefNames>
+        <excludeRecipeDefNames>
+          <li>ButcherCorpseFlesh</li>
+          <li>BurnApparel</li>
+          <li>BurnWeapon</li>
+          <li>BurnDrugs</li>
+        </excludeRecipeDefNames>
+      </li>
+    </modExtensions>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>true</shortCircuitInRain>
+        <basePowerConsumption>350</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>3</heatPerSecond>
+      </li>
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>UFLI_Sink</li>
+          <li>UFLI_SteamOven</li>
+        </linkableFacilities>
+      </li>
+    </comps>
+    <building>
+      <isMealSource>true</isMealSource>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <heatPerTickWhileWorking>0.10</heatPerTickWhileWorking>
+      <workTableRoomRole>Kitchen</workTableRoomRole>
+      <workTableNotInRoomRoleFactor>1</workTableNotInRoomRoleFactor>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+  </ThingDef>
+
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Sink</defName>
+    <label>UF Sink</label>
+    <description>An oversized sink featuring a large divided basin, ample counter space, and an
+      integrated dishwasher—more than sufficient even for handling food items of size 0.8.</description>
+    <graphicData>
+      <texPath>Things/Building/Production/Kitchen/UFLI_Sink</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawOffsetNorth>(0,0,0.05)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.05)</drawOffsetSouth>
+      <drawOffsetWest>(0,0,-0.04)</drawOffsetWest>
+      <drawOffsetEast>(0,0,-0.04)</drawOffsetEast>
+      <drawSize>(4.04,4.04)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <rotatable>true</rotatable>
+    <uiIconScale>1.15</uiIconScale>
+    <statBases>
+      <WorkToBuild>1000</WorkToBuild>
+      <MaxHitPoints>250</MaxHitPoints>
+      <Flammability>0.1</Flammability>
+      <Beauty>35</Beauty>
+      <Cleanliness>20</Cleanliness>
+      <Mass>20</Mass>
+    </statBases>
+    <pathCost>35</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <size>(3,1)</size>
+    <costList>
+      <Steel>100</Steel>
+    </costList>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <uiOrder>1599</uiOrder>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <comps>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <WorkTableWorkSpeedFactor>0.15</WorkTableWorkSpeedFactor>
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+        <maxDistance>6</maxDistance>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_SteamOven</defName>
+    <label>UF Steam Oven</label>
+    <description>An appliance integrating both steaming and baking functions.</description>
+    <graphicData>
+      <texPath>Things/Building/Production/Kitchen/UFLI_SteamOven</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawOffsetNorth>(0,0,0.05)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.05)</drawOffsetSouth>
+      <drawOffsetWest>(0,0,-0.04)</drawOffsetWest>
+      <drawOffsetEast>(0,0,-0.04)</drawOffsetEast>
+      <drawSize>(4.04,4.04)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <rotatable>true</rotatable>
+    <uiIconScale>0.7</uiIconScale>
+    <statBases>
+      <WorkToBuild>800</WorkToBuild>
+      <MaxHitPoints>200</MaxHitPoints>
+      <Flammability>0.1</Flammability>
+      <Beauty>25</Beauty>
+      <Mass>35</Mass>
+    </statBases>
+    <pathCost>35</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <size>(1,1)</size>
+    <costList>
+      <Steel>80</Steel>
+    </costList>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <uiOrder>1599</uiOrder>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <comps>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <WorkTableWorkSpeedFactor>0.15</WorkTableWorkSpeedFactor>
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+        <maxDistance>6</maxDistance>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_UFRecipes_WorkerProjectionImplant.label>make UF holographic control terminal</Make_UFRecipes_WorkerProjectionImplant.label>
+  <Make_UFRecipes_WorkerProjectionImplant.description>Craft a UF holographic control terminal.</Make_UFRecipes_WorkerProjectionImplant.description>
+  <Make_UFRecipes_WorkerProjectionImplant.jobString>Making a UF holographic control terminal.</Make_UFRecipes_WorkerProjectionImplant.jobString>
+
+  <Remove_UFRecipes_WorkerProjectionImplant.label>remove UF holographic control terminal</Remove_UFRecipes_WorkerProjectionImplant.label>
+  <Remove_UFRecipes_WorkerProjectionImplant.description>Remove the UF holographic control terminal.</Remove_UFRecipes_WorkerProjectionImplant.description>
+  <Remove_UFRecipes_WorkerProjectionImplant.jobString>Removing the UF holographic control terminal.</Remove_UFRecipes_WorkerProjectionImplant.jobString>
+</LanguageData>

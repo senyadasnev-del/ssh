@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef ParentName="AdaptiveStorageBase" MayRequire="adaptive.storage.framework">
+        <defName>UFLI_Garbagebin_AS</defName>
+        <label>UF Garbage Bin</label>
+        <graphicData>
+           <texPath>Things/Building/Storage/UFLI_Garbagebin_AS/UFLI_Garbagebin_AS</texPath>
+           <graphicClass>Graphic_Multi</graphicClass>
+           <shaderType>CutoutComplex</shaderType>
+           <drawSize>(2,2)</drawSize>
+	       <drawOffsetNorth>(0,0,-0.05)</drawOffsetNorth>
+           <drawOffsetSouth>(0,0,0.20)</drawOffsetSouth>
+           <drawOffsetWest>(-0.05,0,0)</drawOffsetWest>
+           <drawOffsetEast>(0.05,0,0)</drawOffsetEast>
+        </graphicData>
+        <description>A large trash bin nominally used for waste storage, equipped with bacteria suppression, low-temperature preservation, odor control, and various other systems to prevent sanitation issues. However, in the RimWorld, it seems to be used for other purposes...\n\nStorage Capacity: 50 (Freshness Preservation)</description>
+        <fillPercent>0.7</fillPercent>
+        <uiIconPath>Things/Building/Storage/UFLI_Garbagebin_AS/UFLI_Garbagebin_AS_south</uiIconPath>
+        <uiIconScale>1</uiIconScale>
+        <size>(2,1)</size>
+        <defaultPlacingRot>South</defaultPlacingRot>
+        <rotatable>true</rotatable>
+        <altitudeLayer>Building</altitudeLayer>
+        <statBases>
+            <Beauty>10</Beauty>
+            <MaxHitPoints>100</MaxHitPoints>
+            <WorkToBuild>600</WorkToBuild>
+            <Flammability>0</Flammability>
+            <Mass>35</Mass>
+        </statBases>
+		<modExtensions>
+      		<li Class="UFLIFB.StuffColorDisableExtension" />
+			<li Class="AdaptiveStorage.Extension">
+				<temperature>
+					<coolingOffset>100</coolingOffset>
+					<coolingMin>-10</coolingMin>
+				</temperature>
+			</li>
+   	 	</modExtensions>
+		<comps> 
+      		<li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+				<graphicDataExtra>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<shaderType>TransparentPostLight</shaderType>
+					<texPath>Things/Building/Storage/UFLI_Garbagebin_AS/UFLI_Garbagebin_AS_light</texPath>
+					<drawSize>(2,2)</drawSize>
+      				<drawOffsetNorth>(0,0,-0.05)</drawOffsetNorth>
+          		    <drawOffsetSouth>(0,0,0.20)</drawOffsetSouth>
+         		    <drawOffsetWest>(-0.05,0,0)</drawOffsetWest>
+         		    <drawOffsetEast>(0.05,0,0)</drawOffsetEast>
+				</graphicDataExtra>
+	 		</li>
+			<li Class="CompProperties_Power">
+        		<compClass>CompPowerTrader</compClass>
+        		<basePowerConsumption>50</basePowerConsumption>
+      		</li>
+   		</comps>
+	
+		<costList>
+		    <Steel>35</Steel>
+			<ComponentIndustrial>1</ComponentIndustrial>
+		</costList>
+        <leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+        <building>
+            <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+            <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+            <maxItemsInCell>25</maxItemsInCell>
+			<fixedStorageSettings>
+                <filter>
+					<categories>
+						<li>Corpses</li>
+						<li>ItemsMisc</li>
+					</categories>
+				</filter>
+            </fixedStorageSettings>
+        </building>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsFurniture</li>
+        </thingCategories>
+		
+		<designationCategory>UFLI_designation_group_II</designationCategory>
+    	<uiOrder>1604</uiOrder>
+    </ThingDef>
+</Defs>

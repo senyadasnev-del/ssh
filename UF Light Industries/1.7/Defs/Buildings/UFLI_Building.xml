@@ -1,0 +1,2202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_Big_Window</defName> 
+    <label>UF Big Window</label>  
+    <description>Big window.</description> 
+    <rotatable>true</rotatable> 
+	<uiIconScale>2</uiIconScale>  
+    <graphicData>  
+      <texPath>Things/Building/Decoration/UFLI_Window_big</texPath>  
+      <graphicClass>Graphic_Multi</graphicClass> 
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawOffsetNorth>(0,0,0.70)</drawOffsetNorth> 
+      <drawOffsetSouth>(0,0,-1.30)</drawOffsetSouth> 
+      <drawOffsetWest>(-1,0,0)</drawOffsetWest> 
+      <drawOffsetEast>(1,0,0)</drawOffsetEast> 
+	  <drawSize>(1.5)</drawSize> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Decoration/UFLI_Window_south</uiIconPath>  
+    <altitudeLayer>BuildingOnTop</altitudeLayer> 
+    <costList>  
+      <Steel>5</Steel>
+    </costList>
+    <statBases>  
+      <WorkToBuild>100</WorkToBuild>  
+      <MaxHitPoints>150</MaxHitPoints>  
+      <Mass>1</Mass>  
+	  <Beauty>7</Beauty> 
+	  <Flammability>0</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1530</uiOrder>  
+    <passability>Standable</passability>  
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost> 
+    <overrideMinifiedRot>North</overrideMinifiedRot>  
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+    <building>  
+      <isEdifice>false</isEdifice> 
+      <isAttachment>true</isAttachment> 
+	  <paintable>true</paintable>  
+    </building>
+    <placeWorkers>  
+      <li>Placeworker_AttachedToWall</li>  
+    </placeWorkers>
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>1</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designationCategory>UFLI_designation_group_II</designationCategory> 
+	<designatorDropdown>UFLI_Window_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_Window</defName> 
+    <label>UF Window</label>  
+    <description>Window.</description> 
+    <rotatable>true</rotatable> 
+	<uiIconScale>2</uiIconScale>  
+    <graphicData>  
+      <texPath>Things/Building/Decoration/UFLI_Window</texPath>  
+      <graphicClass>Graphic_Multi</graphicClass> 
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawOffsetNorth>(0,0,0.70)</drawOffsetNorth> 
+      <drawOffsetSouth>(0,0,-1.30)</drawOffsetSouth> 
+      <drawOffsetWest>(-1,0,0)</drawOffsetWest> 
+      <drawOffsetEast>(1,0,0)</drawOffsetEast> 
+	  <drawSize>(1.5)</drawSize> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Decoration/UFLI_Window_south</uiIconPath>  
+    <altitudeLayer>BuildingOnTop</altitudeLayer> 
+    <costList>  
+      <Steel>5</Steel>
+    </costList>
+    <statBases>  
+      <WorkToBuild>100</WorkToBuild>  
+      <MaxHitPoints>150</MaxHitPoints>  
+      <Mass>1</Mass>  
+	  <Beauty>5</Beauty> 
+	  <Flammability>0</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1530</uiOrder>  
+    <passability>Standable</passability>  
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost> 
+    <overrideMinifiedRot>North</overrideMinifiedRot>  
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+    <building>  
+      <isEdifice>false</isEdifice> 
+      <isAttachment>true</isAttachment> 
+	  <paintable>true</paintable>  
+    </building>
+    <placeWorkers>  
+      <li>Placeworker_AttachedToWall</li>  
+    </placeWorkers>
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>1</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designationCategory>UFLI_designation_group_II</designationCategory> 
+	<designatorDropdown>UFLI_Window_DecorationMenu</designatorDropdown>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_TempControler</defName>
+    <label>UF Temperature Control Terminal</label>
+    <description>This temperature control system directly connects to the hyperdimensional network but only grants permissions to regulate thermal motion within its designated room, allowing free adjustment of the room's temperature.</description>
+    <thingClass>UFLIFB.Building_TempControler</thingClass>
+    <graphicData>
+      <texPath>Things/Building/TempControler/UFLI_TempControler</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawOffsetNorth>(0,0,0.5)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,-0.5)</drawOffsetSouth>
+      <drawOffsetWest>(-0.5,0,0)</drawOffsetWest>
+      <drawOffsetEast>(0.5,0,0)</drawOffsetEast>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+	
+	<uiOrder>1570</uiOrder>
+	<overrideMinifiedRot>South</overrideMinifiedRot>
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Standable</passability>
+    <pathCost>0</pathCost>
+    <blockWind>true</blockWind>
+    <thingCategories>
+      <li>BuildingsTemperature</li>
+    </thingCategories>
+	<researchPrerequisites>
+      <li>AirConditioning</li>
+    </researchPrerequisites>
+	<costList>
+      <Steel>30</Steel>
+	  <Plasteel>15</Plasteel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <WorkToBuild>600</WorkToBuild>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>1</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <tickerType>Rare</tickerType>
+    <terrainAffordanceNeeded IsNull="True" />
+	<building>
+      <isEdifice>false</isEdifice>
+      <isAttachment>true</isAttachment>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_Heater</li>
+	  <li>Placeworker_AttachedToWall</li>
+    </placeWorkers>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <comps>
+      <li Class="CompProperties_TempControl"/>
+	  <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>true</shortCircuitInRain>
+        <basePowerConsumption>200</basePowerConsumption>
+      </li>
+	  
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/TempControler/UFLI_TempControler_light</texPath>
+      		<graphicClass>Graphic_Multi</graphicClass>
+      		<drawOffsetNorth>(0,0,0.5)</drawOffsetNorth>
+      		<drawOffsetSouth>(0,0,-0.5)</drawOffsetSouth>
+      		<drawOffsetWest>(-0.5,0,0)</drawOffsetWest>
+      		<drawOffsetEast>(0.5,0,0)</drawOffsetEast>
+		</graphicDataExtra>
+	  </li>
+    </comps>
+    <designationCategory>UFLI_designation_group</designationCategory>
+	<clearBuildingArea>false</clearBuildingArea>
+  </ThingDef>
+  
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_groundlight</defName>
+    <label>UF Ground Light</label>
+    <description>A Ground Light</description>
+    <graphicData>
+      <texPath>Things/Building/Light/UFLI_groundlight</texPath>
+      <drawOffset>(0,0,0)</drawOffset>
+      <drawSize>(0.7)</drawSize>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<costList>  
+      <Steel>15</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>8</pathCost>
+	<terrainAffordanceNeeded IsNull="True" />
+    <uiIconScale>0.8</uiIconScale>   
+	<designationCategory>UFLI_designation_group</designationCategory>
+	<minifiedDef>MinifiedThing</minifiedDef>
+	<clearBuildingArea>false</clearBuildingArea>
+	<building>
+      <isEdifice>false</isEdifice>
+      <canPlaceOverWall>false</canPlaceOverWall>
+      <isPlaceOverableWall>false</isPlaceOverableWall>
+    </building>
+	<designatorDropdown>UFLI_groundlight_lineMenu</designatorDropdown>
+    <passability>Standable</passability>
+    <size>(1,1)</size>
+    <altitudeLayer>Shadows</altitudeLayer>
+	<uiOrder>1570</uiOrder>  
+	<comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>15</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+  </ThingDef> 
+  
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_groundlight_lineMenu</defName>
+     <label>UFLI_groundlight_lineMenu</label>
+	 
+  </DesignatorDropdownGroupDef>
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_groundlight_line</defName>
+    <label>UF Ground line light</label>
+    <description>A Ground line light</description>
+    <graphicData>
+      <texPath>Things/Building/Light/UFLI_groundlight_line</texPath>
+      <drawOffset>(0,0,0)</drawOffset>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<drawStyleCategory>Walls</drawStyleCategory> 
+	<terrainAffordanceNeeded IsNull="True" />
+	<costList>  
+      <Steel>15</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>8</pathCost>
+    <uiIconScale>0.8</uiIconScale>   
+	<designatorDropdown>UFLI_groundlight_lineMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group</designationCategory>
+	<minifiedDef>MinifiedThing</minifiedDef>
+	<clearBuildingArea>false</clearBuildingArea>
+	<building>
+      <isEdifice>false</isEdifice>
+      <canPlaceOverWall>false</canPlaceOverWall>
+      <isPlaceOverableWall>false</isPlaceOverableWall>
+    </building>
+    <passability>Standable</passability>
+    <size>(1,1)</size>
+    <altitudeLayer>Shadows</altitudeLayer>
+	<uiOrder>1570</uiOrder>  
+	<comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>6</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+  </ThingDef> 
+  
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_Walllamp</defName> 
+    <label>UF Wall Lamp</label>  
+    <description>This wall lamp has a built-in battery and does not contain a trapped light sprite.</description> 
+    <rotatable>true</rotatable> 
+    <graphicData>  
+      <texPath>Things/Building/Light/UFLI_Walllamp</texPath>  
+      <graphicClass>Graphic_Multi</graphicClass> 
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawOffsetNorth>(0,0,0.8)</drawOffsetNorth> 
+      <drawOffsetSouth>(0,0,-0.8)</drawOffsetSouth> 
+      <drawOffsetWest>(-0.9,0,0)</drawOffsetWest> 
+      <drawOffsetEast>(0.9,0,0)</drawOffsetEast> 
+	  <drawSize>(1,1)</drawSize> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Light/UFLI_WalllampIcon</uiIconPath>  
+    <altitudeLayer>BuildingOnTop</altitudeLayer> 
+    <costList>  
+      <Steel>15</Steel>
+    </costList>
+    <statBases>  
+      <WorkToBuild>300</WorkToBuild>  
+      <MaxHitPoints>150</MaxHitPoints>  
+      <Mass>1</Mass>  
+	  <Beauty>3</Beauty> 
+	  <Flammability>0</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>  
+    <passability>Standable</passability>  
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost> 
+    <overrideMinifiedRot>North</overrideMinifiedRot>  
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+    <building>  
+      <isEdifice>false</isEdifice> 
+      <isAttachment>true</isAttachment> 
+	  <paintable>true</paintable>  
+    </building>
+    <placeWorkers>  
+      <li>Placeworker_AttachedToWall</li>  
+    </placeWorkers>
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>15</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_SUNLIGHTMenu</defName>
+     <label>UFLI_SUNLIGHTMenu</label>
+  </DesignatorDropdownGroupDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_SUNLIGHT</defName> 
+    <label>UF Sun Lamp</label>  
+    <description>This ultra-high-lumen pendant light can be used to provide illumination for crops, and a standard version is also available for purchase.</description> 
+    <rotatable>false</rotatable> 
+	<uiIconScale>1</uiIconScale> 
+	<uiIconPath>Things/Building/Light/UFLI_SUNLIGHT_Icon</uiIconPath>  
+	<minifiedDef>MinifiedThing</minifiedDef>
+    <graphicData>  
+      <texPath>Things/Building/Light/UFLI_SUNLIGHT_II</texPath>  
+	  <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>Cutout</shaderType>
+	  <drawSize>(1.9,1.9)</drawSize> 
+	  <drawOffset>(0,0,0.3)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Blueprint</altitudeLayer> 
+	<thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <costList>  
+      <Steel>40</Steel>
+    </costList>
+    <statBases>  
+      <WorkToBuild>300</WorkToBuild>  
+      <MaxHitPoints>150</MaxHitPoints>  
+      <Mass>1</Mass>  
+	  <Beauty>6</Beauty> 
+	  <Flammability>0</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>  
+    <passability>Standable</passability>  
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost> 
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+    <building>
+	  <isEdifice>false</isEdifice>
+	  <canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
+    </building>
+    <drawerType>MapMeshAndRealTime</drawerType>
+	<tickerType>Rare</tickerType>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <overlightRadius>7.0</overlightRadius>
+        <glowRadius>14</glowRadius>
+        <glowColor>(370,370,370,0)</glowColor>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>true</shortCircuitInRain>
+        <basePowerConsumption>2000</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Schedule">
+        <startTime>0.25</startTime>
+        <endTime>0.8</endTime>
+        <offMessage>Off for plant resting period</offMessage>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>3</heatPerSecond>
+      </li>
+    </comps>
+	<designatorDropdown>UFLI_SUNLIGHTMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<specialDisplayRadius>5.8</specialDisplayRadius>
+	<clearBuildingArea>false</clearBuildingArea>
+	<canOverlapZones>true</canOverlapZones>
+	<passability>Standable</passability>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_PendantLIGHT</defName> 
+    <label>UF Pendant Lamp</label>  
+    <description>This pendant light takes up no floor space and can be suspended anywhere.</description> 
+    <rotatable>false</rotatable> 
+	<uiIconScale>1</uiIconScale> 
+	<uiIconPath>Things/Building/Light/UFLI_SUNLIGHT_Icon</uiIconPath> 
+	<minifiedDef>MinifiedThing</minifiedDef>
+    <graphicData>  
+      <texPath>Things/Building/Light/UFLI_SUNLIGHT</texPath>  
+	  <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>Cutout</shaderType>
+	  <drawSize>(1.9,1.9)</drawSize> 
+	  <drawOffset>(0,0,0.3)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Blueprint</altitudeLayer> 
+	<thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <costList>  
+      <Steel>20</Steel>
+    </costList>
+    <statBases>  
+      <WorkToBuild>200</WorkToBuild>  
+      <MaxHitPoints>150</MaxHitPoints>  
+      <Mass>1</Mass>  
+	  <Beauty>6</Beauty> 
+	  <Flammability>0</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost>  
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+    <building>
+	  <isEdifice>false</isEdifice>
+	  <canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
+    </building>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>15</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designatorDropdown>UFLI_SUNLIGHTMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<clearBuildingArea>false</clearBuildingArea>
+	<canOverlapZones>true</canOverlapZones>
+	<passability>Standable</passability>
+  </ThingDef>
+  
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_Gardenlight</defName> 
+    <label>UF Garden Lamp</label>  
+    <description>A small garden lamp, full of atmosphere.</description> 
+    <rotatable>false</rotatable> 
+    <graphicData>  
+      <texPath>Things/Building/Light/UFLI_Gardenlight</texPath>  
+      <graphicClass>Graphic_Single</graphicClass> 
+	  <shaderType>CutoutComplex</shaderType> 
+	  <drawSize>(1,1)</drawSize> 
+	  <drawOffset>(0,0,0.2)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer> 
+    <costList>  
+      <Steel>15</Steel>
+    </costList>
+    <statBases>  
+      <WorkToBuild>120</WorkToBuild>  
+      <MaxHitPoints>150</MaxHitPoints>  
+      <Mass>1</Mass>  
+	  <Beauty>10</Beauty> 
+	  <BeautyOutdoors>10</BeautyOutdoors>
+	  <Flammability>0</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost> 
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>6</glowRadius> 
+        <glowColor>(255,220,130,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_Floorlight</defName> 
+    <label>UF Floor Lamp</label>  
+    <description>A small Floor lamp, full of atmosphere.</description> 
+    <rotatable>false</rotatable> 
+	<uiIconScale>0.7</uiIconScale> 
+    <graphicData>  
+      <texPath>Things/Building/Light/UFLI_Floorlight</texPath>  
+      <graphicClass>Graphic_Single</graphicClass> 
+	  <shaderType>CutoutComplex</shaderType> 
+	  <drawSize>(1.9,1.9)</drawSize> 
+	  <drawOffset>(0,0,0.25)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer> 
+    <costList>  
+      <Steel>18</Steel>
+    </costList>
+    <statBases>  
+      <WorkToBuild>120</WorkToBuild>  
+      <MaxHitPoints>150</MaxHitPoints>  
+      <Mass>1</Mass>  
+	  <Beauty>8</Beauty> 
+	  <Flammability>0</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost> 
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>8</glowRadius> 
+        <glowColor>(255,220,200,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+      <li Class="CompProperties_Facility"> 
+        <statOffsets> 
+          <Comfort>0.05</Comfort> 
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+		<maxDistance>6</maxDistance>
+      </li>
+    </comps>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_StreetlightMenu</defName>
+     <label>UFLI_StreetlightMenu</label>
+  </DesignatorDropdownGroupDef>
+  
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_StreetlightA</defName> 
+    <label>UF Street Lamp</label>  
+    <description>A Street Light.</description> 
+    <rotatable>false</rotatable> 
+	<uiIconScale>0.8</uiIconScale>  
+	<designatorDropdown>UFLI_StreetlightMenu</designatorDropdown>
+    <graphicData>  
+      <texPath>Things/Building/Light/UFLI_streetlightA</texPath>  
+      <graphicClass>Graphic_Single</graphicClass> 
+	  <shaderType>Cutout</shaderType> 
+	  <drawSize>(2,3)</drawSize> 
+	  <drawOffset>(0,0,1.2)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>BuildingOnTop</altitudeLayer> 
+    <costList>  
+      <Steel>25</Steel>
+    </costList>
+    <statBases>  
+      <WorkToBuild>180</WorkToBuild>  
+      <MaxHitPoints>200</MaxHitPoints>  
+      <Mass>15</Mass>  
+	  <Beauty>10</Beauty> 
+	  <BeautyOutdoors>10</BeautyOutdoors>
+	  <Flammability>0</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost> 
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>20</glowRadius> 
+        <glowColor>(255,220,200,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_StreetlightB</defName> 
+    <label>UF Street Lamp (Advertisement)</label>  
+    <description>A Street Light with advertising hoardings.</description> 
+    <rotatable>false</rotatable> 
+	<uiIconPath>Things/Building/Light/UFLI_streetlightB_Icon</uiIconPath>
+	<uiIconScale>1</uiIconScale>  
+	<designatorDropdown>UFLI_StreetlightMenu</designatorDropdown>
+    <graphicData>  
+      <texPath>Things/Building/Light/UFLI_streetlightB</texPath>  
+      <graphicClass>Graphic_Single</graphicClass> 
+	  <shaderType>Cutout</shaderType> 
+	  <drawSize>(2,3)</drawSize> 
+	  <drawOffset>(0,0,1.2)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>BuildingOnTop</altitudeLayer> 
+    <costList>  
+      <Steel>30</Steel>
+    </costList>
+    <statBases>  
+      <WorkToBuild>180</WorkToBuild>  
+      <MaxHitPoints>200</MaxHitPoints>  
+      <Mass>15</Mass>  
+	  <Beauty>20</Beauty> 
+	  <BeautyOutdoors>20</BeautyOutdoors>
+	  <Flammability>0</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost> 
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>20</glowRadius> 
+        <glowColor>(255,220,200,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Light/UFLI_streetlightB_light</texPath>
+			<drawSize>(2,3)</drawSize>
+      		<graphicClass>Graphic_Multi</graphicClass>
+      		<drawOffset>(0,0,1.2)</drawOffset> 
+		</graphicDataExtra>
+	  </li>
+    </comps>
+	
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_StreetlightC</defName> 
+    <label>UF Street Lamp (Single)</label>  
+    <description>A Street Light.</description> 
+    <rotatable>true</rotatable> 
+	<uiIconPath>Things/Building/Light/UFLI_streetlightC_north</uiIconPath>
+	<uiIconScale>1</uiIconScale>  
+	<designatorDropdown>UFLI_StreetlightMenu</designatorDropdown>
+    <graphicData>  
+      <texPath>Things/Building/Light/UFLI_streetlightC</texPath>  
+      <graphicClass>Graphic_Multi</graphicClass> 
+	  <shaderType>Cutout</shaderType> 
+	  <drawSize>(3,3)</drawSize> 
+	  <drawOffset>(0,0,1.2)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>BuildingOnTop</altitudeLayer> 
+    <costList>  
+      <Steel>30</Steel>
+    </costList>
+    <statBases>  
+      <WorkToBuild>180</WorkToBuild>  
+      <MaxHitPoints>200</MaxHitPoints>  
+      <Mass>15</Mass>  
+	  <Beauty>20</Beauty> 
+	  <BeautyOutdoors>20</BeautyOutdoors>
+	  <Flammability>0</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost> 
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>20</glowRadius> 
+        <glowColor>(255,220,200,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_TreetlightMenu</defName>
+     <label>UFLI_TreetlightMenu</label>
+  </DesignatorDropdownGroupDef>
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_treelight</defName> 
+    <label>UF Tree Lamp</label>  
+    <description>Using biotechnology to make plants glow, they serve both as avenue trees and street lamps.</description> 
+    <rotatable>true</rotatable> 
+	<uiIconScale>0.8</uiIconScale>  
+	<uiIconPath>Things/Building/Light/UFLI_treelight_east</uiIconPath>
+    <graphicData>  
+      <texPath>Things/Building/Light/UFLI_treelight</texPath>  
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>Cutout</shaderType> 
+	  <drawSize>(4,4)</drawSize> 
+	  <drawOffset>(0,0,1.7)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>BuildingOnTop</altitudeLayer> 
+    <costList>  
+      <Steel>20</Steel>
+	  <WoodLog>10</WoodLog>
+    </costList>
+    <statBases>  
+      <WorkToBuild>220</WorkToBuild>  
+      <MaxHitPoints>180</MaxHitPoints>  
+      <Mass>15</Mass>  
+	  <Beauty>30</Beauty> 
+	  <BeautyOutdoors>30</BeautyOutdoors>
+	  <Flammability>0.1</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost> 
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>16</glowRadius> 
+        <glowColor>(255,220,200,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<designatorDropdown>UFLI_TreetlightMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_treelight_yellow</defName> 
+    <label>UF Tree Lamp (Yellow)</label>  
+    <description>Using biotechnology to make plants glow, they serve both as avenue trees and street lamps.</description> 
+    <rotatable>true</rotatable> 
+	<uiIconScale>0.8</uiIconScale>  
+	<uiIconPath>Things/Building/Light/UFLI_treelight_yellow_north</uiIconPath>
+    <graphicData>  
+      <texPath>Things/Building/Light/UFLI_treelight_yellow</texPath>  
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>Cutout</shaderType> 
+	  <drawSize>(4,4)</drawSize> 
+	  <drawOffset>(0,0,1.7)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>BuildingOnTop</altitudeLayer> 
+    <costList>  
+      <Steel>20</Steel>
+	  <WoodLog>10</WoodLog>
+    </costList>
+    <statBases>  
+      <WorkToBuild>220</WorkToBuild>  
+      <MaxHitPoints>180</MaxHitPoints>  
+      <Mass>15</Mass>  
+	  <Beauty>30</Beauty> 
+	  <BeautyOutdoors>30</BeautyOutdoors>
+	  <Flammability>0.1</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost> 
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>16</glowRadius> 
+        <glowColor>(255,220,200,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<designatorDropdown>UFLI_TreetlightMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_treelight_sakura</defName> 
+    <label>UF Tree Lamp (Sakura)</label>  
+    <description>Using biotechnology to make plants glow, they serve both as avenue trees and street lamps.</description> 
+    <rotatable>true</rotatable> 
+	<uiIconScale>0.8</uiIconScale>  
+	<uiIconPath>Things/Building/Light/UFLI_treelight_sakura_north</uiIconPath>
+    <graphicData>  
+      <texPath>Things/Building/Light/UFLI_treelight_sakura</texPath>  
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>Cutout</shaderType> 
+	  <drawSize>(4,4)</drawSize> 
+	  <drawOffset>(0,0,1.7)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>BuildingOnTop</altitudeLayer> 
+    <costList>  
+      <Steel>20</Steel>
+	  <WoodLog>10</WoodLog>
+    </costList>
+    <statBases>  
+      <WorkToBuild>220</WorkToBuild>  
+      <MaxHitPoints>180</MaxHitPoints>  
+      <Mass>15</Mass>  
+	  <Beauty>30</Beauty> 
+	  <BeautyOutdoors>30</BeautyOutdoors>
+	  <Flammability>0.1</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost> 
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>16</glowRadius> 
+        <glowColor>(255,220,200,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<designatorDropdown>UFLI_TreetlightMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_treelight_shrub</defName> 
+    <label>UF Shrub Lamp</label>  
+    <description>Using biotechnology to make Shrub glow, they serve both as avenue shrub and street lamps.</description> 
+    <rotatable>true</rotatable> 
+	<uiIconScale>1.3</uiIconScale>  
+	<uiIconPath>Things/Building/Light/UFLI_treelight_shrub_north</uiIconPath>
+    <graphicData>  
+      <texPath>Things/Building/Light/UFLI_treelight_shrub</texPath>  
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>Cutout</shaderType> 
+	  <drawSize>(4,4)</drawSize> 
+	  <drawOffset>(0,0,1.7)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>BuildingOnTop</altitudeLayer> 
+    <costList>  
+      <Steel>15</Steel>
+	  <WoodLog>8</WoodLog>
+    </costList>
+    <statBases>  
+      <WorkToBuild>220</WorkToBuild>  
+      <MaxHitPoints>150</MaxHitPoints>  
+      <Mass>10</Mass>  
+	  <Beauty>30</Beauty> 
+	  <BeautyOutdoors>30</BeautyOutdoors>
+	  <Flammability>0.1</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>1</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <pathCost>0</pathCost> 
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>10</glowRadius> 
+        <glowColor>(255,220,200,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<designatorDropdown>UFLI_TreetlightMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_treelight_big</defName> 
+    <label>UF BIG Street Lamp</label>  
+    <description>A BIG Street Light.</description> 
+    <rotatable>false</rotatable> 
+	<uiIconScale>0.5</uiIconScale>  
+    <graphicData>  
+      <texPath>Things/Building/Light/UFLI_treelight_big</texPath>  
+      <graphicClass>Graphic_Single</graphicClass> 
+	  <shaderType>Cutout</shaderType> 
+	  <drawSize>(13,13)</drawSize> 
+	  <drawOffset>(0,0,3.8)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <costList>  
+      <Steel>400</Steel>
+	  <WoodLog>800</WoodLog>
+    </costList>
+    <statBases>  
+      <WorkToBuild>1800</WorkToBuild>  
+      <MaxHitPoints>1000</MaxHitPoints>  
+      <Mass>200</Mass>  
+	  <Beauty>800</Beauty> 
+	  <BeautyOutdoors>800</BeautyOutdoors>
+      <MeditationFocusStrength>0.35</MeditationFocusStrength>
+	  <Flammability>0.1</Flammability>  
+    </statBases>
+	<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+
+	<constructionSkillPrerequisite>6</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <pathCost>80</pathCost> 
+	<passability>PassThroughOnly</passability>
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+    <size>(5,5)</size>
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>25</glowRadius> 
+        <glowColor>(255,220,200,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+	  
+	  <li Class="CompProperties_MeditationFocus" MayRequire="Ludeon.RimWorld.Royalty">
+        <statDef>MeditationFocusStrength</statDef>
+        <focusTypes>
+          <li>Artistic</li>
+        </focusTypes>
+        <offsets>
+          <li Class="FocusStrengthOffset_ArtificialBuildings">
+            <radius>30</radius>
+            <curve>
+              <points>
+                <li>(0,   0.0)</li>
+                <li>(5,  0.40)</li>
+                <li>(10, 0.80)</li>
+                <li>(50, 1.2)</li>
+              </points>
+            </curve>
+          </li>
+        </offsets>
+      </li>
+    </comps>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_ColumntMenu</defName>
+     <label>UFLI_ColumntMenu</label>
+  </DesignatorDropdownGroupDef>
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_Column</defName> 
+    <label>UF Column lamp</label>  
+    <description>A Column with lamp, it can hold a roof.</description> 
+    <rotatable>true</rotatable> 
+	<uiIconScale>1</uiIconScale>  
+	<uiIconPath>Things/Building/Other/UFLI_Column_east</uiIconPath>
+    <graphicData>  
+      <texPath>Things/Building/Other/UFLI_Column</texPath>  
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>Cutout</shaderType> 
+	  <drawSize>(1.5,1.5)</drawSize> 
+	  <drawOffset>(0,0,0.2)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer> 
+	<fillPercent>0.30</fillPercent>
+	<pathCost>0</pathCost>
+	<holdsRoof>true</holdsRoof>
+	<specialDisplayRadius>6.9</specialDisplayRadius> 
+    <costList>  
+      <Steel>20</Steel>
+    </costList>
+    <statBases>  
+      <WorkToBuild>800</WorkToBuild>  
+      <MaxHitPoints>350</MaxHitPoints>  
+      <Mass>15</Mass>  
+	  <Beauty>45</Beauty> 
+	  <BeautyOutdoors>45</BeautyOutdoors>
+	  <Flammability>0</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>3</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+
+    <comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>7</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<designatorDropdown>UFLI_ColumntMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="LampBase">
+    <defName>UFLI_Column_sun</defName> 
+    <label>UF Column Sun lamp</label>  
+    <description>A Column with Sun lamp, it can hold a roof and provide light for plants.</description> 
+    <rotatable>true</rotatable> 
+	<uiIconScale>1</uiIconScale>  
+	<uiIconPath>Things/Building/Other/UFLI_Column_east</uiIconPath>
+    <graphicData>  
+      <texPath>Things/Building/Other/UFLI_Column</texPath>  
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>Cutout</shaderType> 
+	  <drawSize>(1.5,1.5)</drawSize>  
+	  <drawOffset>(0,0,0.2)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer> 
+	<fillPercent>0.30</fillPercent>
+	<pathCost>0</pathCost>
+	<holdsRoof>true</holdsRoof>
+	<specialDisplayRadius>6.9</specialDisplayRadius> 
+    <costList>  
+      <Steel>60</Steel>
+    </costList>
+    <statBases>  
+      <WorkToBuild>800</WorkToBuild>  
+      <MaxHitPoints>350</MaxHitPoints>  
+      <Mass>15</Mass>  
+	  <Beauty>45</Beauty> 
+	  <BeautyOutdoors>45</BeautyOutdoors>
+	  <Flammability>0</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>3</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+   <drawerType>MapMeshAndRealTime</drawerType>
+	<tickerType>Rare</tickerType>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <overlightRadius>8.0</overlightRadius>
+        <glowRadius>14</glowRadius>
+        <glowColor>(370,370,370,0)</glowColor>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>true</shortCircuitInRain>
+        <basePowerConsumption>2000</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Schedule">
+        <startTime>0.25</startTime>
+        <endTime>0.8</endTime>
+        <offMessage>Off for plant resting period</offMessage>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>3</heatPerSecond>
+      </li>
+    </comps>
+	
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<designatorDropdown>UFLI_ColumntMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Column_Invisible</defName> 
+    <label>UF Invisible Column</label>  
+    <description>A Invisible Column.</description> 
+    <rotatable>true</rotatable> 
+	<uiIconScale>1</uiIconScale>  
+	<uiIconPath>Things/Building/Other/UFLI_Column_Invisible</uiIconPath>
+    <graphicData>  
+      <texPath>Things/Building/Other/UFLI_empty</texPath>  
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>Cutout</shaderType> 
+	  <drawSize>(1.5,1.5)</drawSize> 
+	  <drawOffset>(0,0,0)</drawOffset> 
+      <damageData>  
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer> 
+	<passability>Standable</passability>
+	<clearBuildingArea>false</clearBuildingArea>
+	<fillPercent>0.30</fillPercent>
+	<pathCost>0</pathCost>
+	<holdsRoof>true</holdsRoof>
+	<specialDisplayRadius>6.9</specialDisplayRadius> 
+    <costList>  
+      <Steel>3</Steel>
+    </costList>
+	<building>
+      <isEdifice>true</isEdifice>
+      <isPlaceOverableWall>false</isPlaceOverableWall>
+    </building>
+    <statBases>  
+      <WorkToBuild>800</WorkToBuild>  
+      <MaxHitPoints>350</MaxHitPoints>  
+      <Mass>15</Mass>  
+	  <Beauty>45</Beauty> 
+	  <BeautyOutdoors>45</BeautyOutdoors>
+	  <Flammability>0</Flammability>  
+    </statBases>
+	<constructionSkillPrerequisite>3</constructionSkillPrerequisite> 
+    <uiOrder>1570</uiOrder>   
+    <terrainAffordanceNeeded IsNull="True" /> 
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+	
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<designatorDropdown>UFLI_ColumntMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="TableGatherSpotBase">
+    <defName>UFLI_1X1_Table</defName>
+    <label>UF table 1X1</label>
+	<description>The smallest-sized table, often found in fast-food restaurants, just large enough to accommodate a "single-person meal combo" along with the ensuing subtle sense of loneliness.</description> 
+	<rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/Table/UFLI_1X1_Table</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(2.3,2.3)</drawSize>
+	  <drawOffset>(0,0,0)</drawOffset> 
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <uiIconScale>0.8</uiIconScale>
+    <statBases>
+      <MaxHitPoints>70</MaxHitPoints>
+      <WorkToBuild>400</WorkToBuild>
+      <Mass>7</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>3</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">5</StyleDominance>
+    </statBases>
+    <size>(1,1)</size>
+	<stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+	<uiOrder>1570</uiOrder> 
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+	<building>
+	  <relatedBuildCommands>
+        <li>UFLI_TinyChair</li>
+        <li>UFLI_Chair</li>
+		<li>UFLI_Couch</li>
+      </relatedBuildCommands>
+    </building>
+  </ThingDef>
+  
+  <ThingDef ParentName="TableGatherSpotBase">
+    <defName>UFLI_1X2_Table</defName>
+    <label>UF table 1X2</label>
+	<description>A compact table that balances durability, suitable as a personal work desk since attempting to share the surface with others inevitably leads to mutual elbow clashes.</description> 
+    <graphicData>
+      <texPath>Things/Building/Table/UFLI_1X2_Table</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(2.3,2.3)</drawSize>
+	  <drawOffsetNorth>(0,0,-0.1)</drawOffsetNorth> 
+      <drawOffsetSouth>(0,0,-0.1)</drawOffsetSouth> 
+      <drawOffsetWest>(0,0,-0.1)</drawOffsetWest> 
+      <drawOffsetEast>(0,0,-0.1)</drawOffsetEast> 
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <uiIconScale>1</uiIconScale>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>750</WorkToBuild>
+      <Mass>15</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>5</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">5</StyleDominance>
+    </statBases>
+    <size>(2,1)</size>
+	<stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>30</costStuffCount>
+	<uiOrder>1570</uiOrder> 
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+	<building>
+	  <relatedBuildCommands>
+        <li>UFLI_TinyChair</li>
+        <li>UFLI_Chair</li>
+		<li>UFLI_Couch</li>
+		<li>UFLI_CouchDouble</li>
+      </relatedBuildCommands>
+    </building>
+  </ThingDef>
+  
+  <ThingDef ParentName="TableGatherSpotBase">
+    <defName>UFLI_2X2_Table</defName>
+    <label>UF table 2X2</label>
+	<description>A standard four-person square table providing complete shared work and dining surface. The classic design simultaneously meets diverse social needs such as "peaceful meal sharing," "group brainstorming," and "secretly kicking each other's shins under the table."</description> 
+	<rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/Table/UFLI_2X2_Table</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(2.3,2.3)</drawSize>
+	  <drawOffset>(0,0,-0.11)</drawOffset> 
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <uiIconScale>1</uiIconScale>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>25</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>5</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">5</StyleDominance>
+    </statBases>
+    <size>(2,2)</size>
+    <costStuffCount>30</costStuffCount>
+	<stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+	<uiOrder>1570</uiOrder> 
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+	<building>
+	  <relatedBuildCommands>
+        <li>UFLI_TinyChair</li>
+        <li>UFLI_Chair</li>
+		<li>UFLI_Couch</li>
+		<li>UFLI_CouchDouble</li>
+      </relatedBuildCommands>
+    </building>
+  </ThingDef>
+  
+  <ThingDef ParentName="TableGatherSpotBase">
+    <defName>UFLI_2X4_Table</defName>
+    <label>UF table 2X4</label>
+	<description>Extended large desktop, essential for team building activities—guess who wasn't invited.</description> 
+    <graphicData>
+      <texPath>Things/Building/Table/UFLI_2X4_Table</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(4.6,2.3)</drawSize>
+	  <drawOffsetNorth>(0,0,-0.1)</drawOffsetNorth> 
+      <drawOffsetSouth>(0,0,-0.1)</drawOffsetSouth> 
+      <drawOffsetWest>(0,0,-0.05)</drawOffsetWest> 
+      <drawOffsetEast>(0,0,-0.05)</drawOffsetEast> 
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <uiIconScale>1</uiIconScale>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>1100</WorkToBuild>
+      <Mass>40</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>5</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">5</StyleDominance>
+    </statBases>
+    <size>(4,2)</size>
+	<stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>60</costStuffCount>
+	<uiOrder>1570</uiOrder> 
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+	<building>
+	  <relatedBuildCommands>
+        <li>UFLI_TinyChair</li>
+        <li>UFLI_Chair</li>
+		<li>UFLI_Couch</li>
+		<li>UFLI_CouchDouble</li>
+      </relatedBuildCommands>
+    </building>
+  </ThingDef>
+  
+  <ThingDef ParentName="TableGatherSpotBase">
+    <defName>UFLI_Linked_Table</defName>
+    <label>UF Linked Table</label>
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <description>A table can be linked.</description>
+    <graphicData>
+      <texPath>Things/Building/Table/Linked/UFLI_Linked_table</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <linkType>CornerFiller</linkType>
+      <linkFlags>
+        <li>Fences</li>
+      </linkFlags>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+        <edgeTop>Damage/Edge</edgeTop>
+        <edgeBot>Damage/Edge</edgeBot>
+        <edgeLeft>Damage/Edge</edgeLeft>
+        <edgeRight>Damage/Edge</edgeRight>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Table/Linked/UFLI_Linked_table_icon</uiIconPath>
+    <statBases>
+      <MaxHitPoints>75</MaxHitPoints>
+      <WorkToBuild>120</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>5</Beauty>
+      <Mass>10</Mass>
+    </statBases>    
+	<drawStyleCategory>Floors</drawStyleCategory> 
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <blockWind>false</blockWind>
+    <coversFloor>true</coversFloor>
+    <tickerType>Never</tickerType>
+    <rotatable>false</rotatable>
+    <selectable>true</selectable>
+    <neverMultiSelect>false</neverMultiSelect>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <holdsRoof>false</holdsRoof>
+    <staticSunShadowHeight>0.8</staticSunShadowHeight>
+    <blockLight>false</blockLight>
+    <altitudeLayer>Building</altitudeLayer>
+    <pathCost>40</pathCost>
+    <pathCostIgnoreRepeat>true</pathCostIgnoreRepeat>
+    <passability>PassThroughOnly</passability>
+    <castEdgeShadows>true</castEdgeShadows>
+    <fillPercent>0.65</fillPercent>
+    <building>
+      <isInert>true</isInert>
+    </building>
+    <uiOrder>1570</uiOrder> 
+	<designationCategory>UFLI_designation_group</designationCategory> 
+	<modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+	<building>
+	  <relatedBuildCommands>
+        <li>UFLI_TinyChair</li>
+        <li>UFLI_Chair</li>
+		<li>UFLI_Couch</li>
+		<li>UFLI_CouchDouble</li>
+      </relatedBuildCommands>
+	  <blueprintGraphicData>
+        <texPath>Things/Building/Table/Linked/UFLI_Linked_table_blueprint</texPath>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  
+   <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>UFLI_SchoolDesk</defName>
+    <label>UF school desk</label>
+    <description>A desk where adults can teach lessons to children.</description>
+    <graphicData>
+      <texPath>Things/Building/Table/UFLI_desk</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(2.3,2.3)</drawSize>
+	  <drawOffsetNorth>(0,0,-0.1)</drawOffsetNorth> 
+      <drawOffsetSouth>(0,0,-0.1)</drawOffsetSouth> 
+      <drawOffsetWest>(0,0,-0.1)</drawOffsetWest> 
+      <drawOffsetEast>(0,0,-0.1)</drawOffsetEast> 
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <uiIconScale>1</uiIconScale>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.15</staticSunShadowHeight>
+    <altitudeLayer>Building</altitudeLayer>
+    <designationCategory>UFLI_designation_group</designationCategory>
+    <uiOrder>1570</uiOrder>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <interactionCellIcon>DiningChair</interactionCellIcon>
+    <multipleInteractionCellOffsets>
+      <li>(1,0,-1)</li>
+      <li>(0,0,-1)</li>
+    </multipleInteractionCellOffsets>
+    <descriptionHyperlinks>
+      <ThingDef>Blackboard</ThingDef>
+	  <ThingDef>UFLI_Decoration_Big_Holographic</ThingDef>
+    </descriptionHyperlinks>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <passability>PassThroughOnly</passability>
+    <canOverlapZones>false</canOverlapZones>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>500</WorkToBuild>
+      <Mass>5</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <size>(2,1)</size>
+
+    <costStuffCount>30</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
+    <building>
+      <paintable>true</paintable>
+    </building>
+    <comps>
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>Blackboard</li>
+		  <li>UFLI_Decoration_Big_Holographic</li>
+        </linkableFacilities>
+      </li>
+      <li Class="CompProperties_StatEntry">
+        <compClass>CompStatEntrySchoolDesk</compClass>
+        <statCategoryDef>Building</statCategoryDef>
+        <statLabel>Learning rate bonus</statLabel>
+        <reportText>A multiplier on how quickly children learn during lessons which are assisted by this.</reportText>
+        <displayPriorityInCategory>300</displayPriorityInCategory>
+      </li>
+      <li Class="CompProperties_InspectString">
+        <compClass>CompInspectStringSchooldesk</compClass>
+        <inspectString>Learning rate bonus</inspectString>
+      </li>
+	  <li Class="UFLIFB.CompProperties_LearningRateBonus">
+         <learningRateOffset>0.50</learningRateOffset>
+       </li>
+    </comps>
+	<modExtensions>
+      <li Class="UFLIFB.StuffColorDisableExtension" />
+    </modExtensions>
+  </ThingDef>
+  
+  <ThingDef ParentName="FurnitureWithQualityBase">
+    <defName>UFLI_TinyChair</defName>
+    <label>UF Stool</label>
+    <description>This stool is designed for small apartments and features a comfortable seat cushion. Although there is storage underneath the chair, it's clear that once things are put in there, they will be permanently forgotten.</description>
+    <replaceTags>
+      <li>Chair</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>Things/Building/Chair/UFLI_TinyChair</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(1.5,1.5)</drawSize>
+      <damageData>
+        <rectN>(0,0,1,0.703125)</rectN>
+        <rectS>(0.09375,0,0.84375,1)</rectS>
+        <rectE>(0,0,0.84375,0.625)</rectE>
+        <rectW>(0.15625,0,0.84375,0.625)</rectW>
+      </damageData>
+      <shadowData>
+        <volume>(0.3, 0.33, 0.3)</volume>
+      </shadowData>
+    </graphicData>
+    <uiIconScale>1</uiIconScale>
+    <altitudeLayer>Building</altitudeLayer>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>500</WorkToBuild>
+      <Mass>2</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>3</Beauty>
+      <Comfort>0.8</Comfort>
+    </statBases>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>30</costStuffCount>
+    <pathCost>30</pathCost>
+    <fillPercent>0.40</fillPercent>
+    <designationHotKey>Misc8</designationHotKey>
+	<defaultPlacingRot>South</defaultPlacingRot>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+    <uiOrder>1580</uiOrder>
+    <building>
+      <isSittable>true</isSittable>
+      <destroySound>BuildingDestroyed_Soft_Small</destroySound>
+	  <relatedBuildCommands>
+        <li>UFLI_1X1_Table</li>
+		<li>UFLI_1X2_Table</li>
+		<li>UFLI_2X2_Table</li>
+		<li>UFLI_2X4_Table</li>
+      </relatedBuildCommands>
+    </building>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  <ThingDef ParentName="FurnitureWithQualityBase">
+    <defName>UFLI_Chair</defName>
+    <label>UF Chair</label>
+    <description>This futuristic chair is tailored for those who sit for extended periods, automatically adapting to the natural curve of the lumbar region.</description>
+    <replaceTags>
+      <li>Chair</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>Things/Building/Chair/UFLI_Chair</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(1.5,1.5)</drawSize>
+      <damageData>
+        <rectN>(0,0,1,0.703125)</rectN>
+        <rectS>(0.09375,0,0.84375,1)</rectS>
+        <rectE>(0,0,0.84375,0.625)</rectE>
+        <rectW>(0.15625,0,0.84375,0.625)</rectW>
+      </damageData>
+      <shadowData>
+        <volume>(0.3, 0.33, 0.3)</volume>
+      </shadowData>
+    </graphicData>
+    <uiIconScale>0.8</uiIconScale>
+    <altitudeLayer>Building</altitudeLayer>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>1000</WorkToBuild>
+      <Mass>5</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>5</Beauty>
+      <Comfort>0.9</Comfort>
+    </statBases>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+
+    <costStuffCount>30</costStuffCount>
+	
+    <pathCost>30</pathCost>
+    <fillPercent>0.40</fillPercent>
+    <designationHotKey>Misc8</designationHotKey>
+	<defaultPlacingRot>South</defaultPlacingRot>
+    <constructionSkillPrerequisite>2</constructionSkillPrerequisite>
+    <uiOrder>1580</uiOrder>
+    <building>
+      <isSittable>true</isSittable>
+      <destroySound>BuildingDestroyed_Soft_Small</destroySound>
+	  <relatedBuildCommands>
+        <li>UFLI_1X1_Table</li>
+		<li>UFLI_1X2_Table</li>
+		<li>UFLI_2X2_Table</li>
+		<li>UFLI_2X4_Table</li>
+      </relatedBuildCommands>
+    </building>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  <ThingDef ParentName="FurnitureWithQualityBase">
+    <defName>UFLI_Couch</defName>
+    <label>UF Couch</label>
+    <description>A comfortable single-person couch featuring seat heating and adjustable backrest functionality. With a dream immersion device, one can experience exciting in virtual reality alone.</description>
+    <replaceTags>
+      <li>Chair</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>Things/Building/Chair/UFLI_Couch</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(2.4,2.4)</drawSize>
+      <damageData>
+        <rectN>(0,0,1,0.703125)</rectN>
+        <rectS>(0.09375,0,0.84375,1)</rectS>
+        <rectE>(0,0,0.84375,0.625)</rectE>
+        <rectW>(0.15625,0,0.84375,0.625)</rectW>
+      </damageData>
+      <shadowData>
+        <volume>(0.3, 0.33, 0.3)</volume>
+      </shadowData>
+	  <drawOffsetNorth>(0,0,0.15)</drawOffsetNorth> 
+      <drawOffsetSouth>(0,0,0.15)</drawOffsetSouth> 
+      <drawOffsetWest>(0,0,0.3)</drawOffsetWest> 
+      <drawOffsetEast>(0,0,0.3)</drawOffsetEast> 
+    </graphicData>
+    <uiIconScale>0.8</uiIconScale>
+    <altitudeLayer>Building</altitudeLayer>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>1200</WorkToBuild>
+      <Mass>18</Mass>
+      <Flammability>0.2</Flammability>
+      <Beauty>10</Beauty>
+      <Comfort>1.5</Comfort>
+    </statBases>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <size>(1,1)</size>
+    <stuffCategories Inherit="False">
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>60</costStuffCount>
+	<costList>
+      <Steel>15</Steel>
+    </costList>
+	
+	<comps>
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Chair/UFLI_Couch_light</texPath>
+			<drawSize>(2.4,2.4)</drawSize>
+      		<graphicClass>Graphic_Multi</graphicClass>
+      		<drawOffsetNorth>(0,0,0.15)</drawOffsetNorth> 
+      		<drawOffsetSouth>(0,0,0.15)</drawOffsetSouth> 
+      		<drawOffsetWest>(0,0,0.3)</drawOffsetWest> 
+      		<drawOffsetEast>(0,0,0.3)</drawOffsetEast> 
+		</graphicDataExtra>
+	  </li>
+    </comps>
+	
+    <pathCost>30</pathCost>
+    <fillPercent>0.40</fillPercent>
+    <designationHotKey>Misc8</designationHotKey>
+	<defaultPlacingRot>South</defaultPlacingRot>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <uiOrder>1580</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+    <building>
+      <isSittable>true</isSittable>
+      <destroySound>BuildingDestroyed_Soft_Small</destroySound>
+	  <relatedBuildCommands>
+        <li>UFLI_1X1_Table</li>
+		<li>UFLI_1X2_Table</li>
+		<li>UFLI_2X2_Table</li>
+		<li>UFLI_2X4_Table</li>
+      </relatedBuildCommands>
+    </building>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  <ThingDef ParentName="FurnitureWithQualityBase">
+    <defName>UFLI_CouchDouble</defName>
+    <label>UF Double Couch</label>
+    <description>A comfortable two-person couch featuring seat heating and adjustable backrest functionality, ideal for comfortably watching TV or playing games with your partner—provided you have one (I mean the TV).</description>
+    <replaceTags>
+      <li>Chair</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>Things/Building/Chair/UFLI_CouchDouble</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(2.4,2.4)</drawSize>
+      <damageData>
+        <rectN>(0,0,1,0.703125)</rectN>
+        <rectS>(0.09375,0,0.84375,1)</rectS>
+        <rectE>(0,0,0.84375,0.625)</rectE>
+        <rectW>(0.15625,0,0.84375,0.625)</rectW>
+      </damageData>
+      <shadowData>
+        <volume>(0.3, 0.33, 0.3)</volume>
+      </shadowData>
+	  <drawOffsetNorth>(0,0,0.15)</drawOffsetNorth> 
+      <drawOffsetSouth>(0,0,0.15)</drawOffsetSouth> 
+      <drawOffsetWest>(0,0,0)</drawOffsetWest> 
+      <drawOffsetEast>(0,0,0)</drawOffsetEast> 
+    </graphicData>
+    <uiIconScale>1.3</uiIconScale>
+    <altitudeLayer>Building</altitudeLayer>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>1500</WorkToBuild>
+      <Mass>30</Mass>
+      <Flammability>0.2</Flammability>
+      <Beauty>15</Beauty>
+      <Comfort>1.5</Comfort>
+    </statBases>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <size>(2,1)</size>
+    <stuffCategories Inherit="False">
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>100</costStuffCount>
+	<costList>
+      <Steel>25</Steel>
+    </costList>
+	
+	<comps>
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Chair/UFLI_CouchDouble_light</texPath>
+			<drawSize>(2.4,2.4)</drawSize>
+      		<graphicClass>Graphic_Multi</graphicClass>
+      		<drawOffsetNorth>(0,0,0.15)</drawOffsetNorth> 
+      		<drawOffsetSouth>(0,0,0.15)</drawOffsetSouth> 
+      		<drawOffsetWest>(0,0,0)</drawOffsetWest> 
+      		<drawOffsetEast>(0,0,0)</drawOffsetEast> 
+		</graphicDataExtra>
+	  </li>
+    </comps>
+	
+    <pathCost>30</pathCost>
+    <fillPercent>0.40</fillPercent>
+    <designationHotKey>Misc8</designationHotKey>
+	<defaultPlacingRot>South</defaultPlacingRot>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <uiOrder>1580</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+    <building>
+      <isSittable>true</isSittable>
+	  <multiSittable>true</multiSittable>
+      <destroySound>BuildingDestroyed_Soft_Small</destroySound>
+	  <relatedBuildCommands>
+		<li>UFLI_1X2_Table</li>
+		<li>UFLI_2X2_Table</li>
+		<li>UFLI_2X4_Table</li>
+      </relatedBuildCommands>
+    </building>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  <ThingDef ParentName="FurnitureWithQualityBase">
+    <defName>UFLI_OutdoorDouble</defName>
+    <label>UF Double Bench</label>
+    <description>A outdoor bench.</description>
+    <replaceTags>
+      <li>Chair</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>Things/Building/Chair/UFLI_OutdoorDouble</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(2.2,2.2)</drawSize>
+      <damageData>
+        <rectN>(0,0,1,0.703125)</rectN>
+        <rectS>(0.09375,0,0.84375,1)</rectS>
+        <rectE>(0,0,0.84375,0.625)</rectE>
+        <rectW>(0.15625,0,0.84375,0.625)</rectW>
+      </damageData>
+      <shadowData>
+        <volume>(0.3, 0.33, 0.3)</volume>
+      </shadowData>
+	  <drawOffsetNorth>(0,0,0.25)</drawOffsetNorth> 
+      <drawOffsetSouth>(0,0,0.25)</drawOffsetSouth> 
+      <drawOffsetWest>(0,0,0)</drawOffsetWest> 
+      <drawOffsetEast>(0,0,0)</drawOffsetEast> 
+    </graphicData>
+    <uiIconScale>1.3</uiIconScale>
+    <altitudeLayer>Building</altitudeLayer>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>1000</WorkToBuild>
+      <Mass>15</Mass>
+      <Flammability>0.2</Flammability>
+      <Beauty>15</Beauty>
+	  <BeautyOutdoors>15</BeautyOutdoors>
+      <Comfort>0.8</Comfort>
+    </statBases>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <size>(2,1)</size>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>80</costStuffCount>
+		
+    <pathCost>30</pathCost>
+    <fillPercent>0.40</fillPercent>
+    <designationHotKey>Misc8</designationHotKey>
+	<defaultPlacingRot>South</defaultPlacingRot>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+    <uiOrder>1580</uiOrder>
+    <building>
+      <isSittable>true</isSittable>
+	  <multiSittable>true</multiSittable>
+      <destroySound>BuildingDestroyed_Soft_Small</destroySound>
+    </building>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  <ThingDef ParentName="FurnitureWithQualityBase">
+    <defName>UFLI_Beach_lounger</defName>
+    <label>UF Beach lounger</label>
+    <description>A Beach lounger.</description>
+    <replaceTags>
+      <li>Chair</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>Things/Building/Chair/UFLI_Beach_lounger</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(2.2,2.2)</drawSize>
+      <damageData>
+        <rectN>(0,0,1,0.703125)</rectN>
+        <rectS>(0.09375,0,0.84375,1)</rectS>
+        <rectE>(0,0,0.84375,0.625)</rectE>
+        <rectW>(0.15625,0,0.84375,0.625)</rectW>
+      </damageData>
+      <shadowData>
+        <volume>(0.3, 0.33, 0.3)</volume>
+      </shadowData>
+	  <drawOffsetNorth>(0,0,0)</drawOffsetNorth> 
+      <drawOffsetSouth>(0,0,0)</drawOffsetSouth> 
+      <drawOffsetWest>(0,0,0.25)</drawOffsetWest> 
+      <drawOffsetEast>(0,0,0.25)</drawOffsetEast> 
+    </graphicData>
+    <uiIconScale>1.1</uiIconScale>
+    <altitudeLayer>Building</altitudeLayer>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>1000</WorkToBuild>
+      <Mass>15</Mass>
+      <Flammability>0.2</Flammability>
+      <Beauty>15</Beauty>
+	  <BeautyOutdoors>25</BeautyOutdoors>
+      <Comfort>1.2</Comfort>
+    </statBases>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <size>(1,2)</size>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>50</costStuffCount>
+	<costList>
+      <Steel>10</Steel>
+    </costList>	
+    <pathCost>30</pathCost>
+    <fillPercent>0.40</fillPercent>
+    <designationHotKey>Misc8</designationHotKey>
+	<defaultPlacingRot>West</defaultPlacingRot>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+    <uiOrder>1580</uiOrder>
+    <building>
+      <isSittable>true</isSittable>
+	  <multiSittable>true</multiSittable>
+      <destroySound>BuildingDestroyed_Soft_Small</destroySound>
+    </building>
+	<designationCategory>UFLI_designation_group</designationCategory> 
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Sunshader</defName> 
+    <label>UF Sunshader</label> 
+    <description>A Sunshader.</description> 
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_Sunshader</texPath> 
+      <graphicClass>Graphic_Single</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(3,3)</drawSize> 
+	  <drawOffset>(0,0,1)</drawOffset> 
+    </graphicData>
+	<rotatable>false</rotatable>
+	<altitudeLayer>BuildingOnTop</altitudeLayer> 
+	<thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+	<uiIconScale>0.4</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>400</MaxHitPoints>  
+      <WorkToBuild>700</WorkToBuild> 
+      <Mass>4</Mass> 
+      <Flammability>0.1</Flammability> 
+      <Beauty>60</Beauty> 
+    </statBases>
+    <pathCost>30</pathCost>
+	<fillPercent>0.1</fillPercent>
+	<size>(1,1)</size>
+	<stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>35</costStuffCount>
+	<building>
+	  <paintable>true</paintable>
+    </building>
+	<minifiedDef>MinifiedThing</minifiedDef>
+	<minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>  
+	<constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group</designationCategory>
+	<uiOrder>1580</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="StorageShelfBase">
+    <defName>UFLI_Shelf</defName> 
+    <label>UF Shelf</label>  
+    <description>A shelf.</description>  
+	<uiOrder>1590</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Storage/UFLI_Shelf</texPath>  
+      <graphicClass>Graphic_Multi</graphicClass>  
+	  <shaderType>CutoutComplex</shaderType>  
+      <drawSize>(3,2.25)</drawSize> 
+    </graphicData>
+	<altitudeLayer>Building</altitudeLayer> 
+    <costStuffCount>20</costStuffCount> 
+	<stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints> 
+      <Mass>15</Mass> 
+      <WorkToBuild>450</WorkToBuild> 
+	  <Flammability>0.2</Flammability> 
+    </statBases>
+    <size>(2,1)</size> 
+	<designationCategory>UFLI_designation_group_II</designationCategory> 
+
+  </ThingDef>
+  
+  <ThingDef ParentName="BookcaseBase">
+    <defName>UFLI_Bookcase</defName>
+    <label>UF Bookcase</label>
+    <description>A book case.</description> 
+	<uiOrder>1590</uiOrder>
+    <graphicData> 
+      <texPath>Things/Building/Storage/UFLI_Bookcase</texPath>  
+      <graphicClass>Graphic_Multi</graphicClass> 
+	  <shaderType>CutoutComplex</shaderType>  
+      <drawSize>(3,2.25)</drawSize>  
+    </graphicData>
+	<altitudeLayer>Building</altitudeLayer>  
+    <costStuffCount>30</costStuffCount>  
+    <statBases>  
+      <MaxHitPoints>200</MaxHitPoints> 
+      <Mass>15</Mass> 
+      <WorkToBuild>500</WorkToBuild> 
+	  <Flammability>0.2</Flammability> 
+	  <Beauty>15</Beauty>  
+    </statBases>
+    <size>(2,1)</size> 
+	<stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <building>  
+      <bookendGraphicEast> 
+        <texPath>Things/Building/Storage/UFLI_Bookcase_Bookend_east</texPath> 
+        <graphicClass>Graphic_Single</graphicClass> 
+		<shaderType>CutoutComplex</shaderType> 
+        <addTopAltitudeBias>true</addTopAltitudeBias> 
+        <drawSize>(2.25,3)</drawSize> 
+      </bookendGraphicEast>
+      <bookendGraphicNorth> 
+        <texPath>Things/Building/Storage/UFLI_Bookcase_Bookend_north</texPath>  
+        <graphicClass>Graphic_Single</graphicClass> 
+		<shaderType>CutoutComplex</shaderType> 
+        <addTopAltitudeBias>true</addTopAltitudeBias> 
+        <drawSize>(3,2.25)</drawSize>  
+      </bookendGraphicNorth>
+    </building>
+	<designationCategory>UFLI_designation_group_II</designationCategory> 
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Vent</defName>
+    <label>UF Vent</label>
+    <description>A vent for air circulation between two rooms. Placing multiple vents along a wall increases temperature flow. This model does not replace the wall and can be mounted directly on it.</description>
+    <thingClass>Building_Vent</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Other/UFLI_Vent</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+	  <drawOffsetNorth>(0,0,-0.3)</drawOffsetNorth> 
+      <drawOffsetSouth>(0,0,-0.3)</drawOffsetSouth> 
+      <drawOffsetWest>(0,0,0)</drawOffsetWest> 
+      <drawOffsetEast>(0,0,0)</drawOffsetEast> 
+	  <drawSize>(1.5)</drawSize> 
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <passability>Impassable</passability>
+    <blockWind>true</blockWind>
+    <fillPercent>1</fillPercent>
+    <coversFloor>true</coversFloor>
+    <blockLight>true</blockLight>
+    <blockWeather>true</blockWeather>
+    <castEdgeShadows>false</castEdgeShadows>
+    <canOverlapZones>false</canOverlapZones>
+    <staticSunShadowHeight>1.0</staticSunShadowHeight>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <MaxHitPoints>400</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <tickerType>Rare</tickerType>
+    <costList>
+      <Steel>30</Steel>
+    </costList>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <placeWorkers>
+      <li>PlaceWorker_Vent</li>
+    </placeWorkers>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+	<ignoreConfigErrors>true</ignoreConfigErrors>
+	<building>  
+      <isEdifice>false</isEdifice> 
+	  <canPlaceOverWall>false</canPlaceOverWall>
+      <canExchangeVacuum>true</canExchangeVacuum>
+      <isAirtight>true</isAirtight>
+	  <paintable>true</paintable>  
+    </building>
+	<clearBuildingArea>false</clearBuildingArea>
+    <designationCategory>UFLI_designation_group</designationCategory> 
+    <designationHotKey>Misc8</designationHotKey>
+	<uiOrder>1569</uiOrder>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <commandTexture>UI/Commands/Vent</commandTexture>
+        <commandLabelKey>CommandDesignateOpenCloseVentLabel</commandLabelKey>
+        <commandDescKey>CommandDesignateOpenCloseVentDesc</commandDescKey>
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Battery</defName>
+    <label>UF Armored Battery</label>
+    <description>Used to store excess power and release it when power supply is insufficient. It uses better protective armor and has a cover on top for waterproofing, so it will not short-circuit in the rain.</description>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <thingClass>Building_Battery</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Other/UFLI_Battery</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,3)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <blockWind>true</blockWind>
+    <castEdgeShadows>true</castEdgeShadows>
+    <fillPercent>0.40</fillPercent>
+    <tickerType>Normal</tickerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsPower</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>2000</MaxHitPoints>
+      <WorkToBuild>800</WorkToBuild>
+      <Mass>20</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>15</Beauty>
+    </statBases>
+    <size>(1,2)</size>
+	
+	<damageMultipliers>
+	   	<li>
+        	<damageDef>EMP</damageDef>
+        	<multiplier>0</multiplier>
+        </li>
+	   	<li>
+        	<damageDef>Stun</damageDef>
+        	<multiplier>0</multiplier>
+        </li>
+     </damageMultipliers>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <costList>
+      <Steel>120</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Battery">
+        <storedEnergyMax>10000</storedEnergyMax>
+        <efficiency>1</efficiency>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+    </comps>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <designationCategory>UFLI_designation_group_II</designationCategory> 
+    <uiOrder>2020</uiOrder>
+    <staticSunShadowHeight>0.2</staticSunShadowHeight>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designationHotKey>Misc4</designationHotKey>
+    <canOverlapZones>false</canOverlapZones>
+	<defaultPlacingRot>East</defaultPlacingRot>
+  </ThingDef>
+ 
+</Defs>

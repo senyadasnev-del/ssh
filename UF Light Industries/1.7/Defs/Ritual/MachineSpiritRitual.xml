@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>UF_MachineSpiritRitual</defName>
+    <label>machine-spirit liturgy</label>
+    <description>A ceremony of binary invocations, silent calibration, and shared reverence for the spirits of gantry printers.</description>
+    <issue>Ritual</issue>
+    <impact>Medium</impact>
+    <iconPath>UI/Icons/Rituals/RitualFestival</iconPath>
+    <preceptClass>Precept_Ritual</preceptClass>
+    <visible>false</visible>
+    <isNonIdeoRitual>true</isNonIdeoRitual>
+    <mergeRitualGizmosFromAllIdeos>true</mergeRitualGizmosFromAllIdeos>
+    <ritualPatternBase>UF_MachineSpiritPattern</ritualPatternBase>
+    <allowDuplicates>false</allowDuplicates>
+    <countsTowardsPreceptLimit>false</countsTowardsPreceptLimit>
+    <selectionWeight>1</selectionWeight>
+    <useRepeatPenalty>false</useRepeatPenalty>
+    <classic>true</classic>
+  </PreceptDef>
+
+  <RitualPatternDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>UF_MachineSpiritPattern</defName>
+    <alwaysStartAnytime>true</alwaysStartAnytime>
+    <allowOtherInstances>false</allowOtherInstances>
+    <ritualOnlyForIdeoMembers>false</ritualOnlyForIdeoMembers>
+    <ritualTargetFilter>UF_MachineSpiritSelectedAltar</ritualTargetFilter>
+    <ritualObligationTargetFilter>UF_MachineSpiritAltarTarget</ritualObligationTargetFilter>
+    <ritualBehavior>UF_MachineSpiritBehavior</ritualBehavior>
+    <ritualOutcomeEffect>UF_MachineSpiritOutcome</ritualOutcomeEffect>
+    <playsIdeoMusic>false</playsIdeoMusic>
+  </RitualPatternDef>
+
+  <RitualTargetFilterDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>UF_MachineSpiritSelectedAltar</defName>
+    <workerClass>RitualTargetFilter_SelectedThing</workerClass>
+  </RitualTargetFilterDef>
+
+  <RitualObligationTargetFilterDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>UF_MachineSpiritAltarTarget</defName>
+    <workerClass>RitualObligationTargetWorker_ThingDef</workerClass>
+    <thingDefs>
+      <li>UF_MachineSpiritRitualAltar</li>
+    </thingDefs>
+  </RitualObligationTargetFilterDef>
+
+  <RitualBehaviorDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>UF_MachineSpiritBehavior</defName>
+    <workerClass>UFRecipes.Ritual.RitualBehaviorWorker_MachineSpirit</workerClass>
+    <durationTicks>2500</durationTicks>
+    <spectatorsLabel>participants</spectatorsLabel>
+    <spectatorGerund>pray</spectatorGerund>
+    <roles>
+      <li Class="RitualRoleColonist">
+        <label>officiant</label>
+        <id>officiant</id>
+        <required>true</required>
+        <maxCount>1</maxCount>
+        <countsAsParticipant>true</countsAsParticipant>
+        <allowChild>false</allowChild>
+        <usedSkill>Crafting</usedSkill>
+        <mustBeAbleToReachTarget>true</mustBeAbleToReachTarget>
+      </li>
+    </roles>
+    <stages>
+      <li>
+        <defaultDuty>Spectate</defaultDuty>
+        <essential>true</essential>
+        <endTriggers>
+          <li Class="StageEndTrigger_DurationPercentage">
+            <percentage>0.2</percentage>
+          </li>
+        </endTriggers>
+        <roleBehaviors>
+          <li>
+            <roleId>officiant</roleId>
+            <dutyDef>UF_MachineSpiritSpeech</dutyDef>
+            <speakerInteraction>UF_MachineSpiritInvocation</speakerInteraction>
+            <customPositions>
+              <li Class="RitualPosition_BesideThing" />
+            </customPositions>
+          </li>
+        </roleBehaviors>
+      </li>
+      <li>
+        <defaultDuty>UF_MachineSpiritStillPrayer</defaultDuty>
+        <endTriggers>
+          <li Class="StageEndTrigger_DurationPercentage">
+            <percentage>0.3</percentage>
+          </li>
+        </endTriggers>
+      </li>
+      <li>
+        <defaultDuty>UF_MachineSpiritBowPrayer</defaultDuty>
+        <allowedSpectateSidesOverride>Horizontal</allowedSpectateSidesOverride>
+        <endTriggers>
+          <li Class="StageEndTrigger_DurationPercentage">
+            <percentage>0.5</percentage>
+          </li>
+        </endTriggers>
+      </li>
+    </stages>
+  </RitualBehaviorDef>
+
+  <RitualOutcomeEffectDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>UF_MachineSpiritOutcome</defName>
+    <description>Depending on quality, the ceremony may repair breakdowns or inspire gantry printers across all loaded maps.</description>
+    <workerClass>UFRecipes.Ritual.RitualOutcomeEffectWorker_MachineSpirit</workerClass>
+    <startingQuality>0</startingQuality>
+    <minQuality>0</minQuality>
+    <maxQuality>5</maxQuality>
+    <allowAttachableOutcome>false</allowAttachableOutcome>
+    <givesDevelopmentPoints>false</givesDevelopmentPoints>
+    <comps>
+      <li Class="RitualOutcomeComp_ParticipantCount">
+        <label>participants</label>
+        <curve>
+          <points>
+            <li>(0,0)</li>
+            <li>(4,0.75)</li>
+            <li>(8,1.5)</li>
+          </points>
+        </curve>
+      </li>
+      <li Class="RitualOutcomeComp_PawnSkill">
+        <label>officiant crafting skill</label>
+        <roleId>officiant</roleId>
+        <skillDef>Crafting</skillDef>
+        <curve>
+          <points>
+            <li>(0,0)</li>
+            <li>(10,0.75)</li>
+            <li>(20,1.5)</li>
+          </points>
+        </curve>
+      </li>
+    </comps>
+    <outcomeChances>
+      <li Class="UFRecipes.Ritual.RitualOutcomePossibility_MachineSpirit">
+        <tier>0</tier>
+        <label>Silent echo</label>
+        <description>The {0} ended without a response.</description>
+        <chance>0.2</chance>
+        <positivityIndex>-1</positivityIndex>
+      </li>
+      <li Class="UFRecipes.Ritual.RitualOutcomePossibility_MachineSpirit">
+        <tier>1</tier>
+        <label>Spirits appeased</label>
+        <description>The {0} calmed troubled machine spirits.</description>
+        <chance>0.25</chance>
+        <positivityIndex>0</positivityIndex>
+        <repair>true</repair>
+      </li>
+      <li Class="UFRecipes.Ritual.RitualOutcomePossibility_MachineSpirit">
+        <tier>2</tier>
+        <label>Revelation</label>
+        <description>The {0} brought inspiration to the printers.</description>
+        <chance>0.25</chance>
+        <positivityIndex>1</positivityIndex>
+        <grants>2</grants>
+      </li>
+      <li Class="UFRecipes.Ritual.RitualOutcomePossibility_MachineSpirit">
+        <tier>3</tier>
+        <label>Sacred unction</label>
+        <description>The {0} restored and inspired the printers.</description>
+        <chance>0.2</chance>
+        <positivityIndex>2</positivityIndex>
+        <repair>true</repair>
+        <grants>2</grants>
+      </li>
+      <li Class="UFRecipes.Ritual.RitualOutcomePossibility_MachineSpirit">
+        <tier>4</tier>
+        <label>Transcendent grace</label>
+        <description>The {0} blessed every unoccupied printer spirit.</description>
+        <chance>0.1</chance>
+        <positivityIndex>3</positivityIndex>
+        <repair>true</repair>
+        <grantAll>true</grantAll>
+        <limitedPool>true</limitedPool>
+      </li>
+    </outcomeChances>
+  </RitualOutcomeEffectDef>
+</Defs>

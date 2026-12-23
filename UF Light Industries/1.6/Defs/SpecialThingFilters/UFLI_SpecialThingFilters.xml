@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <SpecialThingFilterDef>
+    <defName>UFLI_AllowNonWashableApparel</defName>
+    <label>allow non-washable apparel</label>
+    <parentCategory>Apparel</parentCategory>
+    <allowedByDefault>true</allowedByDefault>
+    <saveKey>UFLI_allowNonWashableApparel</saveKey>
+    <workerClass>UFLIFB.SpecialThingFilterWorker_NonWashableApparel</workerClass>
+  </SpecialThingFilterDef>
+
+  <SpecialThingFilterDef>
+    <defName>UFLI_AllowNonWashableWeapons</defName> 
+    <label>allow non-washable weapons</label>
+    <parentCategory>Weapons</parentCategory>
+    <allowedByDefault>true</allowedByDefault>
+    <saveKey>UFLI_allowNonWashableWeapons</saveKey>
+    <workerClass>UFLIFB.SpecialThingFilterWorker_NonWashableWeapons</workerClass>
+  </SpecialThingFilterDef>
+
+</Defs>

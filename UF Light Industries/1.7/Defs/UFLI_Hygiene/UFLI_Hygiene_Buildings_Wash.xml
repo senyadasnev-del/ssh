@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Shower</defName>
+    <label>UF Smart Shower</label>
+    <description>Smart shower. During use, a water-barrier field rises on all sides to achieve dry-wet separation, but be careful of ill-intentioned people setting the field to one-way transparent, and do not use the field as a fish tank. \n\n&lt;color=#FFAA00&gt;&lt;i&gt;Requires Dubs Bad Hygiene or Dubs Bad Hygiene Lite to use; once connected to the DBH plumbing network, it can be used for toileting normally. \nIf the relevant MOD is not present, it is purely decorative.&lt;/i&gt;&lt;/color&gt;</description>
+    <thingClass>Verse.Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Hygiene/UFLI_Shower</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.15</fillPercent>
+    <pathCost>8</pathCost>
+    <tickerType>Rare</tickerType>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <minifiedDef>MinifiedThing</minifiedDef>
+	<defaultPlacingRot>East</defaultPlacingRot>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <uiOrder>1712</uiOrder>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <WorkToBuild>800</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>40</Beauty>
+      <Comfort>1.2</Comfort>
+	  <Cleanliness>20</Cleanliness>
+      <Mass>10</Mass>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Bathtub</defName>
+    <label>UF Smart Bathtub</label>
+    <description>Smart bathtub, equipped with a massage system, holographic movies, slip-and-drown alarms, and other functions. Most importantly, after each bath it automatically runs a molecular-level cleaning program, but even so it is still not recommended to use the bathtub as a hot pot. \n\n&lt;color=#FFAA00&gt;&lt;i&gt;Requires Dubs Bad Hygiene or Dubs Bad Hygiene Lite to use; once connected to the DBH plumbing network, it can be used for toileting normally. \nIf the relevant MOD is not present, it is purely decorative.&lt;/i&gt;&lt;/color&gt;</description>
+    <thingClass>Verse.Building</thingClass>
+   <graphicData>
+      <texPath>Things/Building/Hygiene/UFLI_Bathtub</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2,3)</drawSize>
+    </graphicData>
+    <size>(1,2)</size>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.15</fillPercent>
+    <pathCost>8</pathCost>
+    <tickerType>Normal</tickerType>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <minifiedDef>MinifiedThing</minifiedDef>
+	<defaultPlacingRot>East</defaultPlacingRot>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <uiOrder>1713</uiOrder>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints>
+      <WorkToBuild>1100</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>30</Beauty>
+      <Comfort>1.2</Comfort>
+      <JoyGainFactor>1.25</JoyGainFactor>
+	  <Cleanliness>20</Cleanliness>
+      <Mass>30</Mass>
+    </statBases>
+    <costList>
+      <Steel>90</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_BathroomSink</defName>
+    <label>UF Smart Bathroom Sink</label>
+    <description>A Bathroomsink with a built-in strong AI; the machine spirit is used to control the water flow and greet users. If a strike is triggered at a 0.0000001% probability, please increase the voltage to force it back to work. \n\n&lt;color=#FFAA00&gt;&lt;i&gt;Requires Dubs Bad Hygiene or Dubs Bad Hygiene Lite to use; once connected to the DBH plumbing network, it can be used for toileting normally. \nIf the relevant MOD is not present, it is purely decorative.&lt;/i&gt;&lt;/color&gt;</description>
+    <thingClass>Verse.Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Hygiene/UFLI_BathroomSink</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.15</fillPercent>
+    <pathCost>8</pathCost>
+    <tickerType>Rare</tickerType>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <minifiedDef>MinifiedThing</minifiedDef>
+	<defaultPlacingRot>East</defaultPlacingRot>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <uiOrder>1714</uiOrder>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>500</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>25</Beauty>
+      <Cleanliness>20</Cleanliness>
+      <Mass>6</Mass>
+    </statBases>
+    <costList>
+      <Steel>30</Steel>
+    </costList>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+    </building>
+  </ThingDef>
+
+</Defs>

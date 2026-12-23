@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFLI_WashApparel_Recipe.label>清洗装备</UFLI_WashApparel_Recipe.label>
+  <UFLI_WashApparel_Recipe.description>强迫洗衣机里的左爻奴隶清洗一件衣物，去除其“死者衣物”的标签。</UFLI_WashApparel_Recipe.description>
+  <UFLI_WashApparel_Recipe.jobString>正在清洗装备。</UFLI_WashApparel_Recipe.jobString>
+  
+  <UFLI_WashWeapon_Recipe.label>清洗武器</UFLI_WashWeapon_Recipe.label>
+  <UFLI_WashWeapon_Recipe.description>强迫洗衣机里的哈基米奴隶，用爪子刮掉其“生物编码武器”的标签。</UFLI_WashWeapon_Recipe.description>
+  <UFLI_WashWeapon_Recipe.jobString>正在清洗武器。</UFLI_WashWeapon_Recipe.jobString>
+  
+  <UFLI_SetQualityApparel_Recipe.label>升品衣物</UFLI_SetQualityApparel_Recipe.label>
+  <UFLI_SetQualityApparel_Recipe.description>强迫洗衣机里的矮人奴隶，把一件衣物升级成传说品质。</UFLI_SetQualityApparel_Recipe.description>
+  <UFLI_SetQualityApparel_Recipe.jobString>正在升品衣物。</UFLI_SetQualityApparel_Recipe.jobString>
+  
+  <UFLI_SetQualityWeapons_Recipe.label>升品武器</UFLI_SetQualityWeapons_Recipe.label>
+  <UFLI_SetQualityWeapons_Recipe.description>强迫洗衣机里的矮脚鼠奴隶，把一件武器升级成传说品质。</UFLI_SetQualityWeapons_Recipe.description>
+  <UFLI_SetQualityWeapons_Recipe.jobString>正在升品武器。</UFLI_SetQualityWeapons_Recipe.jobString>
+</LanguageData>

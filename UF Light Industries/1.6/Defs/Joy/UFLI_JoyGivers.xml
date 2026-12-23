@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <JoyGiverDef>
+    <defName>UFLI_UseTelescope</defName>
+    <giverClass>JoyGiver_InteractBuildingInteractionCell</giverClass>
+    <baseChance>2</baseChance>
+    <thingDefs>
+      <li>UFLI_Telescope</li>
+    </thingDefs>
+    <jobDef>UFLI_UseTelescope</jobDef>
+    <joyKind>Telescope</joyKind>
+    <requiredCapacities>
+      <li>Sight</li>
+    </requiredCapacities>
+  </JoyGiverDef>
+  
+  <JobDef>
+    <defName>UFLI_UseTelescope</defName>
+    <driverClass>JobDriver_WatchBuilding</driverClass>
+    <reportString>using telescope.</reportString>
+    <joyDuration>4000</joyDuration>
+    <joyMaxParticipants>1</joyMaxParticipants>
+    <joyKind>Telescope</joyKind>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+  
+  <JoyGiverDef>
+    <defName>UFLI_Watchlaptop</defName>
+    <giverClass>JoyGiver_WatchBuilding</giverClass>
+    <baseChance>3.5</baseChance>
+    <canDoWhileInBed>true</canDoWhileInBed>
+    <thingDefs>
+      <li>UFLI_laptop</li>
+    </thingDefs>
+    <jobDef>UFLI_Watchlaptop</jobDef>
+    <joyKind>Television</joyKind>
+    <requiredCapacities>
+      <li>Sight</li>
+    </requiredCapacities>
+  </JoyGiverDef>
+  
+  <JobDef>
+    <defName>UFLI_Watchlaptop</defName>
+    <driverClass>JobDriver_WatchTelevision</driverClass>
+    <reportString>watching laptop.</reportString>
+    <joyDuration>4000</joyDuration>
+    <joyMaxParticipants>8</joyMaxParticipants>
+    <joyKind>Television</joyKind>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    <isCrawlingIfDowned>false</isCrawlingIfDowned>
+  </JobDef>
+  
+  <JobDef>
+    <defName>UFLI_UseTreadmill</defName>
+    <driverClass>JobDriver_WatchBuilding</driverClass>
+    <reportString>Gym Sport</reportString>
+    <joyDuration>4000</joyDuration>
+    <joyMaxParticipants>1</joyMaxParticipants>
+    <joySkill>Melee</joySkill>
+    <joyXpPerTick>0.006</joyXpPerTick>
+    <joyKind>UFLI_Gym</joyKind>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+  
+  <JoyGiverDef>
+    <defName>UFLI_UseTreadmill</defName>
+    <giverClass>JoyGiver_InteractBuildingInteractionCell</giverClass>
+    <baseChance>2</baseChance>
+    <thingDefs>
+      <li>UFLI_Treadmill</li>
+    </thingDefs>
+    <jobDef>UFLI_UseTreadmill</jobDef>
+    <joyKind>UFLI_Gym</joyKind>
+    <requiredCapacities>
+      <li>Moving</li>
+    </requiredCapacities>
+  </JoyGiverDef>
+  <JobDef>
+    <defName>UFLI_UseGymbike</defName>
+    <driverClass>JobDriver_WatchBuilding</driverClass>
+    <reportString>Gym Sport</reportString>
+    <joyDuration>4000</joyDuration>
+    <joyMaxParticipants>1</joyMaxParticipants>
+    <joySkill>Melee</joySkill>
+    <joyXpPerTick>0.006</joyXpPerTick>
+    <joyKind>UFLI_Gym</joyKind>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+  
+  <JoyGiverDef>
+    <defName>UFLI_UseGymbike</defName>
+    <giverClass>JoyGiver_InteractBuildingInteractionCell</giverClass>
+    <baseChance>2</baseChance>
+    <thingDefs>
+      <li>UFLI_Gymbike</li>
+    </thingDefs>
+    <jobDef>UFLI_UseGymbike</jobDef>
+    <joyKind>UFLI_Gym</joyKind>
+    <requiredCapacities>
+      <li>Moving</li>
+    </requiredCapacities>
+  </JoyGiverDef>
+  
+  <JobDef>
+    <defName>UFLI_UseBenchrack</defName>
+    <driverClass>JobDriver_WatchBuilding</driverClass>
+    <reportString>Gym Sport</reportString>
+    <joyDuration>4000</joyDuration>
+    <joyMaxParticipants>1</joyMaxParticipants>
+    <joySkill>Melee</joySkill>
+    <joyXpPerTick>0.006</joyXpPerTick>
+    <joyKind>UFLI_Gym</joyKind>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+  
+  <JoyGiverDef>
+    <defName>UFLI_UseBenchrack</defName>
+    <giverClass>JoyGiver_InteractBuildingInteractionCell</giverClass>
+    <baseChance>2</baseChance>
+    <thingDefs>
+      <li>UFLI_Benchrack</li>
+    </thingDefs>
+    <jobDef>UFLI_UseBenchrack</jobDef>
+    <joyKind>UFLI_Gym</joyKind>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </JoyGiverDef>
+  <JobDef>
+    <defName>UFLI_UseDumbbellrack</defName>
+    <driverClass>JobDriver_WatchBuilding</driverClass>
+    <reportString>Gym Sport</reportString>
+    <joyDuration>4000</joyDuration>
+    <joyMaxParticipants>1</joyMaxParticipants>
+    <joySkill>Melee</joySkill>
+    <joyXpPerTick>0.006</joyXpPerTick>
+    <joyKind>UFLI_Gym</joyKind>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+  
+  <JoyGiverDef>
+    <defName>UFLI_UseDumbbellrack</defName>
+    <giverClass>JoyGiver_InteractBuildingInteractionCell</giverClass>
+    <baseChance>2</baseChance>
+    <thingDefs>
+      <li>UFLI_Dumbbellrack</li>
+    </thingDefs>
+    <jobDef>UFLI_UseDumbbellrack</jobDef>
+    <joyKind>UFLI_Gym</joyKind>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </JoyGiverDef>
+  
+  <JoyKindDef>
+    <defName>UFLI_Gym</defName>
+    <label>Gym Sport</label>
+  </JoyKindDef>
+</Defs>

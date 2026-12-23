@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFRecipes.RitualResult>Breakdowns repaired: {0}. Printers inspired: {1}.</UFRecipes.RitualResult>
+  <UFRecipes.RitualAltarRoomTooSmall>{ALTAR} requires a room of at least 5x5 cells to hold the ritual.</UFRecipes.RitualAltarRoomTooSmall>
+</LanguageData>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Toilet_Smart</defName>
+    <label>UF Smart Toilet</label>
+    <description>The UF Smart Toilet combines a series of luxury features such as washing, drying, a heated seat, and holographic movies. However, after this product was released, it was plagued by negative news that users enjoyed it so much they would not get up from the toilet, causing the hemorrhoid outbreak rate to increase by 10%. The manufacturer had to add a 30-minute time limit: if the user does not pay to extend the time, the toilet will spray a water jet with a pressure of up to 2.5 MPa, forcing the user to get up and stop occupying the toilet. \n\n&lt;color=#FFAA00&gt;&lt;i&gt;Requires Dubs Bad Hygiene or Dubs Bad Hygiene Lite to use; once connected to the DBH plumbing network, it can be used for toileting normally. \nIf the relevant MOD is not present, it is purely decorative.&lt;/i&gt;&lt;/color&gt;</description>
+    <thingClass>Verse.Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Hygiene/UFLI_Toilet_Smart</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.15</fillPercent>
+    <pathCost>8</pathCost>
+    <tickerType>Rare</tickerType>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <socialPropernessMatters>true</socialPropernessMatters>
+	<defaultPlacingRot>East</defaultPlacingRot>
+    <uiOrder>1710</uiOrder>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>25</Beauty>
+      <Comfort>1.2</Comfort>
+	  <Cleanliness>20</Cleanliness>
+      <Mass>12</Mass>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+    </building>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Toilet_Smart_golden</defName>
+    <label>Golden Throne</label>
+    <description>A luxurious toilet made of pure gold; even the water inside is a golden liquid. Legend has it that as long as you keep sitting on it, you can prevent the destruction of a galaxy-level empire. If you are willing, you can also dive into this throne to be reincarnated into that universe. \n\n&lt;color=#FFAA00&gt;&lt;i&gt;Requires Dubs Bad Hygiene or Dubs Bad Hygiene Lite to use; once connected to the DBH plumbing network, it can be used for toileting normally. \nIf the relevant MOD is not present, it is purely decorative.&lt;/i&gt;&lt;/color&gt;</description>
+    <thingClass>Verse.Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Hygiene/UFLI_Toilet_Smart_golden</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.15</fillPercent>
+    <pathCost>8</pathCost>
+    <tickerType>Rare</tickerType>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <socialPropernessMatters>true</socialPropernessMatters>
+	<defaultPlacingRot>East</defaultPlacingRot>
+    <uiOrder>1715</uiOrder>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>30000</Beauty>
+	  <BeautyOutdoors>30000</BeautyOutdoors>
+      <Comfort>2</Comfort>
+	  <Cleanliness>20</Cleanliness>
+      <Mass>120</Mass>
+    </statBases>
+    <costList>
+      <Gold>500</Gold>
+    </costList>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+    </building>
+	
+	<comps> 
+	  <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>5</glowRadius> 
+        <glowColor>(255,220,200,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

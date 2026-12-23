@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <UFRecipes.SettingsCategory>聯合打印機與工作臺設置</UFRecipes.SettingsCategory>
+  <UFRecipes.WorkbenchTuning>工作臺調整</UFRecipes.WorkbenchTuning>
+  <UFRecipes.WorkSpeedSetting>基礎工作速度</UFRecipes.WorkSpeedSetting>
+  <UFRecipes.EfficiencySetting>基礎產出效率</UFRecipes.EfficiencySetting>
+  <UFRecipes.BaseSkillSetting>基礎技能等級</UFRecipes.BaseSkillSetting>
+  <UFRecipes.QualityOffsetSetting>基礎品質偏移</UFRecipes.QualityOffsetSetting>
+  <UFRecipes.ResetSettingsDefaults>恢復默認設置</UFRecipes.ResetSettingsDefaults>
+  <UFRecipes.QualityPreview>品質產出概率預覽（按左側基礎數值計算）</UFRecipes.QualityPreview>
+  <UFRecipes.QualityPreviewAverage>平均品質</UFRecipes.QualityPreviewAverage>
+  <UFRecipes.QualityPreviewSampleTip>僅展示按基礎值計算的結果，最終品質仍受原版算法與各工作臺加成影響。</UFRecipes.QualityPreviewSampleTip>
+  <UFRecipes.TuningGlobalNote>以下數值全局生效。\n僅調整基礎值，後處理照常計算。</UFRecipes.TuningGlobalNote>
+  <UFRecipes.WorkSpeedSettingTip>基礎工作速度：工作臺的基礎工作速度。</UFRecipes.WorkSpeedSettingTip>
+  <UFRecipes.EfficiencySettingTip>基礎產出效率：工作臺的基礎產出量。</UFRecipes.EfficiencySettingTip>
+  <UFRecipes.BaseSkillSettingTip>基礎技能等級：工作臺的技能等級，上限20級。</UFRecipes.BaseSkillSettingTip>
+  <UFRecipes.QualityOffsetSettingTip>基礎品質偏移：計算技能等級後，按檔位加減產物品質（-6~+6）。</UFRecipes.QualityOffsetSettingTip>
+  <UFRecipes.OpenSettings>打開配方枚舉器設置</UFRecipes.OpenSettings>
+  <UFRecipes.GizmoFullAutoMode>全自動模式（全局）\n自動抽取儲存區材料，產物將自動彈出</UFRecipes.GizmoFullAutoMode>
+  <UFRecipes.GizmoManualMode>半自動模式（全局）\n需要殖民者手動搬運材料</UFRecipes.GizmoManualMode>
+  <UFRecipes.ModeSwitchBlockedActive>仍有打印機正在運行清單。請先完成或取消運行，再切換自動模式。</UFRecipes.ModeSwitchBlockedActive>
+  <UFRecipes.InspirationSettings>機魂靈感</UFRecipes.InspirationSettings>
+  <UFRecipes.InspirationGained>{0}獲得機魂靈感：{1}</UFRecipes.InspirationGained>
+  <UFRecipes.InspirationGainedLabel>機魂靈感：{0}</UFRecipes.InspirationGainedLabel>
+  <UFRecipes.BreakDownGained>{0}的機魂不悅：{1}</UFRecipes.BreakDownGained>
+  <UFRecipes.BreakDownGainedLabel>機魂不悅：{0}</UFRecipes.BreakDownGainedLabel>
+  <UFRecipes.BreakDownFixed>{0}的機魂得到了安撫，不再不悅：{1}</UFRecipes.BreakDownFixed>
+  <UFRecipes.BreakDownFixedLabel>機魂安撫：{0}</UFRecipes.BreakDownFixedLabel>
+  <UFRecipes.InspirationExpired>{0}的機魂靈感消散了。</UFRecipes.InspirationExpired>
+  <UFRecipes.InspirationExhausted>{0}的機魂靈感已耗盡。</UFRecipes.InspirationExhausted>
+  <UFRecipes.Inspiration_FreeCraft>奉獻靈感</UFRecipes.Inspiration_FreeCraft>
+  <UFRecipes.Inspiration_DoubleOutput>慷慨靈感</UFRecipes.Inspiration_DoubleOutput>
+  <UFRecipes.Inspiration_DoubleSpeed>熱忱靈感</UFRecipes.Inspiration_DoubleSpeed>
+  <UFRecipes.Inspiration_InstantComplete>激昂靈感</UFRecipes.Inspiration_InstantComplete>
+  <UFRecipes.InspirationDesc_FreeCraft>下一次生產無需材料，打印機仍需完成正常工時。</UFRecipes.InspirationDesc_FreeCraft>
+  <UFRecipes.InspirationDesc_DoubleOutput>未來{0}天，打印機的產出翻倍。</UFRecipes.InspirationDesc_DoubleOutput>
+  <UFRecipes.InspirationDesc_DoubleSpeed>未來{0}天，打印機的工作速度翻倍。</UFRecipes.InspirationDesc_DoubleSpeed>
+  <UFRecipes.InspirationDesc_InstantComplete>打印機立即完成當前配方。</UFRecipes.InspirationDesc_InstantComplete>
+  <UFRecipes.BreakDown_HalfSpeed>凝滯</UFRecipes.BreakDown_HalfSpeed>
+  <UFRecipes.BreakDown_LessQuality>訛誤</UFRecipes.BreakDown_LessQuality>
+  <UFRecipes.BreakDown_LockSemiAuto>緘默</UFRecipes.BreakDown_LockSemiAuto>
+  <UFRecipes.BreakDownDesc_HalfSpeed>接下來 3 天工作速度減半。</UFRecipes.BreakDownDesc_HalfSpeed>
+  <UFRecipes.BreakDownDesc_LessQuality>接下來 2 天品質偏移降低 2。</UFRecipes.BreakDownDesc_LessQuality>
+  <UFRecipes.BreakDownDesc_LockSemiAuto>接下來 2 天無法切換至全自動模式。</UFRecipes.BreakDownDesc_LockSemiAuto>
+  <UFRecipes.BreakDownModeSwitchBlocked>機魂不悅期間無法切換至全自動模式。</UFRecipes.BreakDownModeSwitchBlocked>
+  <UFRecipes.LockSemiAutoEnded>{0}的機魂不悅已平息。</UFRecipes.LockSemiAutoEnded>
+  <UFRecipes.InspirationState>靈感：{0}（{1}）</UFRecipes.InspirationState>
+  <UFRecipes.MachineSpiritState>機魂狀態：{0}（{1}）</UFRecipes.MachineSpiritState>
+  <UFRecipes.InspirationRemainingDays>剩餘{0}天</UFRecipes.InspirationRemainingDays>
+  <UFRecipes.InspirationCharges>剩餘{0}次</UFRecipes.InspirationCharges>
+  <UFRecipes.InspirationNone>當前無靈感</UFRecipes.InspirationNone>
+  <UFRecipes.Setting_InspirationTriggerChance>靈感觸發率</UFRecipes.Setting_InspirationTriggerChance>
+  <UFRecipes.Setting_InspirationWeightFreeCraft>奉獻靈感權重</UFRecipes.Setting_InspirationWeightFreeCraft>
+  <UFRecipes.Setting_InspirationWeightDoubleOutput>慷慨靈感權重</UFRecipes.Setting_InspirationWeightDoubleOutput>
+  <UFRecipes.Setting_InspirationWeightDoubleSpeed>熱忱靈感權重</UFRecipes.Setting_InspirationWeightDoubleSpeed>
+  <UFRecipes.Setting_InspirationWeightInstantComplete>激昂靈感權重</UFRecipes.Setting_InspirationWeightInstantComplete>
+  <UFRecipes.Setting_InspirationBreakDownChance>不悅觸發率</UFRecipes.Setting_InspirationBreakDownChance>
+  <UFRecipes.Setting_InspirationWeightBreakDownHalfSpeed>凝滯權重</UFRecipes.Setting_InspirationWeightBreakDownHalfSpeed>
+  <UFRecipes.Setting_InspirationWeightBreakDownLessQuality>訛誤權重</UFRecipes.Setting_InspirationWeightBreakDownLessQuality>
+  <UFRecipes.Setting_InspirationWeightBreakDownLockSemiAuto>緘默權重</UFRecipes.Setting_InspirationWeightBreakDownLockSemiAuto>
+  <UFRecipes.InspirationPositiveHeader>機魂靈感</UFRecipes.InspirationPositiveHeader>
+  <UFRecipes.BreakDownWeightsHeader>機魂不悅</UFRecipes.BreakDownWeightsHeader>
+  <UFRecipes.FreeCraftUnsupportedSpecial>奉獻靈感無法處理特殊配方：{0}。將改用普通材料生產。</UFRecipes.FreeCraftUnsupportedSpecial>
+  <UFRecipes.FreeCraftDeliveryFailed>奉獻靈感產物無法交付：{0}。本次生產將稍後重試。</UFRecipes.FreeCraftDeliveryFailed>
+  <UFRecipes.FreeCraftPartialDelivery>奉獻靈感僅交付了部分產物：{0}。本次生產已結束，以避免重複產出。</UFRecipes.FreeCraftPartialDelivery>
+  <UFRecipes.ProjectionSettings>聯合全息控制終端設置</UFRecipes.ProjectionSettings>
+  <UFRecipes.EnableProjection>啟用控制終端</UFRecipes.EnableProjection>
+  <UFRecipes.ProjectionRefreshInterval>刷新間隔（ticks）</UFRecipes.ProjectionRefreshInterval>
+  <UFRecipes.ProjectedSpeedMultiplier>終端速度加成倍率</UFRecipes.ProjectedSpeedMultiplier>
+  <UFRecipes.InspirationDurationDoubleOutput>慷慨持續（天）</UFRecipes.InspirationDurationDoubleOutput>
+  <UFRecipes.InspirationDurationDoubleSpeed>熱忱持續（天）</UFRecipes.InspirationDurationDoubleSpeed>
+  <UFRecipes.SelectProjectionHolder>選擇持有者</UFRecipes.SelectProjectionHolder>
+  <UFRecipes.ProjectionSelectHolder>選擇終端持有者</UFRecipes.ProjectionSelectHolder>
+  <UFRecipes.ProjectionHolderInactive>不可用</UFRecipes.ProjectionHolderInactive>
+  <UFRecipes.ProjectionNoHolders>沒有已安裝聯合全息控制終端的殖民者（無持有者）</UFRecipes.ProjectionNoHolders>
+  <UFRecipes.ProjectionInstallNotEligible>只有處於非囚禁、奴役狀態的殖民者可以安裝此植入物。</UFRecipes.ProjectionInstallNotEligible>
+  <UFRecipes.ProjectionAlreadyAssigned>已有其他持有者：{0}。</UFRecipes.ProjectionAlreadyAssigned>
+  <UFRecipes.ProjectionHediffInactive>控制終端未啟用：{0}</UFRecipes.ProjectionHediffInactive>
+  <UFRecipes.ProjectionNoHolderReason>沒有有效持有者</UFRecipes.ProjectionNoHolderReason>
+  <UFRecipes.ProjectionPrisonerReason>持有者已被囚禁</UFRecipes.ProjectionPrisonerReason>
+  <UFRecipes.ProjectionSlaveReason>持有者已被奴役</UFRecipes.ProjectionSlaveReason>
+  <UFRecipes.ProjectionUnavailableReason>持有者暫時不可用</UFRecipes.ProjectionUnavailableReason>
+  <UFRecipes.ProjectionWorkSpeed>終端速度加成：{0}</UFRecipes.ProjectionWorkSpeed>
+  <UFRecipes.ProjectionWorkSpeedFormula>全局工作速度 {0} * 意識 {1} + 技能 {2} * 2.5%</UFRecipes.ProjectionWorkSpeedFormula>
+  <UFRecipes.ProjectionQuality>品質偏移：{0}</UFRecipes.ProjectionQuality>
+  <UFRecipes.ProjectionRemoved>聯合全息控制終端已從 {0} 移除。</UFRecipes.ProjectionRemoved>
+  <UFRecipes.ProjectionLost>控制終端不可用。全自動模式已切換為半自動。</UFRecipes.ProjectionLost>
+  <UFRecipes.ProjectionRestored>控制終端已植入 {0} 。現在可以開啟打印機全自動模式。</UFRecipes.ProjectionRestored>
+  <UFRecipes.ProjectionBenchDisabled>投影：設置中已關閉</UFRecipes.ProjectionBenchDisabled>
+  <UFRecipes.ProjectionBenchConnected>投影：已連接 — {0}</UFRecipes.ProjectionBenchConnected>
+  <UFRecipes.ProjectionBenchUnavailable>投影：不可用 — {0}；全自動已禁用</UFRecipes.ProjectionBenchUnavailable>
+  <UFRecipes.ProjectionFullAutoUnavailable>全自動需要有效的聯合全息控制終端持有者。</UFRecipes.ProjectionFullAutoUnavailable>
+  <UFRecipes.FullAutoWithoutImplant>全自動模式不需要仿生體</UFRecipes.FullAutoWithoutImplant>
+  <UFRecipes.ProjectionSelectedHolder>當前持有者：{0}</UFRecipes.ProjectionSelectedHolder>
+  <UFRecipes.ProjectionLostNoGate>投影已失效。工作臺將以自身屬性繼續生產。</UFRecipes.ProjectionLostNoGate>
+  <UFRecipes.ProjectionBenchUnavailableNoGate>投影：不可用 — {0}</UFRecipes.ProjectionBenchUnavailableNoGate>
+
+  <UFRecipes.SearchBenches>搜索工作臺</UFRecipes.SearchBenches>
+  <UFRecipes.Recipes>配方</UFRecipes.Recipes>
+  <UFRecipes.SearchRecipes>搜索配方</UFRecipes.SearchRecipes>
+  <UFRecipes.NoRecipes>沒有匹配的配方。</UFRecipes.NoRecipes>
+
+  <UFRecipes.SourceInjected>注入</UFRecipes.SourceInjected>
+  <UFRecipes.SourceHandwritten>手寫</UFRecipes.SourceHandwritten>
+  <UFRecipes.HiddenCount>已隱藏：{0}</UFRecipes.HiddenCount>
+
+  <UFRecipes.Hide>在該工作臺隱藏此配方</UFRecipes.Hide>
+  <UFRecipes.Show>在該工作臺顯示此配方</UFRecipes.Show>
+  <UFRecipes.Favorite>收藏配方</UFRecipes.Favorite>
+  <UFRecipes.Unfavorite>取消收藏配方</UFRecipes.Unfavorite>
+  <UFRecipes.AddRecipeBill>新增清單</UFRecipes.AddRecipeBill>
+  <UFRecipes.AddNRecipeBills>將所選 {0} 個配方新增為清單</UFRecipes.AddNRecipeBills>
+  <UFRecipes.HideNRecipes>隱藏所選 {0} 個配方</UFRecipes.HideNRecipes>
+  <UFRecipes.ShowNRecipes>顯示所選 {0} 個配方</UFRecipes.ShowNRecipes>
+  <UFRecipes.FavoriteNRecipes>收藏所選 {0} 個配方</UFRecipes.FavoriteNRecipes>
+  <UFRecipes.UnfavoriteNRecipes>取消收藏所選 {0} 個配方</UFRecipes.UnfavoriteNRecipes>
+  <UFRecipes.ClearRecipeChecks>取消所有勾選</UFRecipes.ClearRecipeChecks>
+  <UFRecipes.RecipeCheckedRightClickRejected>已有勾選配方。請右鍵已勾選配方，或先取消所有勾選。</UFRecipes.RecipeCheckedRightClickRejected>
+  <UFRecipes.AddRecipeBillsFailed>有 {0} 個配方無法新增。</UFRecipes.AddRecipeBillsFailed>
+
+
+
+  <UFRecipes.Bills>清單</UFRecipes.Bills>
+  <UFRecipes.NoBills>暫無清單。在中間面板點擊配方添加。</UFRecipes.NoBills>
+  <UFRecipes.DeleteCompleted>移除已完成的清單</UFRecipes.DeleteCompleted>
+  <UFRecipes.RemoveAllBills>移除全部</UFRecipes.RemoveAllBills>
+  <UFRecipes.RemoveAllBillsTip>刪除該打印機的全部清單。</UFRecipes.RemoveAllBillsTip>
+  <UFRecipes.PasteList>粘貼清單</UFRecipes.PasteList>
+  <UFRecipes.PasteListTip>從剪貼板解析配方並批量添加清單。</UFRecipes.PasteListTip>
+  <UFRecipes.CopyAllTip>複製本打印機全部清單（粘貼時可跨打印機）。</UFRecipes.CopyAllTip>
+  <UFRecipes.PasteBillsTip>粘貼剪貼板中的清單（暫不支持粘貼到原版工作臺）。</UFRecipes.PasteBillsTip>
+  <UFRecipes.CopyListText>複製清單為文本</UFRecipes.CopyListText>
+  <UFRecipes.CopyListTextN>複製 {0} 個清單為文本</UFRecipes.CopyListTextN>
+  <UFRecipes.BillRowTip>\n雙擊查看配方信息\n右鍵打開操作菜單\nShift+左鍵拖拽多選\nShift+右鍵快速移除\nShift / Ctrl / Alt + 滾輪增減清單次數</UFRecipes.BillRowTip>
+  <UFRecipes.DetailsTip>詳細配方設置</UFRecipes.DetailsTip>
+  <UFRecipes.CopyBill>複製清單</UFRecipes.CopyBill>
+  <UFRecipes.PasteBill>粘貼清單</UFRecipes.PasteBill>
+  <UFRecipes.RemoveBill>移除清單</UFRecipes.RemoveBill>
+  <UFRecipes.CopyNBills>複製 {0} 個清單</UFRecipes.CopyNBills>
+  <UFRecipes.PasteNBills>粘貼 {0} 個清單</UFRecipes.PasteNBills>
+  <UFRecipes.RemoveNBills>移除 {0} 個清單</UFRecipes.RemoveNBills>
+
+  <UFRecipes.ProductInfo>產物信息</UFRecipes.ProductInfo>
+  <UFRecipes.NoRecipeSelected>未選擇配方。請在中間「配方瀏覽」面板單擊配方查看其產物信息。</UFRecipes.NoRecipeSelected>
+  <UFRecipes.CategorySpecificInfo>分類信息</UFRecipes.CategorySpecificInfo>
+  <UFRecipes.StatDamage>傷害</UFRecipes.StatDamage>
+  <UFRecipes.StatDPS>DPS</UFRecipes.StatDPS>
+  <UFRecipes.StatRange>射程</UFRecipes.StatRange>
+  <UFRecipes.StatAimTime>瞄準時間</UFRecipes.StatAimTime>
+  <UFRecipes.StatCooldown>冷卻</UFRecipes.StatCooldown>
+  <UFRecipes.StatBurst>連射</UFRecipes.StatBurst>
+  <UFRecipes.StatArmorPenetration>近戰穿透</UFRecipes.StatArmorPenetration>
+  <UFRecipes.StatArmorBlunt>鈍防</UFRecipes.StatArmorBlunt>
+  <UFRecipes.StatArmorSharp>利防</UFRecipes.StatArmorSharp>
+  <UFRecipes.StatArmorHeat>熱防</UFRecipes.StatArmorHeat>
+  <UFRecipes.StatEquippedOffsets>穿戴屬性</UFRecipes.StatEquippedOffsets>
+  <UFRecipes.StatEffect>藥效</UFRecipes.StatEffect>
+  <UFRecipes.StatDuration>持續</UFRecipes.StatDuration>
+  <UFRecipes.StatImplantEffect>植入效果</UFRecipes.StatImplantEffect>
+  <UFRecipes.StatPartEfficiency>部件效率</UFRecipes.StatPartEfficiency>
+  <UFRecipes.NoHediffEffects>無屬性加成</UFRecipes.NoHediffEffects>
+  <UFRecipes.StatNoData>—</UFRecipes.StatNoData>
+  <UFRecipes.StatEfficiency>效率</UFRecipes.StatEfficiency>
+  <UFRecipes.SectionDescription>介紹</UFRecipes.SectionDescription>
+
+  <UFRecipes.ApparelMaterialPreview>材料預覽</UFRecipes.ApparelMaterialPreview>
+  <UFRecipes.MaterialDefault>默認（無材料）</UFRecipes.MaterialDefault>
+  <UFRecipes.StatMaterial>材料</UFRecipes.StatMaterial>
+  <UFRecipes.ApparelRightClickHint>右鍵選擇材料，預覽該材料製作的三防</UFRecipes.ApparelRightClickHint>
+
+  <UFRecipes.SectionIngredients>材料</UFRecipes.SectionIngredients>
+  <UFRecipes.SectionProducts>產物</UFRecipes.SectionProducts>
+  <UFRecipes.SectionWorkAmount>工時</UFRecipes.SectionWorkAmount>
+  <UFRecipes.SectionPowerConsumption>配方電力消耗</UFRecipes.SectionPowerConsumption>
+  <UFRecipes.NoIngredients>無材料</UFRecipes.NoIngredients>
+  <UFRecipes.NoProducts>無產物（拆解 / 轉化）</UFRecipes.NoProducts>
+  <UFRecipes.WorkAmountSecondsUnit>秒</UFRecipes.WorkAmountSecondsUnit>
+  <UFRecipes.ProductEfficiencyTip>\n基礎產出 {0} × {1} = {2}</UFRecipes.ProductEfficiencyTip>
+
+  <UFRecipes.IngredientStock>庫存：{0}</UFRecipes.IngredientStock>
+  <UFRecipes.IngredientOutOfStock>當前地圖上無此材料庫存</UFRecipes.IngredientOutOfStock>
+  <UFRecipes.IngredientOutOfStockShort>缺貨</UFRecipes.IngredientOutOfStockShort>
+
+  <UFRecipes.ProductClass.Default>其他</UFRecipes.ProductClass.Default>
+  <UFRecipes.ProductClass.Weapon>武器</UFRecipes.ProductClass.Weapon>
+  <UFRecipes.ProductClass.Apparel>服裝</UFRecipes.ProductClass.Apparel>
+  <UFRecipes.ProductClass.Addictive>成癮品</UFRecipes.ProductClass.Addictive>
+  <UFRecipes.ProductClass.Implant>植入體</UFRecipes.ProductClass.Implant>
+
+  <UFRecipes.ResetWindowPos>重置窗口位置</UFRecipes.ResetWindowPos>
+  <UFRecipes.ResetWindowPosTip>重置窗口位置。</UFRecipes.ResetWindowPosTip>
+
+  <UFRecipes.ExportConfig>導出</UFRecipes.ExportConfig>
+  <UFRecipes.ImportConfig>導入</UFRecipes.ImportConfig>
+  <UFRecipes.ExportConfigTip>導出收藏與隱藏配方為配置文件。</UFRecipes.ExportConfigTip>
+  <UFRecipes.ImportConfigTip>從配置文件導入收藏與隱藏配方。</UFRecipes.ImportConfigTip>
+  <UFRecipes.ExportConfigTitle>導出配方配置</UFRecipes.ExportConfigTitle>
+  <UFRecipes.ImportConfigTitle>導入配方配置</UFRecipes.ImportConfigTitle>
+  <UFRecipes.ExportConfigDone>配置已保存為 {0}。</UFRecipes.ExportConfigDone>
+  <UFRecipes.ImportConfigDone>已導入配置 {0}。</UFRecipes.ImportConfigDone>
+  <UFRecipes.ImportConfigMissingFile>未找到配置文件。</UFRecipes.ImportConfigMissingFile>
+  <UFRecipes.ImportConfigParseError>配置文件解析失敗。</UFRecipes.ImportConfigParseError>
+  <UFRecipes.InvalidName>請輸入有效的配置名稱。</UFRecipes.InvalidName>
+  <UFRecipes.NoConfigs>未找到配置，請先導出。</UFRecipes.NoConfigs>
+  <UFRecipes.IncludeFavorites>包含收藏配方</UFRecipes.IncludeFavorites>
+  <UFRecipes.IncludeHidden>包含隱藏配方</UFRecipes.IncludeHidden>
+  <UFRecipes.DeleteConfigTip>刪除此配置</UFRecipes.DeleteConfigTip>
+
+  <UFRecipes.RecipeBrowser>配方瀏覽</UFRecipes.RecipeBrowser>
+  <UFRecipes.NoBench>未選中工作臺。</UFRecipes.NoBench>
+  <UFRecipes.RecipeRowTip>\nShift+左鍵添加 100\nCtrl+左鍵添加 10\nAlt+左鍵添加 1</UFRecipes.RecipeRowTip>
+  <UFRecipes.GroupHeaderTip>\n{0} 個配方\n點擊標題可摺疊或展開此分組</UFRecipes.GroupHeaderTip>
+  <UFRecipes.ExpandGroup>展開此分組</UFRecipes.ExpandGroup>
+  <UFRecipes.CollapseGroup>摺疊此分組</UFRecipes.CollapseGroup>
+  <UFRecipes.CollapseAllGroups>全部摺疊</UFRecipes.CollapseAllGroups>
+  <UFRecipes.ExpandAllGroups>全部展開</UFRecipes.ExpandAllGroups>
+  <UFRecipes.CollapseAllTip>摺疊當前列表中的全部分組。</UFRecipes.CollapseAllTip>
+  <UFRecipes.ExpandAllTip>展開當前列表中的全部分組。</UFRecipes.ExpandAllTip>
+  <UFRecipes.SearchPlaceholder>搜索配方…</UFRecipes.SearchPlaceholder>
+  <UFRecipes.SearchSyntaxHint>ESC退出搜索框聚焦\n空格分隔多選\n可搜配方名 / 產物 等\n支持英文輸入</UFRecipes.SearchSyntaxHint>
+  <UFRecipes.SearchAssistant>搜索輔助</UFRecipes.SearchAssistant>
+
+  <UFRecipes.SequencePanel>自動製造</UFRecipes.SequencePanel>
+  <UFRecipes.NotSuperWorkbench>This building is not a Super Workbench (thingClass must be UFRecipes.Building_SuperWorkbench).</UFRecipes.NotSuperWorkbench>
+  <UFRecipes.CancelRun>取消運行</UFRecipes.CancelRun>
+  <UFRecipes.CancelRunDesc>終止目前活動批次，嘗試將容器內材料彈出到地面並暫停工作臺；保留全部清單。再次點擊可恢復運行。</UFRecipes.CancelRunDesc>
+  <UFRecipes.ResumeRun>恢復運行</UFRecipes.ResumeRun>
+  <UFRecipes.ResumeRunDesc>恢復已由玩家暫停的工作臺。</UFRecipes.ResumeRunDesc>
+
+  <UFRecipes.StateIdle>空閒</UFRecipes.StateIdle>
+  <UFRecipes.StateReady>待機</UFRecipes.StateReady>
+  <UFRecipes.StateWorking>工作中</UFRecipes.StateWorking>
+  <UFRecipes.StateNeedsMaintenance>待維護</UFRecipes.StateNeedsMaintenance>
+  <UFRecipes.StatePendingProduction>等待生產收尾</UFRecipes.StatePendingProduction>
+  <UFRecipes.WorkerInvalid>該工作者無法在此工作台工作</UFRecipes.WorkerInvalid>
+  <UFRecipes.WorkerAssigned>清單已指定由{0}完成</UFRecipes.WorkerAssigned>
+  <UFRecipes.WorkerSlaves>清單僅限奴隸</UFRecipes.WorkerSlaves>
+  <UFRecipes.WorkerMechs>清單僅限受控機械體</UFRecipes.WorkerMechs>
+  <UFRecipes.WorkerNonMechs>清單不允許機械體工作</UFRecipes.WorkerNonMechs>
+  <UFRecipes.WorkerMechanitor>配方需要機械師</UFRecipes.WorkerMechanitor>
+  <UFRecipes.WorkerRestricted>不符合清單的人員限制</UFRecipes.WorkerRestricted>
+  <UFRecipes.WorkerDisabled>無法使用{0}</UFRecipes.WorkerDisabled>
+  <UFRecipes.WorkerRange>{0}等級為 {1}，清單允許範圍為 {2}–{3}</UFRecipes.WorkerRange>
+  <UFRecipes.WorkerMinimum>{0}等級為 {1}，配方至少需要 {2} 級</UFRecipes.WorkerMinimum>
+  <UFRecipes.WorkerRequirements>不符合配方的技能要求</UFRecipes.WorkerRequirements>
+  <UFRecipes.WorkerUnsupported>該工作者不具備此配方所需的工作能力</UFRecipes.WorkerUnsupported>
+  <UFRecipes.StateOutputPending>待投送</UFRecipes.StateOutputPending>
+  <UFRecipes.OutputPendingDetail>已暫存 {0} 堆產物，將自動重試投送；緩衝清空前停止新生產。</UFRecipes.OutputPendingDetail>
+  <UFRecipes.StateProductionFault>生產故障</UFRecipes.StateProductionFault>
+  <UFRecipes.ProductionFaultDetail>生產發生異常，目前批次已隔離（恢復運行或讀檔均不會重試），且隔離產物的付料狀態不確定。請先檢查錯誤日誌，再透過故障處置按鈕處理隔離產物或解除故障。</UFRecipes.ProductionFaultDetail>
+  <UFRecipes.SequenceState>狀態：{0}</UFRecipes.SequenceState>
+  <UFRecipes.CurrentRecipe>當前配方：{0}</UFRecipes.CurrentRecipe>
+  <UFRecipes.PausedReason>暫停：{0}</UFRecipes.PausedReason>
+  <UFRecipes.PausedMaterials>材料不足</UFRecipes.PausedMaterials>
+  <UFRecipes.PausedPower>斷電</UFRecipes.PausedPower>
+  <UFRecipes.PausedStoredPower>儲電不足</UFRecipes.PausedStoredPower>
+  <UFRecipes.PausedFlicker>開關關閉</UFRecipes.PausedFlicker>
+  <UFRecipes.PausedBreakdown>已損壞</UFRecipes.PausedBreakdown>
+  <UFRecipes.PausedManual>玩家暫停</UFRecipes.PausedManual>
+  <UFRecipes.StageXofY>階段 {0}/{1}</UFRecipes.StageXofY>
+  <UFRecipes.StageIdle>階段：無可用的待處理配方</UFRecipes.StageIdle>
+  <UFRecipes.TotalProgress>總進度：{0}%</UFRecipes.TotalProgress>
+  <UFRecipes.MaterialsReady>材料充足</UFRecipes.MaterialsReady>
+  <UFRecipes.MaterialsMissing>材料不足</UFRecipes.MaterialsMissing>
+  <UFRecipes.MaintenanceHint>機器每推進 {0} 工時完成一個階段。</UFRecipes.MaintenanceHint>
+  <UFRecipes.MissingMaterials>材料不足：{0}。補齊後序列將自動恢復。</UFRecipes.MissingMaterials>
+  <UFRecipes.WorkSpeedGrew>工作速度提升至 {0}</UFRecipes.WorkSpeedGrew>
+  <UFRecipes.SkillGrew>技能等級提升至 {0}</UFRecipes.SkillGrew>
+  <UFRecipes.GrowthSummary>成長：速度 {0} · 技能 {1}</UFRecipes.GrowthSummary>
+  <UFRecipes.PowerStatus>電力：{0} W · 電網儲電 {1} Wd</UFRecipes.PowerStatus>
+  <UFRecipes.GizmoWorkProgress>工作進度：</UFRecipes.GizmoWorkProgress>
+  <UFRecipes.GizmoEfficiency>工作效率：{0}</UFRecipes.GizmoEfficiency>
+  <UFRecipes.GizmoSkillLevel>技能等級：{0}</UFRecipes.GizmoSkillLevel>
+  <UFRecipes.GizmoQualityOffset>品質偏移：{0}</UFRecipes.GizmoQualityOffset>
+  <UFRecipes.GizmoStatus>打印機狀態：</UFRecipes.GizmoStatus>
+  <UFRecipes.GizmoProperties>屬性：</UFRecipes.GizmoProperties>
+
+  <UFRecipes.PanelLayoutInfo>聯合全息打印機面板：{0}×{1}</UFRecipes.PanelLayoutInfo>
+  <UFRecipes.ResetLayout>重置面板佈局</UFRecipes.ResetLayout>
+
+  <UFRecipes.Category.All>全部</UFRecipes.Category.All>
+  <UFRecipes.Category.Apparel>服裝</UFRecipes.Category.Apparel>
+  <UFRecipes.Category.Weapon>武器</UFRecipes.Category.Weapon>
+  <UFRecipes.Category.Implant>植入體</UFRecipes.Category.Implant>
+  <UFRecipes.Category.Medicine>藥品</UFRecipes.Category.Medicine>
+  <UFRecipes.Category.Stuff>材料</UFRecipes.Category.Stuff>
+  <UFRecipes.Category.Breakdown>拆解</UFRecipes.Category.Breakdown>
+  <UFRecipes.Category.Other>其他</UFRecipes.Category.Other>
+  <UFRecipes.Category.Favorite>收藏配方</UFRecipes.Category.Favorite>
+  <UFRecipes.Category.Hidden>隱藏配方</UFRecipes.Category.Hidden>
+
+  <UFRecipes.OpenTutorial>打開教程</UFRecipes.OpenTutorial>
+  <UFRecipes.Tutorial.Title>全息打印機操作教程</UFRecipes.Tutorial.Title>
+  <UFRecipes.Tutorial.BillOps.Title>清單行操作</UFRecipes.Tutorial.BillOps.Title>
+  <UFRecipes.Tutorial.BillOps.1>雙擊清單行：查看配方詳情</UFRecipes.Tutorial.BillOps.1>
+  <UFRecipes.Tutorial.BillOps.2>右鍵清單行：打開操作菜單</UFRecipes.Tutorial.BillOps.2>
+  <UFRecipes.Tutorial.BillOps.3>Shift+左鍵拖拽：多選清單</UFRecipes.Tutorial.BillOps.3>
+  <UFRecipes.Tutorial.BillOps.4>Shift+右鍵拖拽：快速移除清單</UFRecipes.Tutorial.BillOps.4>
+  <UFRecipes.Tutorial.BillOps.5>Shift / Ctrl / Alt + 滾輪：增減清單次數</UFRecipes.Tutorial.BillOps.5>
+  <UFRecipes.Tutorial.RecipeAdd.Title>新增配方：選擇與批次操作</UFRecipes.Tutorial.RecipeAdd.Title>
+  <UFRecipes.Tutorial.RecipeAdd.1>雙擊配方：新增一個清單</UFRecipes.Tutorial.RecipeAdd.1>
+  <UFRecipes.Tutorial.RecipeAdd.2>核取方塊或 Shift+左鍵拖曳：勾選配方</UFRecipes.Tutorial.RecipeAdd.2>
+  <UFRecipes.Tutorial.RecipeAdd.3>右鍵已勾選配方：批次新增、隱藏或收藏</UFRecipes.Tutorial.RecipeAdd.3>
+  <UFRecipes.Tutorial.Panel.Title>面板與入口</UFRecipes.Tutorial.Panel.Title>
+  <UFRecipes.Tutorial.Panel.1>工作臺 Gizmo 面板：全局切換全自動/半自動模式（全局）、打開 Mod 設置</UFRecipes.Tutorial.Panel.1>
+  <UFRecipes.Tutorial.Panel.2>教程入口：面板上的「?」按鈕，或 Mod 設置頂部的「打開教程」按鈕</UFRecipes.Tutorial.Panel.2>
+  <UFRecipes.Tutorial.Panel.3>面板數值懸停可查看含義</UFRecipes.Tutorial.Panel.3>
+
+  <UFRecipes.AltarMachineSpiritInspect>目前{0}點，每週期+{1}點</UFRecipes.AltarMachineSpiritInspect>
+  <UFRecipes.AltarMachineSpiritInspectDesc>透過日常机魂仪式娱乐增加点数</UFRecipes.AltarMachineSpiritInspectDesc>
+
+  <UFRecipes.AltarReport.0>陪G姐聊天</UFRecipes.AltarReport.0>
+  <UFRecipes.AltarReport.1>後訓練模型</UFRecipes.AltarReport.1>
+  <UFRecipes.AltarReport.2>預訓練模型</UFRecipes.AltarReport.2>
+  <UFRecipes.AltarReport.3>為土豆除蟲</UFRecipes.AltarReport.3>
+  <UFRecipes.AltarReport.4>念誦禱詞</UFRecipes.AltarReport.4>
+  <UFRecipes.AltarReport.5>調試工程提示詞</UFRecipes.AltarReport.5>
+  <UFRecipes.AltarReport.6>給G姐澆水</UFRecipes.AltarReport.6>
+  <UFRecipes.AltarReport.7>取悅機魂</UFRecipes.AltarReport.7>
+  <UFRecipes.AltarReport.8>安撫機魂</UFRecipes.AltarReport.8>
+  <UFRecipes.AltarReport.9>修剪土豆萌芽</UFRecipes.AltarReport.9>
+
+  <UFRecipes.MoveBillsToTop>置頂（多選清單保持原堆疊順序）</UFRecipes.MoveBillsToTop>
+  <UFRecipes.BillSuspend>暫停</UFRecipes.BillSuspend>
+  <UFRecipes.BillResume>繼續</UFRecipes.BillResume>
+  <UFRecipes.BillTop>置頂</UFRecipes.BillTop>
+  <UFRecipes.BillGroup>清單組</UFRecipes.BillGroup>
+  <UFRecipes.GroupBills>編組清單…</UFRecipes.GroupBills>
+  <UFRecipes.NewBillGroup>新增編組</UFRecipes.NewBillGroup>
+  <UFRecipes.UngroupBills>移出編組</UFRecipes.UngroupBills>
+  <UFRecipes.DissolveBillGroup>解散編組</UFRecipes.DissolveBillGroup>
+  <UFRecipes.BillGroupTip>{0} 個清單\n左鍵展開/收納；右鍵重新命名、改色或解組。\n收納清單仍按原堆疊順序執行。</UFRecipes.BillGroupTip>
+
+  <UFRecipes.ResearchUnlockedItemLabel>關於：'{0}'</UFRecipes.ResearchUnlockedItemLabel>
+  <UFRecipes.ResearchUnlockedItemText>{0}可用。</UFRecipes.ResearchUnlockedItemText>
+  <UFRecipes.UnlockedIntro_Printer>&lt;color=#FFAA00>自動製作物品，殖民者只需要搬運材料並維護打印機。\n自由度極高的快捷鍵：Shift/Ctrl/Alt + 鼠標可完成各種快捷操作。\n當殖民者安裝全息控制終端後，可開啟全自動模式，進一步提升各項數值。\n目前仍處於預覽階段，如發現紅字或Bug請及時到工坊反饋。&lt;/color></UFRecipes.UnlockedIntro_Printer>
+  <UFRecipes.UnlockedIntro_Altar>&lt;color=#0575ff>&lt;i>75個串聯起來的土豆產生的算力是機魂誕生的最低標準——著名學者昆西&lt;/i>&lt;/color>\n&lt;color=#FFAA00>遊戲效果：\n每隔9個遊戲日，地圖上隨機的打印機有50%獲得機魂靈感：\n 1. 慷慨靈感：打印機的產出在一段時間內翻倍；\n 2. 熱忱靈感：打印機的工作速度在一段時間內翻倍；\n 3. 激昂靈感：打印機立即完成當前配方。\n 4. 奉獻靈感：下一次生產無需材料。&lt;/color>\n&lt;color=#FFAA00>注：由於機魂性格，奉獻靈感免費生產的物品材質完全隨機，且有些物品無法生產（或報錯）。\n有時，機魂可能因為心情不好罷工或鬧脾氣。\n多個「土靈」處理器沒有任何作用。\n部分參數設置可調。&lt;/color></UFRecipes.UnlockedIntro_Altar>
+  <UFRecipes.UnlockedIntro_Booster>&lt;color=#FFAA00>最高可鏈接三個，需要消耗電力。&lt;/color></UFRecipes.UnlockedIntro_Booster>
+  <UFRecipes.UnlockedIntro_Terminal>&lt;color=#0575ff>&lt;i>選中人物後右鍵可直接植入，但如需要移除則需要手術&lt;/i>&lt;/color>\n&lt;color=#FFAA00>遊戲效果：\n打印機將受到持有者的全局工作速度、意識、技能等級和品質偏移的影響。\n如果無有效持有者，或持有者死亡、失蹤、被奴役或囚禁，效果將立即失效，且不能開啟全自動模式。\n只能有一個持有者，第二個持有者的終端將立即消失。&lt;/color></UFRecipes.UnlockedIntro_Terminal>
+  <UFRecipes.UnlockedIntro_Ritual>&lt;color=#FFAA00>機魂儀式點。殖民者可在此聚集，為所有打印機祈求機魂恩賜。\n根據儀式效果，為打印機的機魂提供更好的靈感，並平復機魂的心情。&lt;/color></UFRecipes.UnlockedIntro_Ritual>
+  <UFRecipes.ContentsLostOnDestroy>拆除工作臺時有 {0} 堆內容物無法落地，已隨建築銷毀。</UFRecipes.ContentsLostOnDestroy>
+  <UFRecipes.FaultProductsDiscarded>故障隔離中的 {0} 堆產物未發放，已隨工作臺銷毀。</UFRecipes.FaultProductsDiscarded>
+  <UFRecipes.ProductionFaultBuffered>故障隔離緩衝：{0} 堆產物待處置。</UFRecipes.ProductionFaultBuffered>
+  <UFRecipes.DeconstructBlockedByFault>拆除前請先處置故障隔離中的 {0} 堆產物。</UFRecipes.DeconstructBlockedByFault>
+  <UFRecipes.FaultDisposeDropLabel>掉落故障產物（{0}）</UFRecipes.FaultDisposeDropLabel>
+  <UFRecipes.FaultDisposeDropDesc>嘗試將故障隔離中的全部產物掉落到地面；緩衝清空後清理舊批次、轉入手動暫停並解除故障。隔離產物的付料狀態不確定，掉落並非安全回滾，可能獲得未付料產物。</UFRecipes.FaultDisposeDropDesc>
+  <UFRecipes.FaultDisposeDropConfirm>確定將故障隔離中的 {0} 堆（共 {1} 件）產物掉落到地面？\n\n這批產物的付料狀態不確定（材料可能未扣除、部分扣除或已扣除）。掉落並非安全回滾，可能獲得未付料產物。\n\n全部落地後，舊批次將被清理、工作臺保持手動暫停並解除故障；若有產物無法放置，故障與剩餘產物都將保留，可稍後重試。</UFRecipes.FaultDisposeDropConfirm>
+  <UFRecipes.FaultDisposeDestroyLabel>銷毀故障產物（{0}）</UFRecipes.FaultDisposeDestroyLabel>
+  <UFRecipes.FaultDisposeDestroyDesc>永久銷毀故障隔離中的全部產物；緩衝清空後清理舊批次、轉入手動暫停並解除故障。隔離產物的付料狀態不確定，銷毀可能損失已扣除材料對應的產物。</UFRecipes.FaultDisposeDestroyDesc>
+  <UFRecipes.FaultDisposeDestroyConfirm>確定永久銷毀故障隔離中的 {0} 堆（共 {1} 件）產物？\n\n這批產物的付料狀態不確定（材料可能已部分或全部扣除；銷毀不會返還已扣除材料）。\n\n全部銷毀後，舊批次將被清理、工作臺保持手動暫停並解除故障；若有產物銷毀失敗，故障與剩餘產物都將保留。</UFRecipes.FaultDisposeDestroyConfirm>
+  <UFRecipes.FaultDisposeClearLabel>解除故障</UFRecipes.FaultDisposeClearLabel>
+  <UFRecipes.FaultDisposeClearDesc>在故障隔離緩衝為空時解除生產故障。會清理舊批次進度、保留容器內材料，並使工作臺保持手動暫停直到恢復運行。</UFRecipes.FaultDisposeClearDesc>
+  <UFRecipes.FaultDisposeClearConfirm>確定解除此工作臺的生產故障？\n\n目前沒有隔離中的產物。舊批次進度將被清理，容器內材料保留，工作臺將保持手動暫停直到你手動恢復運行。</UFRecipes.FaultDisposeClearConfirm>
+  <UFRecipes.FaultDisposeDropSuccess>已掉落 {0} 件故障隔離產物並解除故障；工作臺目前處於手動暫停狀態。</UFRecipes.FaultDisposeDropSuccess>
+  <UFRecipes.FaultDisposeDestroySuccess>已銷毀 {0} 件故障隔離產物並解除故障；工作臺目前處於手動暫停狀態。</UFRecipes.FaultDisposeDestroySuccess>
+  <UFRecipes.FaultDisposeClearedEmpty>生產故障已解除；工作臺目前處於手動暫停狀態。</UFRecipes.FaultDisposeClearedEmpty>
+  <UFRecipes.FaultDisposeDropPartial>未能全部放置故障隔離產物：仍有 {0} 堆留在緩衝中。生產故障保持鎖定，請清理周圍空間後重試。</UFRecipes.FaultDisposeDropPartial>
+  <UFRecipes.FaultDisposeDestroyPartial>未能全部銷毀故障隔離產物：仍有 {0} 堆留在緩衝中。生產故障保持鎖定，請檢查錯誤日誌。</UFRecipes.FaultDisposeDestroyPartial>
+  <UFRecipes.FaultDisposeBufferNotEmpty>無法解除故障：緩衝中仍有 {0} 堆隔離產物，請先選擇掉落或銷毀。</UFRecipes.FaultDisposeBufferNotEmpty>
+  <UFRecipes.EjectContentsLabel>取出材料（{0}）</UFRecipes.EjectContentsLabel>
+  <UFRecipes.EjectContentsDesc>將工作臺容器內的全部材料掉落到地面，並使工作臺保持手動暫停。不影響產物緩衝；若存在進行中的批次，將終止本批並丟棄目前工時。</UFRecipes.EjectContentsDesc>
+  <UFRecipes.EjectContentsEmpty>目前工作臺容器內沒有材料。</UFRecipes.EjectContentsEmpty>
+  <UFRecipes.EjectContentsConfirmActive>確定取出容器內的 {0} 堆（共 {1} 件）材料到地面？\n\n這會終止目前活動批次並丟棄已推進的工時。取出後工作臺將保持手動暫停，直到你手動恢復運行。</UFRecipes.EjectContentsConfirmActive>
+  <UFRecipes.EjectContentsConfirmIdle>確定取出容器內的 {0} 堆（共 {1} 件）材料到地面？\n\n目前沒有運行中的工時會被丟棄。取出後工作臺將保持手動暫停，直到你手動恢復運行。</UFRecipes.EjectContentsConfirmIdle>
+  <UFRecipes.EjectContentsSuccess>已取出 {0} 件材料到地面；工作臺目前處於手動暫停狀態。</UFRecipes.EjectContentsSuccess>
+  <UFRecipes.EjectContentsPartial>未能取出全部材料：仍有 {0} 堆留在工作臺容器內。工作臺保持手動暫停，請清理周圍空間後重試。</UFRecipes.EjectContentsPartial>
+  <UFRecipes.UnsupportedAutonomousBillAdd>無法新增「{0}」：此工作臺不支援自主類或機械族清單。</UFRecipes.UnsupportedAutonomousBillAdd>
+  <UFRecipes.UnsupportedAutonomousBillsSkipped>已跳過 {0} 個不支援的自主類或機械族清單：此工作臺無法執行此類清單。</UFRecipes.UnsupportedAutonomousBillsSkipped>
+  <UFRecipes.UnsupportedAutonomousBillRuntime>已跳過不支援的自主清單「{0}」：此工作臺無法執行自主類或機械族清單，請刪除該清單或改用對應原版工作臺。</UFRecipes.UnsupportedAutonomousBillRuntime>
+  <UFRecipes.UnsupportedAutonomousBillRowTip>此工作臺不支援自主類或機械族清單，生產時已跳過；請刪除該清單或改用對應原版工作臺。</UFRecipes.UnsupportedAutonomousBillRowTip>
+</LanguageData>

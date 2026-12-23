@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <StatDef>
+    <defName>UFRecipes_PowerConsumption</defName>
+    <label>recipe power consumption</label>
+    <description>The amount of power consumed by the recipe.</description>
+    <category>Building</category>
+    <workerClass>UFRecipes.UFStatWorker</workerClass>
+    <defaultBaseValue>0</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>Integer</toStringStyle>
+    <formatString>{0} W</formatString>
+    <showIfUndefined>false</showIfUndefined>
+    <displayPriorityInCategory>3050</displayPriorityInCategory>
+  </StatDef>
+
+  <StatDef>
+    <defName>UFRecipes_PowerConsumptionMultiplier</defName>
+    <label>recipe power consumption multiplier</label>
+    <description>The post-processing multiplier for recipe power consumption: final power consumption = recipe power consumption × multiplier. Setting it to a value less than 1 will result in lower power consumption.</description>
+    <category>Building</category>
+    <workerClass>UFRecipes.UFStatWorker</workerClass>
+    <defaultBaseValue>1</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <showIfUndefined>true</showIfUndefined>
+    <displayPriorityInCategory>3051</displayPriorityInCategory>
+  </StatDef>
+
+</Defs>

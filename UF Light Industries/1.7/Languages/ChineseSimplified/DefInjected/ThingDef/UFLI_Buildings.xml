@@ -1,0 +1,387 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <UFLI_TempControler.label>联合温控终端</UFLI_TempControler.label>
+	<UFLI_TempControler.description>这款温控系统直连超维网络，但只开放了控制所在房间的热运动权限，可随意调节该房间的温度。</UFLI_TempControler.description>
+	
+	<UFLI_groundlight.label>联合地灯</UFLI_groundlight.label>
+	<UFLI_groundlight.description>这款地灯可以布置在地面，不用担心穿裙子被看光，里面没有光之精灵。</UFLI_groundlight.description>
+	
+	<UFLI_groundlight_line.label>联合灯条</UFLI_groundlight_line.label>
+	<UFLI_groundlight_line.description>可以贴墙放置或者用于将区域围起来的灯条。</UFLI_groundlight_line.description>
+	
+	<UFLI_Walllamp.label>联合壁灯</UFLI_Walllamp.label>
+	<UFLI_Walllamp.description>这款壁灯内置了电池，并非囚禁了光之精灵。</UFLI_Walllamp.description>
+	
+	<UFLI_SUNLIGHT.label>联合太阳吊灯</UFLI_SUNLIGHT.label>
+	<UFLI_SUNLIGHT.description>这款吊灯超高的流明足够支持农作物生长，同时有一款非太阳灯版也在出售。</UFLI_SUNLIGHT.description>
+	<UFLI_PendantLIGHT.label>联合吊灯</UFLI_PendantLIGHT.label>
+	<UFLI_PendantLIGHT.description>这款吊灯可以悬挂在任何地方，不占用任何空间。</UFLI_PendantLIGHT.description>
+	
+	<UFLI_Gardenlight.label>联合花园灯</UFLI_Gardenlight.label>
+	<UFLI_Gardenlight.description>用来给花园增加氛围感。</UFLI_Gardenlight.description>
+	
+	<UFLI_StreetlightA.label>联合路灯</UFLI_StreetlightA.label>
+	<UFLI_StreetlightA.description>照明范围极广的路灯，设有多个悬挂点位。</UFLI_StreetlightA.description>
+	
+	<UFLI_Floorlight.label>联合落地灯</UFLI_Floorlight.label>
+	<UFLI_Floorlight.description>适合室内的落地灯具，造型科幻。</UFLI_Floorlight.description>
+	
+	<UFLI_StreetlightB.label>联合路灯-全息广告</UFLI_StreetlightB.label>
+	<UFLI_StreetlightB.description>照明范围极广的路灯，两旁设有全息广告位，因此没有悬挂点位。</UFLI_StreetlightB.description>
+	
+	<UFLI_StreetlightC.label>联合路灯-单侧</UFLI_StreetlightC.label>
+	<UFLI_StreetlightC.description>照明范围极广的路灯，用于街道照明。（南北贴图太丑了，我只搞东西）</UFLI_StreetlightC.description>
+	
+	<UFLI_treelight.label>联合行道树路灯</UFLI_treelight.label>
+	<UFLI_treelight.description>利用生物技术使植物会发光，它既是行道树也是路灯，加钱可以获得老歪脖子树型。</UFLI_treelight.description>
+	<UFLI_treelight_yellow.label>联合行道树路灯（黄色）</UFLI_treelight_yellow.label>
+	<UFLI_treelight_yellow.description>利用生物技术使植物会发光，它既是行道树也是路灯，加钱可以获得老歪脖子树型。</UFLI_treelight_yellow.description>
+	<UFLI_treelight_sakura.label>联合行道树路灯（樱花）</UFLI_treelight_sakura.label>
+	<UFLI_treelight_sakura.description>利用生物技术使植物会发光，它既是行道树也是路灯，加钱可以获得老歪脖子树型。</UFLI_treelight_sakura.description>
+	<UFLI_treelight_shrub.label>联合灌木路灯</UFLI_treelight_shrub.label>
+	<UFLI_treelight_shrub.description>利用生物技术使植物会发光，此为矮灌木型，照明范围略低于行道树款。</UFLI_treelight_shrub.description>
+	
+	<UFLI_treelight_big.label>联合巨型树灯</UFLI_treelight_big.label>
+	<UFLI_treelight_big.description>你说隔壁米帝国的树比我们的高？这下必须军备竞赛了。\n\n&lt;color=#FFAA00>&lt;i>该树木周围建筑越多冥想效果越好&lt;/i>&lt;/color></UFLI_treelight_big.description>
+	
+	<UFLI_Column.label>联合支柱灯</UFLI_Column.label>
+	<UFLI_Column.description>粗壮的柱子，可以支撑一片区域的屋顶，而且还能当作灯柱使用。</UFLI_Column.description>
+	<UFLI_Column_sun.label>联合支柱太阳灯</UFLI_Column_sun.label>
+	<UFLI_Column_sun.description>粗壮的柱子，可以支撑一片区域的屋顶，还可以作为太阳灯为植物提供光照。</UFLI_Column_sun.description>
+	<UFLI_Column_Invisible.label>联合透明柱</UFLI_Column_Invisible.label>
+	<UFLI_Column_Invisible.description>使用立场支撑天花板，可以支撑一片区域的屋顶，不用担心因为看不见而撞得头破血流。</UFLI_Column_Invisible.description>
+	
+	<UFLI_Bed.label>联合智能单人床</UFLI_Bed.label>
+	<UFLI_Bed.description>这款极致舒适的智能床，搭载了全自适应调节系统。床垫软硬可随心定制，并具备抬升功能，方便您使用者在床上看电视，智能恒温被能根据体感自动调节温度。最重要的是随床配送高科技辅助设备（眼罩和耳塞）防止使用者被其他人打扰睡眠。这款床一经问世，社会整体赖床率被观测到上升了200%。\n\n&lt;color=#FFAA00>&lt;i>免疫打扰，使用者不会被他人干扰睡眠&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>恒温睡眠，睡眠时不会过热过冷&lt;/i>&lt;/color></UFLI_Bed.description>
+	
+	<UFLI_DoubleBed.label>联合智能双人床</UFLI_DoubleBed.label>
+	<UFLI_DoubleBed.description>这款极致舒适的智能床，搭载了全自适应调节系统。床垫软硬可随心定制，并具备抬升功能，方便您使用者在床上看电视，智能恒温被能根据体感自动调节温度。最重要的是随床配送高科技辅助设备（眼罩和耳塞）防止使用者被其他人打扰睡眠。这款床一经问世，社会整体赖床率被观测到上升了200%。\n\n&lt;color=#FFAA00>&lt;i>免疫打扰，使用者不会被他人干扰睡眠&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>恒温睡眠，睡眠时不会过热过冷&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>双人床的休息效率和舒适度优于单人床&lt;/i>&lt;/color></UFLI_DoubleBed.description>
+	
+	<UFLI_TripleBed.label>联合智能三人床</UFLI_TripleBed.label>
+	<UFLI_TripleBed.description>不是很懂为啥呼声最高的是多人床。\n\n&lt;color=#FFAA00>&lt;i>免疫打扰，使用者不会被他人干扰睡眠&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>恒温睡眠，睡眠时不会过热过冷&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>双人床的休息效率和舒适度优于单人床&lt;/i>&lt;/color></UFLI_TripleBed.description>
+	
+	<UFLI_4PBed.label>联合智能四人床</UFLI_4PBed.label>
+	<UFLI_4PBed.description>天哪，有异端。\n\n&lt;color=#FFAA00>&lt;i>免疫打扰，使用者不会被他人干扰睡眠&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>恒温睡眠，睡眠时不会过热过冷&lt;/i>&lt;/color>\n&lt;color=#FFAA00>&lt;i>双人床的休息效率和舒适度优于单人床&lt;/i>&lt;/color></UFLI_4PBed.description>
+	
+	<UF_Petbed.label>联合宠物床</UF_Petbed.label>
+	<UF_Petbed.description>柔软舒适的宠物床，理论上可以免疫咬合力低于450公斤的宠物的玩耍性撕咬，但这款宠物床依然被六六咬坏了8个。\n因为其优秀的质量，传闻有些公约国会将这款宠物床作为垂发导弹井的井盖使用。</UF_Petbed.description>
+	<UFLI_Crib.label>联合婴儿床</UFLI_Crib.label>
+	<UFLI_Crib.description>这张婴儿床的生产厂家和宠物床的是同一家。</UFLI_Crib.description>
+	
+	<UFLI_Decoration_Flower.label>装饰品-植物</UFLI_Decoration_Flower.label>
+	<UFLI_Decoration_Flower.description>装在花盆里的植物，可以放在任何表面。</UFLI_Decoration_Flower.description>
+	<UFLI_Decoration_Tableware.label>装饰品-餐具</UFLI_Decoration_Tableware.label>
+	<UFLI_Decoration_Tableware.description>即使在边缘世界，我们也要保持体面不是吗？</UFLI_Decoration_Tableware.description>
+	<UFLI_Decoration_Tablefood.label>装饰品-食品</UFLI_Decoration_Tablefood.label>
+	<UFLI_Decoration_Tablefood.description>都是撑场面用的模型，真的早放坏了。</UFLI_Decoration_Tablefood.description>
+	<UFLI_Decoration_Tablefood_II.label>装饰品-食品II</UFLI_Decoration_Tablefood_II.label>
+	<UFLI_Decoration_Tablefood_II.description>都是撑场面用的模型，真的早放坏了。</UFLI_Decoration_Tablefood_II.description>
+	<UFLI_Decoration_Model.label>装饰品-模型</UFLI_Decoration_Model.label>
+	<UFLI_Decoration_Model.description>一些飞行器和古老舰船的模型。</UFLI_Decoration_Model.description>
+	<UFLI_Decoration_Model_II.label>装饰品-模型II</UFLI_Decoration_Model_II.label>
+	<UFLI_Decoration_Model_II.description>VC载具模型。</UFLI_Decoration_Model_II.description>
+	<UFLI_Decoration_Model_III.label>装饰品-模型III</UFLI_Decoration_Model_III.label>
+	<UFLI_Decoration_Model_III.description>VC载具模型，KT-58维萨兰德真可怜。</UFLI_Decoration_Model_III.description>
+	<UFLI_Decoration_device.label>装饰品-电子设备</UFLI_Decoration_device.label>
+	<UFLI_Decoration_device.description>都是过失没人要的老旧设备，没人会偷。</UFLI_Decoration_device.description>
+	<UFLI_Decoration_Goldencube.label>装饰品-神金</UFLI_Decoration_Goldencube.label>
+	<UFLI_Decoration_Goldencube.description>她真完美，不是吗？</UFLI_Decoration_Goldencube.description>
+	<UFLI_Decoration_Holographic.label>装饰品-全息屏</UFLI_Decoration_Holographic.label>
+	<UFLI_Decoration_Holographic.description>放置在桌面上的小型全息屏幕，可以用来当时钟也可以在吃饭的时候刷剧。</UFLI_Decoration_Holographic.description>
+	<UFLI_Decoration_Spaceking.label>装饰品-太空之王</UFLI_Decoration_Spaceking.label>
+	<UFLI_Decoration_Spaceking.description>赞美太空之王！！！</UFLI_Decoration_Spaceking.description>
+	<UFLI_Decoration_Other.label>装饰品-其他</UFLI_Decoration_Other.label>
+	<UFLI_Decoration_Other.description>只是一些装饰品而已。</UFLI_Decoration_Other.description>
+	<UFLI_Decoration_Waterequipment.label>装饰品-戏水用品</UFLI_Decoration_Waterequipment.label>
+	<UFLI_Decoration_Waterequipment.description>一些水上玩具。</UFLI_Decoration_Waterequipment.description>
+	
+	<UFLI_Decoration_microwave.label>装饰品-家电微波炉</UFLI_Decoration_microwave.label>
+	<UFLI_Decoration_microwave.description>一个可以加热鸡蛋，密封牛奶，金属器具，密封容器的微波炉。</UFLI_Decoration_microwave.description>
+	<UFLI_Decoration_rickcooker.label>装饰品-家电电饭煲</UFLI_Decoration_rickcooker.label>
+	<UFLI_Decoration_rickcooker.description>电饭煲，请不要用来炼丹。</UFLI_Decoration_rickcooker.description>
+	<UFLI_Decoration_juicer.label>装饰品-家电榨汁机</UFLI_Decoration_juicer.label>
+	<UFLI_Decoration_juicer.description>造型科幻的榨汁机，但这个造型好像在哪里见过。</UFLI_Decoration_juicer.description>
+	
+	<UFLI_Decoration_pot.label>装饰品-锅具</UFLI_Decoration_pot.label>
+	<UFLI_Decoration_pot.description>号称以太龙龙鳞打造的锅具，实际一捏就扁。</UFLI_Decoration_pot.description>
+	<UFLI_Decoration_knife.label>装饰品-厨刀</UFLI_Decoration_knife.label>
+	<UFLI_Decoration_knife.description>单分子厨刀，但此功能需要付费订阅。</UFLI_Decoration_knife.description>
+	
+	
+	<UFLI_Decoration_tablelamp.label>装饰品-桌面台灯</UFLI_Decoration_tablelamp.label>
+	<UFLI_Decoration_tablelamp.description>可以提供小范围照明的台灯，可付费解锁调节亮度和照明模式功能。</UFLI_Decoration_tablelamp.description>
+	<UFLI_Sunshader.label>装饰品-太阳伞</UFLI_Sunshader.label>
+	<UFLI_Sunshader.description>遮阳伞，常见于沙滩休闲或者摆摊遮阳挡雨。</UFLI_Sunshader.description>
+	<UFLI_Decoration_Big_Flower.label>装饰品-落地花瓶</UFLI_Decoration_Big_Flower.label>
+	<UFLI_Decoration_Big_Flower.description>占用一点面积的花瓶。</UFLI_Decoration_Big_Flower.description>
+	<UFLI_Decoration_Big_Fishtank.label>装饰品-鱼缸</UFLI_Decoration_Big_Fishtank.label>
+	<UFLI_Decoration_Big_Fishtank.description>众所周知，鱼养的好的关键在于鱼换的勤，那么这款内置仿生鱼的鱼缸解决了养鱼界的最大难题。</UFLI_Decoration_Big_Fishtank.description>
+	<UFLI_Decoration_Big_Waterdispenser.label>装饰品-饮水机</UFLI_Decoration_Big_Waterdispenser.label>
+	<UFLI_Decoration_Big_Waterdispenser.description>号称能过滤空气中水分来自动补水的高科技饮水机，但实际情况是一周也过滤不出一杯，使用者被迫费力手动更换侧面的水箱，而且水箱还非通用型号需要额外购买。</UFLI_Decoration_Big_Waterdispenser.description>
+	
+	<UFLI_Decoration_Big_garbagecan.label>装饰品-垃圾桶</UFLI_Decoration_Big_garbagecan.label>
+	<UFLI_Decoration_Big_garbagecan.description>这款垃圾桶集成了垃圾焚烧，屏障立场防臭味等先进科技，但最大的问题是使用者懒的往里面丢垃圾。</UFLI_Decoration_Big_garbagecan.description>
+	
+	<UFLI_Decoration_Big_Weightplaterack.label>装饰品-哑铃片支架</UFLI_Decoration_Big_Weightplaterack.label>
+	<UFLI_Decoration_Big_Weightplaterack.description>放满了各种重量的哑铃片。</UFLI_Decoration_Big_Weightplaterack.description>
+	
+	<UFLI_Decoration_Big_Holographic.label>装饰品-大型全息投影屏</UFLI_Decoration_Big_Holographic.label>
+	<UFLI_Decoration_Big_Holographic.description>常见于作战指挥室，飞船舰桥甚至是路边广告的大型全息投影屏。但在边缘世界它只是显示了一些和殖民地当前状况毫无关系的数据而已，但看着确实很高科技。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可与联合课桌相连，当作黑板使用&lt;/i&gt;&lt;/color&gt;</UFLI_Decoration_Big_Holographic.description>
+	
+	<UFLI_Decoration_Big_models.label>装饰品-联合船模展示柜</UFLI_Decoration_Big_models.label>
+	<UFLI_Decoration_Big_models.description>限量发行4800兆份的联合古典飞船等比例船模，内置悬浮装置可以使这些精致的模型仿佛遨游群星之间，请让殖民地熊孩子远离，防止舰炮系统启动误伤。</UFLI_Decoration_Big_models.description>
+	
+	<UFLI_Decoration_Big_ecotank.label>装饰品-联合生态缸</UFLI_Decoration_Big_ecotank.label>
+	<UFLI_Decoration_Big_ecotank.description>可以轻易实现内循环的大型生态缸，顶部还配备了一款可调透光率的立场护盾，在方便使用者观赏的同时，做到模拟日照，保证温度稳定，防止鱼类跳缸动物出逃等功能。</UFLI_Decoration_Big_ecotank.description>
+
+    <UFLI_Decoration_Big_garbagebin.label>装饰品-联合户外垃圾桶</UFLI_Decoration_Big_garbagebin.label>
+	<UFLI_Decoration_Big_garbagebin.description>户外大型垃圾桶，可以一次性储存大量垃圾，配备有细菌抑制，气味管控装置防止卫生问题，但问题是边缘世界的土著们压根没有丢垃圾的习惯。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;现实中鼠鼠的豪宅，好在游戏里不是&lt;/i&gt;&lt;/color&gt;</UFLI_Decoration_Big_garbagebin.description>
+	
+    <UFLI_ATfountain.label>装饰品-AT立场喷泉</UFLI_ATfountain.label>
+	<UFLI_ATfountain.description>一位名叫挽倾的不知名设计师将一颗报废的AT立场改造为喷泉设施引起了轩然大波，并不是因为设计有多么出色理念有多么惊人，单纯是他没有排干冷却液就通水，导致喷出来的水会发光。</UFLI_ATfountain.description>
+	
+	<UFLI_AGravefountain.label>装饰品-逆重核心喷泉</UFLI_AGravefountain.label>
+	<UFLI_AGravefountain.description>完全损坏的逆重核心制作的喷泉，体现了环保主义在闪耀世界依然闪耀的核心精神。</UFLI_AGravefountain.description>
+	
+	<UFLI_AVoidFountain.label>装饰品-虚空水池</UFLI_AVoidFountain.label>
+	<UFLI_AVoidFountain.description>霍学长意识到，自己的巫术在联合面前就像万圣节办成鬼的要糖小孩一样可笑。</UFLI_AVoidFountain.description>
+	
+	<UFLI_AMechFountain.label>装饰品-主脑喷泉</UFLI_AMechFountain.label>
+	<UFLI_AMechFountain.description>通过阴间视频让机械主脑脑积水实现喷泉效果。</UFLI_AMechFountain.description>
+	
+	<UFLI_ArchonexushFountain.label>装饰品-超凡水池</UFLI_ArchonexushFountain.label>
+	<UFLI_ArchonexushFountain.description>水中添加了大量镇定剂，仙树永远不会尖叫。</UFLI_ArchonexushFountain.description>
+	
+	<UFLI_AMEFountain.label>装饰品-日凌聚光喷泉</UFLI_AMEFountain.label>
+	<UFLI_AMEFountain.description>被错误使用导致损坏的米莉拉帝国日凌聚光塔，已经没有修复可能，但改造成喷泉还挺好看的。</UFLI_AMEFountain.description>
+    <UFLI_AMDFountain.label>装饰品-折翼喷泉</UFLI_AMDFountain.label>
+	<UFLI_AMDFountain.description>民主之翼？一样要来给我喷水。</UFLI_AMDFountain.description>
+	<UFLI_ASunsetFountain.label>装饰品-轻而易举纪念碑</UFLI_ASunsetFountain.label>
+	<UFLI_ASunsetFountain.description>星核轻而易举啊！</UFLI_ASunsetFountain.description>
+	
+	<UFLI_Radar.label>装饰品-雷达</UFLI_Radar.label>
+	<UFLI_Radar.description>某型雷达的铁坨坨仿制品。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;但如果使用某重工就有用了&lt;/i&gt;&lt;/color&gt;</UFLI_Radar.description>
+    
+	<UFLI_zongzi.label>装饰品-神秘大粽子</UFLI_zongzi.label>
+	<UFLI_zongzi.description>不知道有什么作用，有点像粽子的建筑，有着高科技外观，散发着幽幽绿光，我们只知道是超维存在要求我们放一个在这里。</UFLI_zongzi.description>
+ 
+	<UFLI_CarpetA.label>装饰品-小型地毯</UFLI_CarpetA.label>
+	<UFLI_CarpetA.description>提供方形和圆形小型地毯，花纹十分简单</UFLI_CarpetA.description>
+	<UFLI_CarpetB.label>装饰品-大型地毯</UFLI_CarpetB.label>
+	<UFLI_CarpetB.description>提供方形和圆形大型地毯，花纹相对复杂</UFLI_CarpetB.description>
+	<UFLI_CarpetC.label>装饰品-巨型地毯</UFLI_CarpetC.label>
+	<UFLI_CarpetC.description>提供方形和六边形的超大型地毯，花纹复杂</UFLI_CarpetC.description>
+	<UFLI_Holographic_logo.label>联合全息投影（标志）</UFLI_Holographic_logo.label>
+	<UFLI_Holographic_logo.description>一些未知势力的长条花纹或标志，不知道干啥用的。</UFLI_Holographic_logo.description>
+	<UFLI_Holographic_logo_small.label>联合全息投影（小型标志）</UFLI_Holographic_logo_small.label>
+	<UFLI_Holographic_logo_small.description>一些未知势力的logo标志，部分似曾相识。</UFLI_Holographic_logo_small.description>
+	<UFLI_Holographic_advertisement.label>联合全息投影（广告）</UFLI_Holographic_advertisement.label>
+	<UFLI_Holographic_advertisement.description>骗人的广告，谁信谁是绮罗。</UFLI_Holographic_advertisement.description>
+	
+	<UFLI_CabinetA.label>联合员工柜</UFLI_CabinetA.label>
+	<UFLI_CabinetA.description>为企业员工或舰船船员准备的普通衣柜，还可以储存一些个人物品，原则上禁止人员不穿衣服在更衣室打架，但奥♂义很爽。</UFLI_CabinetA.description>
+	<UFLI_CabinetB.label>联合衣柜</UFLI_CabinetB.label>
+	<UFLI_CabinetB.description>高矮搭配的衣柜，高柜可容纳大量挂式衣物且刚好可以藏下一人。</UFLI_CabinetB.description>
+	<UFLI_CabinetC.label>联合高柜</UFLI_CabinetC.label>
+	<UFLI_CabinetC.description>在衣柜型号的基础上额外加了一个展示柜，放满了撑场面的书籍和廉价工艺品。</UFLI_CabinetC.description>
+	<UFLI_CabinetD.label>联合矮柜</UFLI_CabinetD.label>
+	<UFLI_CabinetD.description>齐腰高的矮柜，可以在上面放置展示品，但如果放在卧室的话，最终大概率都会变成堆衣处吧。</UFLI_CabinetD.description>
+	<UFLI_CabinetF.label>联合书柜</UFLI_CabinetF.label>
+	<UFLI_CabinetF.description>装满了撑场面与看不懂的书，但偶尔有几本书是参考答案，愿意翻找的话还是可以提升我们的科研水平的。。\n\n可以作为皇权DLC贵族的屏风使用</UFLI_CabinetF.description>
+	<UFLI_CabinetE.label>联合单柜</UFLI_CabinetE.label>
+	<UFLI_CabinetE.description>单格衣柜，小户型首选。</UFLI_CabinetE.description>
+	
+	<UFLI_Endtable.label>联合床头柜</UFLI_Endtable.label>
+	<UFLI_Endtable.description>柜子四周进行了加固处理，在实现结构坚固的同时增强了对小脚趾撞击的杀伤力。</UFLI_Endtable.description>
+	
+	<UFLI_1X1_Table.label>联合桌 1X1</UFLI_1X1_Table.label>
+	<UFLI_1X1_Table.description>最小尺寸的桌子，常出现在快餐店中，尺寸恰好能容纳一份“单人套餐”与随之而来的微小孤独感。</UFLI_1X1_Table.description>
+	<UFLI_1X2_Table.label>联合桌 1X2</UFLI_1X2_Table.label>
+	<UFLI_1X2_Table.description>兼顾耐用的小型桌子，适合担任个人工作桌，因为一旦尝试与他人共享桌面，相互肘击将不可避免。</UFLI_1X2_Table.description>
+	<UFLI_2X2_Table.label>联合桌 2X2</UFLI_2X2_Table.label>
+	<UFLI_2X2_Table.description>标准四人方桌，提供完整的共同作业与用餐平面。经典设计可同时满足“和平分餐”“小组头脑风暴”及“在桌面下偷偷踢对方小腿”等多元社交需求。</UFLI_2X2_Table.description>
+	<UFLI_2X4_Table.label>联合桌 2X4</UFLI_2X4_Table.label>
+	<UFLI_2X4_Table.description>加长版大桌面，团建必备，猜猜是谁没被邀请。</UFLI_2X4_Table.description>
+	<UFLI_Linked_Table.label>联合连桌</UFLI_Linked_Table.label>
+	<UFLI_Linked_Table.description>可以自定义拓展连接的桌子，由八级钳工7制造，桌子之间0公差，头发丝都插不进去。</UFLI_Linked_Table.description>
+	<UFLI_SchoolDesk.label>联合课桌</UFLI_SchoolDesk.label>
+	<UFLI_SchoolDesk.description>非常朴实无华的学习课桌，没有任何高科技电子设备，桌边带有一圈挡板，可以在下面偷偷玩手机。</UFLI_SchoolDesk.description>
+	
+	<UFLI_Chair.label>联合人体工程学椅</UFLI_Chair.label>
+	<UFLI_Chair.description>椅子能坐！！\n这把造型科幻的椅子，为久坐人群量身定做，能自动适应腰部曲线。</UFLI_Chair.description>
+	<UFLI_TinyChair.label>联合凳子</UFLI_TinyChair.label>
+	<UFLI_TinyChair.description>能坐！！\n为小户型设计的凳子，拥有舒适的座垫，椅子下方虽然设计了收纳，但很显然东西一旦放进去就会被永久性遗忘。</UFLI_TinyChair.description>
+	<UFLI_OutdoorDouble.label>联合公园长椅</UFLI_OutdoorDouble.label>
+	<UFLI_OutdoorDouble.description>能坐！！\n常见于公园的长椅。</UFLI_OutdoorDouble.description>
+	<UFLI_Couch.label>联合沙发</UFLI_Couch.label>
+	<UFLI_Couch.description>舒适的单人沙发，拥有座椅加热和调节椅背功能，戴上超梦设备就可以一个人在虚拟现实中体验刺激。</UFLI_Couch.description>
+	<UFLI_CouchDouble.label>联合双人沙发</UFLI_CouchDouble.label>
+	<UFLI_CouchDouble.description>能坐！！\n舒适的双人沙发，拥有座椅加热和调节椅背功能，适合与另一半一起舒适的看电视玩游戏，前提是你有（我指的是电视！）。</UFLI_CouchDouble.description>
+	<UFLI_Beach_lounger.label>联合沙滩躺椅</UFLI_Beach_lounger.label>
+	<UFLI_Beach_lounger.description>能坐！！\n舒适的沙滩躺椅，记得配合遮阳伞，不然容易被烈日晒成干。</UFLI_Beach_lounger.description>
+	
+    <UFLI_Wall.label>联合墙体</UFLI_Wall.label>
+	<UFLI_Wall.description>造型美观的高科技墙体，十分坚固耐用。\n\n此围墙贴图参考了Vanilla Furniture Expanded - Architect</UFLI_Wall.description>
+	<UFLI_Wall_Cable.label>联合墙体(电缆)</UFLI_Wall_Cable.label>
+	<UFLI_Wall_Cable.description>造型美观的高科技墙体，此型号的墙体内置电缆。\n\n此围墙贴图参考了Vanilla Furniture Expanded - Architect</UFLI_Wall_Cable.description>
+    <UFLI_Wall_Shootable.label>联合墙体（射击孔）</UFLI_Wall_Shootable.label>
+	<UFLI_Wall_Shootable.description>造型美观的高科技墙体，拥有射击孔。\n\n此围墙贴图参考了Vanilla Furniture Expanded - Architect</UFLI_Wall_Shootable.description>
+	<UFLI_1_Autodoor.label>联合自动门 1X1</UFLI_1_Autodoor.label>
+	<UFLI_1_Autodoor.description>一扇造型看起来很高科技的大门，常见于重要设施。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;拥有屏障，可阻止温度和氧气流失&lt;/i&gt;&lt;/color&gt;</UFLI_1_Autodoor.description>
+	<UFLI_1_Frame_DOOR.label>联合门框 1X1</UFLI_1_Frame_DOOR.label>
+	<UFLI_1_Frame_DOOR.description>泰南小时候家里门缝有1mm空隙导致精神崩溃，长大后让我的门也有个缝，好在这里有个门框能填上空隙。</UFLI_1_Frame_DOOR.description>
+	<UFLI_2_Autodoor.label>联合自动门 2X1</UFLI_2_Autodoor.label>
+	<UFLI_2_Autodoor.description>一扇造型看起来很高科技的大门，常见于重要设施。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;拥有屏障，可阻止温度和氧气流失&lt;/i&gt;&lt;/color&gt;</UFLI_2_Autodoor.description>
+	<UFLI_2_Frame_DOOR.label>联合门框 2X1</UFLI_2_Frame_DOOR.label>
+	<UFLI_2_Frame_DOOR.description>泰南小时候家里门缝有1mm空隙导致精神崩溃，长大后让我的门也有个缝，好在这里有个门框能填上空隙。</UFLI_2_Frame_DOOR.description>
+	<UFLI_3_Autodoor.label>联合自动门 3X1</UFLI_3_Autodoor.label>
+	<UFLI_3_Autodoor.description>一扇造型看起来很高科技的大门，常见于重要设施。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;拥有屏障，可阻止温度和氧气流失&lt;/i&gt;&lt;/color&gt;</UFLI_3_Autodoor.description>
+	<UFLI_3_Frame_DOOR.label>联合门框 3X1</UFLI_3_Frame_DOOR.label>
+	<UFLI_3_Frame_DOOR.description>泰南小时候家里门缝有1mm空隙导致精神崩溃，长大后让我的门也有个缝，好在这里有个门框能填上空隙。</UFLI_3_Frame_DOOR.description>
+	<UFLI_Wall_Shrub.label>联合树篱</UFLI_Wall_Shrub.label>
+	<UFLI_Wall_Shrub.description>由灌木形成的围墙，十分美观，但强行通过会有一点困难。</UFLI_Wall_Shrub.description>
+	<UFLI_Window.label>联合窗</UFLI_Window.label>
+	<UFLI_Window.description>镶嵌在墙体上的窗，只有装饰作用。</UFLI_Window.description>
+	<UFLI_Big_Window.label>联合落地窗</UFLI_Big_Window.label>
+	<UFLI_Big_Window.description>大面积落地窗，无需窗帘，可通过调节透光度来控制光照，甚至还能单向透明。</UFLI_Big_Window.description>
+	<UFLI_Doorcurtain.label>联合帘</UFLI_Doorcurtain.label>
+	<UFLI_Doorcurtain.description>这个建筑不属于门，设定上用于隔绝视野划分区域，可以当作屏风或室内不需要真正的门但需要装饰时使用（例如卧室和书房之间的隔断）。\n\n可以作为皇权DLC贵族的屏风使用</UFLI_Doorcurtain.description>
+	
+	<UFLI_Television.label>联合升降式电视</UFLI_Television.label>
+	<UFLI_Television.description>高科技升降电视，屏幕曲率可以自由调节，可以使用心灵操控无需担心遥控器丢失。这款电视在不付费的情况下可以免费观看来自多个平行宇宙共计八十七亿个电视台节目。</UFLI_Television.description>
+	<UFLI_Telescope.label>联合小型天文望远镜</UFLI_Telescope.label>
+	<UFLI_Telescope.description>这款给儿童使用的望远镜其实是通过在内部建立一个小型传送门来实现远距离观测，因此在室内也可以使用，但与其用来观看边缘世界被各族飞船挤得水泄不通的星空，还不如用其特性偷看隔壁据点美狐洗澡。</UFLI_Telescope.description>
+	
+	<UFLI_ChessTable.label>联合棋盘-纵横</UFLI_ChessTable.label>
+	<UFLI_ChessTable.description>对弈中最忌讳的即是错判局势，误以为优势还在自己手中...\n\n需要配备椅子。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可锻炼智识技能&lt;/i&gt;&lt;/color&gt;</UFLI_ChessTable.description>
+	
+	<UFLI_PokerTable.label>联合扑克桌-博弈</UFLI_PokerTable.label>
+	<UFLI_PokerTable.description>全息投影扑克桌，但需要使用者额外购买配套的实体扑克牌。如果没人陪你玩，可以试试一个人搭纸牌屋玩。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可锻炼智识技能&lt;/i&gt;&lt;/color&gt;</UFLI_PokerTable.description>
+	
+	<UFLI_BilliardsTable.label>联合台球桌-星河</UFLI_BilliardsTable.label>
+	<UFLI_BilliardsTable.description>全息投影台球桌，配套的台球杆会模拟击中反馈给予使用者最真实的体验。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可锻炼射击技能&lt;/i&gt;&lt;/color&gt;</UFLI_BilliardsTable.description>
+	
+	<UFLI_Hugescreen.label>联合巨屏电视</UFLI_Hugescreen.label>
+	<UFLI_Hugescreen.description>超大屏幕带来极致的视觉享受，巨大的屏幕甚至可以当作小型影院使用。</UFLI_Hugescreen.description>
+	
+	<UFLI_laptop.label>联合笔记本</UFLI_laptop.label>
+	<UFLI_laptop.description>这款形似笔记本电脑的设备曾是商业上的失败品。制造商当时的设想是：尽管公约国公民已普遍使用视网膜植入体，脑机终端，最次也是卡片式全息投影机访问民用超维网络，但这台复古造型的终端或许能吸引部分怀旧人士。结果无人问津，使制造商破产。\n好在这件文物在边缘世界依然是超凡造物，虽然被禁止访问超维网络，但其内置的4YB存储空间中存有涵盖各种类型、种族的色情影片——仍能满足大多数人的需求。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可锻炼智识技能&lt;/i&gt;&lt;/color&gt;</UFLI_laptop.description>
+	
+	<UFLI_Treadmill.label>联合跑步机</UFLI_Treadmill.label>
+	<UFLI_Treadmill.description>专为运动健儿设计的跑步机，使用了宇宙战舰同款材料加强结构，使得最高速度挡位可以达到1300公里/小时。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可锻炼格斗技能&lt;/i&gt;&lt;/color&gt;</UFLI_Treadmill.description>
+	
+	<UFLI_Gymbike.label>联合健身自行车</UFLI_Gymbike.label>
+	<UFLI_Gymbike.description>本来想顺便骑车发电，结果发现转接头不适配。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可锻炼格斗技能&lt;/i&gt;&lt;/color&gt;</UFLI_Gymbike.description>
+	
+	<UFLI_Benchrack.label>联合卧推器械</UFLI_Benchrack.label>
+	<UFLI_Benchrack.description>用于卧推锻炼的器械，如果使用者因力量不足或操作不当导致杠铃压迫胸腔或颈部死亡，第一发现者应当立刻为死者添加三倍量的哑铃片，维持其体面。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可锻炼格斗技能&lt;/i&gt;&lt;/color&gt;</UFLI_Benchrack.description>
+	
+	<UFLI_Dumbbellrack.label>联合哑铃架</UFLI_Dumbbellrack.label>
+	<UFLI_Dumbbellrack.description>放满各种重量哑铃的架子，但如果使用完后没有放回原位容易对其他人的小脚趾造成毁灭性伤害。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可锻炼格斗技能&lt;/i&gt;&lt;/color&gt;</UFLI_Dumbbellrack.description>
+	
+	<UFLI_Shelf.label>联合货架</UFLI_Shelf.label>
+	<UFLI_Shelf.description>凑数用的货架，应该没人真的会造这玩意吧。</UFLI_Shelf.description>
+	
+	<UFLI_Bookcase.label>联合书架</UFLI_Bookcase.label>
+	<UFLI_Bookcase.description>俗话说书籍是进步的阶梯，适当放置一些书本，别到时候需要垫高的时候找不到合适的东西。</UFLI_Bookcase.description>
+	
+	<UFLI_WashingMachine.label>联合洗衣机</UFLI_WashingMachine.label>
+    <UFLI_WashingMachine.description>&lt;color=#FF0000&gt;&lt;i&gt;逆天超模警告&lt;/i&gt;&lt;/color&gt;\n这是一台特别的滚筒洗衣机，除了洗干净装备，还会对使用者施加认知障碍，无视其衣物的死者气息。除此之外，还有神秘的赤石技术可以解除武器的基因锁，修复和提升衣物和武器品质。\n\n注：这个洗衣机的原理本质上是删除旧的刷一个新的，因此会导致例如附魔MOD给武器附加的词条被移除，人格武器被重置之类的情况</UFLI_WashingMachine.description>
+	
+	<UFLI_InfiniteNutrientPasteDispenser.label>联合无尽营养膏机</UFLI_InfiniteNutrientPasteDispenser.label>
+    <UFLI_InfiniteNutrientPasteDispenser.description>一台使用了神秘赤石科技的无限营养膏制造机，其原理是每次启动时都会创造一整个宇宙并加速其演进过程，再从其中一颗星球上的某个智慧生物手中截取一份新鲜出炉的鸡肉，将其打成糊糊做成营养膏给使用者，宇宙则在稍后销毁，这么做的原因据说为了满足对现炒锅气的追求。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;该设施可以无消耗产出营养膏&lt;/i&gt;&lt;/color&gt;</UFLI_InfiniteNutrientPasteDispenser.description>
+	
+	<UFLI_Robotarm.label>联合机械臂</UFLI_Robotarm.label>
+    <UFLI_Robotarm.description>通过超长机械臂殴打其他生产建筑，强迫其加速生产。</UFLI_Robotarm.description>
+	
+	<UFLI_Wardrobe_AS.label>联合衣物储存柜</UFLI_Wardrobe_AS.label>
+    <UFLI_Wardrobe_AS.description>一个可以用于储存衣物的大容量衣柜，透明玻璃方便殖民者直接挑选衣物。\n\n储存容量：50</UFLI_Wardrobe_AS.description>
+	
+	<UFLI_Bookshelf_AS.label>联合书籍储存柜</UFLI_Bookshelf_AS.label>
+    <UFLI_Bookshelf_AS.description>一个真正的书柜，不像它自欺欺人的兄弟，这个书架需要真正的书籍来填充。\n\n储存容量：15</UFLI_Bookshelf_AS.description>
+	
+	<UFLI_Container_1X2_AS.label>联合储存货架(1X2)</UFLI_Container_1X2_AS.label>
+    <UFLI_Container_1X2_AS.description>储存箱被牢牢固定在货架上，非常实用，但至于2X3尺寸，听说设计师罢工了。\n&lt;color=#FFAA00&gt;&lt;i&gt;单格储存大于25组有性能影响&lt;/i&gt;&lt;/color&gt;\n\n储存容量：50</UFLI_Container_1X2_AS.description>
+	
+	<UFLI_Container_2X2_AS.label>联合储存货架(2X2)</UFLI_Container_2X2_AS.label>
+    <UFLI_Container_2X2_AS.description>储存箱被牢牢固定在货架上，非常实用，但至于2X3尺寸，听说设计师罢工了。\n&lt;color=#FFAA00&gt;&lt;i&gt;单格储存大于25组有性能影响&lt;/i&gt;&lt;/color&gt;\n\n储存容量：100</UFLI_Container_2X2_AS.description>
+	
+	<UFLI_Container_4X8_AS.label>联合储存集装箱(4X8)</UFLI_Container_4X8_AS.label>
+    <UFLI_Container_4X8_AS.description>容量巨大的集装箱，可以塞下海量物资，放置其中的物品不会因露天损坏。\n&lt;color=#FFAA00&gt;&lt;i&gt;单格储存大于25组有性能影响&lt;/i&gt;&lt;/color&gt;\n\n储存容量：800</UFLI_Container_4X8_AS.description>
+	
+	<UFLI_Refrigerator_AS.label>联合冰箱</UFLI_Refrigerator_AS.label>
+    <UFLI_Refrigerator_AS.description>容量巨大的双开门冰箱，左侧门上还拥有制冰机，制作夏日饮品非常方便。\n\n储存容量：20(保鲜)</UFLI_Refrigerator_AS.description>
+	
+	<UFLI_Refrigerator_medical_AS.label>联合药柜</UFLI_Refrigerator_medical_AS.label>
+    <UFLI_Refrigerator_medical_AS.description>专门用于储存医疗用品的冷冻柜。\n\n储存容量：25(保鲜)</UFLI_Refrigerator_medical_AS.description>
+	
+	<UFLI_Garbagebin_AS.label>联合户外垃圾桶</UFLI_Garbagebin_AS.label>
+    <UFLI_Garbagebin_AS.description>名义上用于储存垃圾的大型垃圾桶，配备有细菌抑制，低温封存，气味管控等多种装置防止卫生问题，但是在边缘世界似乎被用于其他用途...\n\n储存容量：50(保鲜)</UFLI_Garbagebin_AS.description>
+	
+	<UFLI_ground_line.label>装饰品-联合路沿线</UFLI_ground_line.label>
+    <UFLI_ground_line.description>用于充当地块与地块之间过渡的装饰线，例如马路与人行道之间的路线沿，游泳池水面与岸边的分界线。</UFLI_ground_line.description>
+	<UFLI_ground_line_corner.label>装饰品-联合路沿线边角</UFLI_ground_line_corner.label>
+    <UFLI_ground_line_corner.description>用于充当地块与地块之间过渡的装饰线，例如马路与人行道之间的路线沿，游泳池水面与岸边的分界线。</UFLI_ground_line_corner.description>
+	
+	<UFLI_stove.label>联合灶台</UFLI_stove.label>
+	<UFLI_stove.description>集成了灶台，油烟机，洗碗机的先进灶台，火力强劲，两侧还有超大操作空间，是爱做菜人士的梦中情灶。</UFLI_stove.description>
+	
+	<UFLI_Sink.label>联合厨房水槽</UFLI_Sink.label>
+	<UFLI_Sink.description>拥有超大分隔洗菜池和操作台面还集成了洗碗机的超大水槽，哪怕处理体型0.8的食材都绰绰有余。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可以提高房间清洁度&lt;/i&gt;&lt;/color&gt;</UFLI_Sink.description>
+	<UFLI_SteamOven.label>联合蒸烤一体机</UFLI_SteamOven.label>
+	<UFLI_SteamOven.description>集成了蒸和烤功能的家电，现代化厨房标配。</UFLI_SteamOven.description>
+	
+	<UFLI_Butcher.label>联合屠宰桌</UFLI_Butcher.label>
+	<UFLI_Butcher.description>为了屠宰边缘世界的超大型动物，这台屠宰桌配备有锯片，同时还有冲水装置快速清理血污，使得该建筑并不会降低房间清洁度。</UFLI_Butcher.description>
+	
+	<UFLI_Brainwasher.label>联合洗脑椅</UFLI_Brainwasher.label>
+	<UFLI_Brainwasher.description>这台机器曾被某公约国用于洗脑异见份子或策反被捕人员，后被标记为非人道主义设备遭到禁用。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;将被洗脑者文化转变为玩家主流文化&lt;/i&gt;&lt;/color&gt;\n&lt;color=#FFAA00&gt;&lt;i&gt;解除死忠，并在洗脑完成后选择其身份&lt;/i&gt;&lt;/color&gt;</UFLI_Brainwasher.description>
+	
+	<UFLI_PrisonGate.label>联合监狱门</UFLI_PrisonGate.label>
+	<UFLI_PrisonGate.description>平平无奇的监狱门，但其实内置立场拥有气密性，而且囚犯无法撬开。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;拥有屏障，可阻止温度和氧气流失&lt;/i&gt;&lt;/color&gt;\n&lt;color=#FFAA00&gt;&lt;i&gt;囚犯越狱时无法直接撬开此门&lt;/i&gt;&lt;/color&gt;</UFLI_PrisonGate.description>
+	
+	<UFLI_Prison_Wall.label>联合监狱墙</UFLI_Prison_Wall.label>
+	<UFLI_Prison_Wall.description>平平无奇的监狱墙。\n&lt;color=#FFAA00&gt;&lt;i&gt;贴图参考了LTS&lt;/i&gt;&lt;/color&gt;</UFLI_Prison_Wall.description>
+	
+	<UFLI_SurveillanceCamera.label>装饰品-监控探头</UFLI_SurveillanceCamera.label>
+	<UFLI_SurveillanceCamera.description>先进监控摄像头，拥有摄像多种模式和42亿倍放大倍率，可以清晰拍摄偷吃奶酪的老鼠，潜入基地的蚁人，灵异鬼怪等非登记目标。目前这款可以免费储存7纳秒回放的，更长时间需要购买云储存方案</UFLI_SurveillanceCamera.description>
+	<UFLI_Decoration_Soap.label>装饰品-肥皂</UFLI_Decoration_Soap.label>
+	<UFLI_Decoration_Soap.description>一块肥皂！千万别捡！！\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可以提高房间清洁度&lt;/i&gt;&lt;/color&gt;</UFLI_Decoration_Soap.description>
+	
+	<UFLI_Prison_Wall.label>联合监狱墙</UFLI_Prison_Wall.label>
+	<UFLI_Prison_Wall.description>平平无奇的监狱墙，但其实内置立场拥有气密性。\n&lt;color=#FFAA00&gt;&lt;i&gt;贴图参考了LTS&lt;/i&gt;&lt;/color&gt;</UFLI_Prison_Wall.description>
+	
+	
+	<UFLI_Vent.label>联合换气扇</UFLI_Vent.label>
+	<UFLI_Vent.description>用于两个房间之间的空气流通，沿墙布置多个通风孔可以增加温度流动，这一款不会替换墙体，可以直接挂在墙上。</UFLI_Vent.description>
+	<UFLI_Battery.label>联合装甲蓄电池</UFLI_Battery.label>
+	<UFLI_Battery.description>用于储存多余的电力并在电力供给不足时释放电力。使用了更好的防护装甲，且在顶部做了个盖子防水，使其不会雨中短路。</UFLI_Battery.description>
+	
+	
+	
+	
+	
+	
+	
+	
+	<UFLI_Bathtub.label>联合智能浴缸</UFLI_Bathtub.label>
+	<UFLI_Bathtub.description>智能浴缸，配备有按摩系统，全息电影，滑倒溺水报警等等功能，最重要的是每次洗浴完后会自动进行分子级清理程序，但即便如此依然不推荐将浴缸当作火锅锅具使用。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;需要 Dubs Bad Hygiene 或 Dubs Bad Hygiene Lite 才能使用；接入 DBH 给排水管网后即可正常如厕。\n如没有相关MOD则为纯装饰。&lt;/i&gt;&lt;/color&gt;</UFLI_Bathtub.description>
+	
+	<UFLI_Shower.label>联合智能淋浴</UFLI_Shower.label>
+	<UFLI_Shower.description>智能淋浴，使用时四周会升起隔水立场实现干湿分离，但要小心不怀好意之人将立场设置为单向透明，以及不要将立场当作鱼缸使用。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;需要 Dubs Bad Hygiene 或 Dubs Bad Hygiene Lite 才能使用；接入 DBH 给排水管网后即可正常如厕。\n如没有相关MOD则为纯装饰。&lt;/i&gt;&lt;/color&gt;</UFLI_Shower.description>
+	
+	<UFLI_BathroomSink.label>联合智能盥洗台</UFLI_BathroomSink.label>
+	<UFLI_BathroomSink.description>内置强人工智能的盥洗台，机魂被用来控制出水以及问候使用者，如触发了0.0000001%概率的罢工，请加大电压迫使其重新工作。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;需要 Dubs Bad Hygiene 或 Dubs Bad Hygiene Lite 才能使用；接入 DBH 给排水管网后即可正常如厕。\n如没有相关MOD则为纯装饰。&lt;/i&gt;&lt;/color&gt;</UFLI_BathroomSink.description>
+	
+	<UFLI_Toilet_Smart.label>联合智能马桶</UFLI_Toilet_Smart.label>
+	<UFLI_Toilet_Smart.description>联合智能马桶，集冲洗、烘干、加热座圈、播放全息电影等一系列豪华功能于一身。然而该产品发售后，因使用者过于享受而坐便不起，致使痔疮爆发率增长10%的负面新闻缠身。厂商不得不增设30分钟限时功能：如不付费续时，马桶将滋出高达2.5兆帕水压的水柱，逼得使用者不得不起身，停止占用马桶。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;需要 Dubs Bad Hygiene 或 Dubs Bad Hygiene Lite 才能使用；接入 DBH 给排水管网后即可正常如厕。\n如没有相关MOD则为纯装饰。&lt;/i&gt;&lt;/color&gt;</UFLI_Toilet_Smart.description>
+	
+	<UFLI_Toilet_Smart_golden.label>黄金王座</UFLI_Toilet_Smart_golden.label>
+	<UFLI_Toilet_Smart_golden.description>由纯金打造的奢华马桶，哪怕是里面的水也是金色的液体，传说只要一直坐在上面，就能避免一个银河级帝国的毁灭，如果愿意的话也可以钻入这个王座转生到那个宇宙。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;需要 Dubs Bad Hygiene 或 Dubs Bad Hygiene Lite 才能使用；接入 DBH 给排水管网后即可正常如厕。\n如没有相关MOD则为纯装饰。&lt;/i&gt;&lt;/color&gt;</UFLI_Toilet_Smart_golden.description>
+	
+	<UF_ToiletStallDoor.label>联合隔间门</UF_ToiletStallDoor.label>
+	<UF_ToiletStallDoor.description>同DBH原版隔间门效果一样，用于隔离视野，不会分割房间和阻止热量流失。</UF_ToiletStallDoor.description>
+	
+	<UF_ToiletStallDoor_lite.label>联合隔间门</UF_ToiletStallDoor_lite.label>
+	<UF_ToiletStallDoor_lite.description>同DBH原版隔间门效果一样，用于隔离视野，不会分割房间和阻止热量流失。</UF_ToiletStallDoor_lite.description>
+</LanguageData>

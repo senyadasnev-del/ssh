@@ -1,0 +1,1846 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_DecorationMenu</defName>
+     <label>UFLI_DecorationMenu</label>
+  </DesignatorDropdownGroupDef>
+  
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_DecorationIIMenu</defName>
+     <label>UFLI_DecorationIIMenu</label>
+  </DesignatorDropdownGroupDef>
+  
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_Big_DecorationMenu</defName>
+     <label>UFLI_Big_DecorationMenu</label>
+  </DesignatorDropdownGroupDef>
+  
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_Big_2X1_DecorationMenu</defName>
+     <label>UFLI_Big_2X1_DecorationMenu</label>
+  </DesignatorDropdownGroupDef>
+  
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_Big_2X2_DecorationMenu</defName>
+     <label>UFLI_Big_2X2_DecorationMenu</label>
+  </DesignatorDropdownGroupDef>
+  
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_Big_huge_DecorationMenu</defName>
+     <label>UFLI_Big_huge_DecorationMenu</label>
+  </DesignatorDropdownGroupDef>
+  
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_Window_DecorationMenu</defName>
+     <label>UFLI_Window_DecorationMenu</label>
+  </DesignatorDropdownGroupDef>
+  
+  
+  <ThingDef Name="UFLI_DecorationBase" ParentName="BuildingBase" Abstract="True">
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <clearBuildingArea>false</clearBuildingArea>
+	<costList>
+      <Steel>2</Steel>
+    </costList>
+    <building>
+      <isEdifice>false</isEdifice>
+      <canPlaceOverWall>false</canPlaceOverWall>
+      <isPlaceOverableWall>false</isPlaceOverableWall>
+    </building>
+    <passability>Standable</passability>
+    <size>(1,1)</size>
+    <altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <uiOrder>1505</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_ground_line</defName>
+    <label>UF Road Edge Line</label>
+    <description>Decorative lines used as transitions between different ground tiles, such as road edge lines between roads and sidewalks, or boundary lines between swimming pool water and the deck.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_groundline</texPath>
+      <drawOffset>(0,0,0)</drawOffset>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<terrainAffordanceNeeded IsNull="True" />
+	<useHitPoints>False</useHitPoints>
+	<costList Inherit="False"></costList>
+	<stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>1</costStuffCount>
+	<drawStyleCategory>Walls</drawStyleCategory> 
+	<selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+	
+    <pathCost>0</pathCost>
+    <uiIconScale>0.8</uiIconScale>   
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<minifiedDef>MinifiedThing</minifiedDef>
+	<clearBuildingArea>false</clearBuildingArea>
+	<building>
+      <isEdifice>false</isEdifice>
+      <canPlaceOverWall>false</canPlaceOverWall>
+      <isPlaceOverableWall>false</isPlaceOverableWall>
+    </building>
+    <passability>Standable</passability>
+    <size>(1,1)</size>
+    <altitudeLayer>Floor</altitudeLayer>
+  </ThingDef> 
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_ground_line_corner</defName>
+    <label>Decoration - UF Road Edge Line Corner</label>
+    <description>Decorative lines used as transitions between different ground tiles, such as road edge lines between roads and sidewalks, or boundary lines between swimming pool water and the deck.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_groundline_corner</texPath>
+      <drawOffset>(0,0,0)</drawOffset>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<terrainAffordanceNeeded IsNull="True" />
+	<useHitPoints>False</useHitPoints>
+	<costList Inherit="False"></costList>
+	<stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>1</costStuffCount>
+	<selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>300</WorkToBuild>
+      <Flammability>0</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+	
+    <pathCost>0</pathCost>
+    <uiIconScale>0.8</uiIconScale>   
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<minifiedDef>MinifiedThing</minifiedDef>
+	<clearBuildingArea>false</clearBuildingArea>
+	<building>
+      <isEdifice>false</isEdifice>
+      <canPlaceOverWall>false</canPlaceOverWall>
+      <isPlaceOverableWall>false</isPlaceOverableWall>
+    </building>
+    <passability>Standable</passability>
+    <size>(1,1)</size>
+    <altitudeLayer>Floor</altitudeLayer>
+  </ThingDef> 
+
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_Flower</defName>
+    <label>Decoration Flower</label>
+    <description>Fake flower.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Flower</texPath>
+      <drawOffset>(0,0,0.35)</drawOffset>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_Model</defName>
+    <label>Decoration Model</label>
+    <description>Just some Models.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Model</texPath>
+      <drawOffset>(0,0,0.30)</drawOffset>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_Model_II</defName>
+    <label>Decoration Model II</label>
+    <description>Just some Models.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Model_II</texPath>
+      <drawOffset>(0,0,0.25)</drawOffset>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>West</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_Model_III</defName>
+    <label>Decoration Model III</label>
+    <description>Just some Models.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Model_III</texPath>
+      <drawOffset>(0,0,0.25)</drawOffset>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>East</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_Goldencube</defName>
+    <label>Decoration Goldencube</label>
+    <description>Ohhhhhhhhhhhhhhhh....</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Goldencube</texPath>
+      <drawOffset>(0,0,0.25)</drawOffset>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_device</defName>
+    <label>Decoration device</label>
+    <description>Outdated models, no one steals them.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_device</texPath>
+      <drawOffsetNorth>(0,0,0.25)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.25)</drawOffsetSouth>
+      <drawOffsetWest>(0.0,0,0.25)</drawOffsetWest>
+      <drawOffsetEast>(0.0,0,0.25)</drawOffsetEast>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>East</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_Holographic</defName>
+    <label>Decoration Holographic</label>
+    <description>Holographic Projection.</description>
+	<uiIconPath>Things/Building/Decoration/UFLI_Decoration_Holographic_Icon</uiIconPath>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Holographic</texPath>
+      <drawOffsetNorth>(0,0,0.40)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.15)</drawOffsetSouth>
+      <drawOffsetWest>(0.20,0,0.28)</drawOffsetWest>
+      <drawOffsetEast>(-0.20,0,0.28)</drawOffsetEast>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationMenu</designatorDropdown>	
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps> 
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Decoration/UFLI_Decoration_Holographic_light</texPath>
+      		<drawOffsetNorth>(0,0,0.40)</drawOffsetNorth>
+      		<drawOffsetSouth>(0,0,0.15)</drawOffsetSouth>
+      		<drawOffsetWest>(0.20,0,0.28)</drawOffsetWest>
+      		<drawOffsetEast>(-0.20,0,0.28)</drawOffsetEast>
+		</graphicDataExtra>
+	  </li>
+    </comps>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_tablelamp</defName>
+    <label>Decoration Tablelamp</label>
+    <description>A tablelamp</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_tablelamp</texPath>
+      <drawOffset>(0,0,0.32)</drawOffset>
+      <drawSize>(0.75)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationMenu</designatorDropdown>
+	
+	<comps> 
+      <li Class="CompProperties_Styleable" /> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>2</glowRadius> 
+        <glowColor>(255,220,130,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+  </ThingDef> 
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_Spaceking</defName>
+    <label>Decoration Spaceking</label>
+    <description>PRAISE BE TO SPACE KING!!!</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Spaceking</texPath>
+      <drawOffset>(0,0,0.25)</drawOffset>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_Waterequipment</defName>
+    <label>Decoration Water Toy</label>
+    <description>Have fun.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Waterequipment</texPath>
+      <drawOffset>(0,0,0.25)</drawOffset>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<terrainAffordanceNeeded Inherit="False"></terrainAffordanceNeeded>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_Soap</defName>
+    <label>Decoration Soap</label>
+    <description>A soap! Don't pick it up!</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Soap</texPath>
+      <drawOffset>(0,0,0.15)</drawOffset>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<terrainAffordanceNeeded Inherit="False"></terrainAffordanceNeeded>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+	  <Cleanliness>5</Cleanliness>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_SurveillanceCamera</defName>
+    <label>Decoration Surveillance Camera</label>
+    <description>Surveillance Camera.</description>
+	<uiIconPath>Things/Building/Decoration/UFLI_SurveillanceCamera_Icon</uiIconPath>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_SurveillanceCamera</texPath>
+      <drawSize>(2)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+	<altitudeLayer>BuildingOnTop</altitudeLayer>
+    <fillPercent>0</fillPercent>
+	<building>
+      <isEdifice>false</isEdifice>
+      <isAttachment>true</isAttachment>
+    </building>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>15</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>East</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_Other</defName>
+    <label>Decoration Other</label>
+    <description>Just some rubblish.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Other</texPath>
+      <drawOffset>(0,0,0.25)</drawOffset>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_microwave</defName>
+    <label>Decoration microwave</label>
+    <description>Fake microwave.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_microwave</texPath>
+      <drawOffsetNorth>(0,0,0.15)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.05)</drawOffsetSouth>
+      <drawOffsetWest>(-0.10,0,0.10)</drawOffsetWest>
+      <drawOffsetEast>(0.10,0,0.10)</drawOffsetEast>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationIIMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_rickcooker</defName>
+    <label>Decoration rick cooker</label>
+    <description>A rickcooker.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_rickcooker</texPath>
+      <drawOffsetNorth>(0,0,0.15)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.05)</drawOffsetSouth>
+      <drawOffsetWest>(-0.10,0,0.10)</drawOffsetWest>
+      <drawOffsetEast>(0.10,0,0.10)</drawOffsetEast>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationIIMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_juicer</defName>
+    <label>Decoration Juicer</label>
+    <description>It’s a juicer with a very high-tech look—though for some reason, it looks a bit familiar.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_juicer</texPath>
+      <drawOffsetNorth>(0,0,0.10)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.10)</drawOffsetSouth>
+      <drawOffsetWest>(0,0,0.10)</drawOffsetWest>
+      <drawOffsetEast>(0,0,0.10)</drawOffsetEast>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationIIMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_pot</defName>
+    <label>Decoration Pot</label>
+    <description>Some pots for cooking.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_pot</texPath>
+      <drawOffsetNorth>(0,0,0.10)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.10)</drawOffsetSouth>
+      <drawOffsetWest>(0,0,0.10)</drawOffsetWest>
+      <drawOffsetEast>(0,0,0.10)</drawOffsetEast>
+      <drawSize>(0.85)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationIIMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_knife</defName>
+    <label>Decoration Kitchen knife</label>
+    <description>Some knife for cooking.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_knife</texPath>
+      <drawOffsetNorth>(0,0,0.10)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.10)</drawOffsetSouth>
+      <drawOffsetWest>(0,0,0.10)</drawOffsetWest>
+      <drawOffsetEast>(0,0,0.10)</drawOffsetEast>
+      <drawSize>(0.85)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationIIMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_Tablefood</defName>
+    <label>Decoration food</label>
+    <description>All are display models for show—the real ones have long since broken down from neglect.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Tablefood</texPath>
+      <drawOffsetNorth>(0,0,0.45)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.45)</drawOffsetSouth>
+      <drawOffsetWest>(0.0,0,0.45)</drawOffsetWest>
+      <drawOffsetEast>(0.0,0,0.45)</drawOffsetEast>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>East</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationIIMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_Tablefood_II</defName>
+    <label>Decoration food II</label>
+    <description>All are display models for show—the real ones have long since broken down from neglect.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Tablefood_II</texPath>
+      <drawOffsetNorth>(0,0,0.45)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.45)</drawOffsetSouth>
+      <drawOffsetWest>(0.0,0,0.45)</drawOffsetWest>
+      <drawOffsetEast>(0.0,0,0.45)</drawOffsetEast>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>South</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationIIMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="UFLI_DecorationBase">
+    <defName>UFLI_Decoration_Tableware</defName>
+    <label>Decoration Tableware</label>
+    <description>Tableware.</description>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Tableware</texPath>
+      <drawOffsetNorth>(0,0,0)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.1)</drawOffsetSouth>
+      <drawOffsetWest>(0.05,0,0.1)</drawOffsetWest>
+      <drawOffsetEast>(-0.05,0,0.1)</drawOffsetEast>
+      <drawSize>(1)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <WorkToBuild>1</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+      <Mass>0.1</Mass>
+    </statBases>
+    <pathCost>0</pathCost>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<designatorDropdown>UFLI_DecorationIIMenu</designatorDropdown>
+  </ThingDef>
+  
+  
+  
+  
+  
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Decoration_Big_Flower</defName>
+    <label>Decoration Floor vase</label>
+    <description>A Floor vase.</description>
+	<uiIconPath>Things/Building/Decoration/UFLI_Decoration_Big_Flower_west</uiIconPath>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Big_Flower</texPath>
+      <drawOffsetNorth>(0,0,0.30)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.30)</drawOffsetSouth>
+      <drawOffsetWest>(0.,0,0.30)</drawOffsetWest>
+      <drawOffsetEast>(0,0,0.30)</drawOffsetEast>
+      <drawSize>(1.2)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+	<minifiedDef>MinifiedThing</minifiedDef>
+	<thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+	<size>(1,1)</size>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<costList>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>150</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>35</Beauty>
+      <Mass>2</Mass>
+    </statBases>
+    <pathCost>10</pathCost>
+    <defaultPlacingRot>West</defaultPlacingRot>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<designatorDropdown>UFLI_Big_DecorationMenu</designatorDropdown>
+	<uiOrder>1506</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Decoration_Big_Waterdispenser</defName>
+    <label>Decoration Waterdi spenser</label>
+    <description>A Floor vase.</description>
+	<uiIconPath>Things/Building/Decoration/UFLI_Decoration_Big_Waterdispenser_north</uiIconPath>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Big_Waterdispenser</texPath>
+      <drawOffsetNorth>(0,0,0.25)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0)</drawOffsetSouth>
+      <drawOffsetWest>(-0.15,0,0.25)</drawOffsetWest>
+      <drawOffsetEast>(0.15,0,0.25)</drawOffsetEast>
+      <drawSize>(1.2)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+	<minifiedDef>MinifiedThing</minifiedDef>
+	<thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+	<size>(1,1)</size>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<costList>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>150</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>35</Beauty>
+      <Mass>2</Mass>
+    </statBases>
+    <pathCost>10</pathCost>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<designatorDropdown>UFLI_Big_DecorationMenu</designatorDropdown>
+	<uiOrder>1506</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Decoration_Big_Fishtank</defName>
+    <label>Decoration Big Holographic</label>
+    <description>As is well known, the key to successful fishkeeping is frequently replacing the fish. This fish tank with built-in bionic fish solves the biggest problem of keeping fish.</description>
+	<uiIconPath>Things/Building/Decoration/UFLI_Decoration_Big_Fishtank_west</uiIconPath>
+	<minifiedDef>MinifiedThing</minifiedDef>
+	<thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Big_Fishtank</texPath>
+      <drawOffsetNorth>(0,0,0.30)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.30)</drawOffsetSouth>
+      <drawOffsetWest>(0.,0,0.30)</drawOffsetWest>
+      <drawOffsetEast>(0,0,0.30)</drawOffsetEast>
+      <drawSize>(1.3)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+	<size>(1,1)</size>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<costList>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>150</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>35</Beauty>
+      <Mass>2</Mass>
+    </statBases>
+    <pathCost>10</pathCost>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<designatorDropdown>UFLI_Big_DecorationMenu</designatorDropdown>
+	<uiOrder>1506</uiOrder>
+	<comps> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>2</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Decoration_Big_garbagecan</defName>
+    <label>Decoration Garbage can</label>
+    <description>This Garbage can incorporates advanced technologies like waste incineration and odor-blocking barriers, but the biggest problem is that users are too lazy to throw their trash inside..</description>
+	<uiIconPath>Things/Building/Decoration/UFLI_Decoration_Big_garbagecan</uiIconPath>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Big_garbagecan</texPath>
+      <drawOffset>(0,0,0.40)</drawOffset>
+      <drawSize>(1.5)</drawSize>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+	<minifiedDef>MinifiedThing</minifiedDef>
+	<thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+	<size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<costList>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>150</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>35</Beauty>
+      <Mass>2</Mass>
+    </statBases>
+    <pathCost>10</pathCost>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<designatorDropdown>UFLI_Big_DecorationMenu</designatorDropdown>
+	<uiOrder>1506</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Decoration_Big_Weightplaterack</defName>
+    <label>Decoration Weight plate rack</label>
+    <description>A Weight plate rack for gym.</description>
+	<uiIconPath>Things/Building/Decoration/UFLI_Decoration_Big_Weightplaterack_north</uiIconPath>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Big_Weightplaterack</texPath>
+      <drawOffsetNorth>(0,0,0.0)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.0)</drawOffsetSouth>
+      <drawOffsetWest>(0.,0,0.0)</drawOffsetWest>
+      <drawOffsetEast>(0,0,0.0)</drawOffsetEast>
+      <drawSize>(2.2)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+	<minifiedDef>MinifiedThing</minifiedDef>
+	<thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+	<size>(1,1)</size>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<costList>
+      <Steel>10</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>150</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>35</Beauty>
+      <Mass>2</Mass>
+    </statBases>
+    <pathCost>10</pathCost>
+    <defaultPlacingRot>West</defaultPlacingRot>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<designatorDropdown>UFLI_Big_DecorationMenu</designatorDropdown>
+	<uiOrder>1506</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Decoration_Big_Holographic</defName>
+    <label>Decoration Big Holographic</label>
+    <description>Big Holographic Projection.</description>
+	<uiIconPath>Things/Building/Decoration/UFLI_Decoration_Big_Holographic_Icon</uiIconPath>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Big_Holographic</texPath>
+      <drawOffsetNorth>(0,0,0.10)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.10)</drawOffsetSouth>
+      <drawOffsetWest>(-0.25,0,0.10)</drawOffsetWest>
+      <drawOffsetEast>(0.25,0,0.10)</drawOffsetEast>
+      <drawSize>(2)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+    <placeWorkers MayRequire="Ludeon.RimWorld.Biotech">
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
+	<descriptionHyperlinks MayRequire="Ludeon.RimWorld.Biotech">
+      <ThingDef>UFLI_SchoolDesk</ThingDef>
+    </descriptionHyperlinks>
+	<size>(2,1)</size>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>150</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>80</Beauty>
+      <Mass>5</Mass>
+    </statBases>
+    <pathCost>10</pathCost>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps> 
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Decoration/UFLI_Decoration_Big_Holographic_light</texPath>
+			<drawSize>(2)</drawSize>
+      		<drawOffsetNorth>(0,0,0.10)</drawOffsetNorth>
+      		<drawOffsetSouth>(0,0,0.10)</drawOffsetSouth>
+      		<drawOffsetWest>(-0.25,0,0.20)</drawOffsetWest>
+      		<drawOffsetEast>(0.25,0,0.20)</drawOffsetEast>
+		</graphicDataExtra>
+	  </li>
+	  
+      <li Class="CompProperties_Facility" MayRequire="Ludeon.RimWorld.Biotech">
+        <maxSimultaneous>3</maxSimultaneous>
+        <maxDistance>12</maxDistance>
+      </li>
+	  <li Class="UFLIFB.CompProperties_LearningRateBonus">
+  	  	<learningRateOffset>0.50</learningRateOffset>
+	  </li>
+    </comps>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<designatorDropdown>UFLI_Big_2X1_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Decoration_Big_models</defName>
+    <label>Decoration UF ship model</label>
+    <description>United fleet Ship model.</description>
+	<uiIconPath>Things/Building/Decoration/UFLI_Decoration_Big_models_north</uiIconPath>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Big_models</texPath>
+      <drawOffsetNorth>(0,0,0.20)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.20)</drawOffsetSouth>
+      <drawOffsetWest>(-0.05,0,0)</drawOffsetWest>
+      <drawOffsetEast>(-0.05,0,0)</drawOffsetEast>
+      <drawSize>(2)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+	<size>(2,1)</size>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<costList>
+      <Steel>50</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>150</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>80</Beauty>
+      <Mass>5</Mass>
+    </statBases>
+    <pathCost>10</pathCost>
+    <defaultPlacingRot>North</defaultPlacingRot>
+
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<designatorDropdown>UFLI_Big_2X1_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Decoration_Big_ecotank</defName>
+    <label>Decoration UF Paludarium</label>
+    <description>A large paludarium capable of easily achieving internal circulation, equipped with a field shield on top featuring adjustable light transmission. This allows convenient viewing while simulating sunlight, ensuring temperature stability, preventing fish from jumping out, and stopping animals from escaping.</description>
+	<uiIconPath>Things/Building/Decoration/UFLI_Decoration_Big_ecotank_south</uiIconPath>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Big_ecotank</texPath>
+      <drawOffsetNorth>(0,0,0.20)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.20)</drawOffsetSouth>
+      <drawOffsetWest>(-0.05,0,0)</drawOffsetWest>
+      <drawOffsetEast>(-0.05,0,0)</drawOffsetEast>
+      <drawSize>(2)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+	<size>(2,1)</size>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<costList>
+      <Steel>100</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>150</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>120</Beauty>
+      <Mass>35</Mass>
+    </statBases>
+    <pathCost>10</pathCost>
+    <defaultPlacingRot>South</defaultPlacingRot>
+
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<designatorDropdown>UFLI_Big_2X1_DecorationMenu</designatorDropdown>
+	<comps> 
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>2</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Decoration_Big_garbagebin</defName>
+    <label>Decoration UF Garbage Bin</label>
+    <description>A large outdoor trash bin capable of storing a massive amount of waste at once, equipped with bacteria suppression and odor control systems to prevent sanitation issues. The problem is, the natives of the RimWorld don't have the habit of throwing away garbage in the first place.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;In reality, a luxury home for mice—fortunately, not the case in the game.&lt;/i&gt;&lt;/color&gt;</description>
+	<uiIconPath>Things/Building/Decoration/UFLI_Decoration_Big_garbagebin_south</uiIconPath>
+    <graphicData>
+      <texPath>Things/Building/Decoration/UFLI_Decoration_Big_garbagebin</texPath>
+      <drawOffsetNorth>(0,0,-0.05)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.20)</drawOffsetSouth>
+      <drawOffsetWest>(-0.05,0,0)</drawOffsetWest>
+      <drawOffsetEast>(0.05,0,0)</drawOffsetEast>
+      <drawSize>(2)</drawSize>
+      <graphicClass>Graphic_multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <renderQueue>2901</renderQueue>
+    </graphicData>
+	<size>(2,1)</size>
+    <rotatable>true</rotatable>
+    <fillPercent>0.10</fillPercent>
+	<costList>
+      <Steel>80</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>150</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>100</Beauty>
+      <Mass>35</Mass>
+    </statBases>
+    <pathCost>10</pathCost>
+    <defaultPlacingRot>South</defaultPlacingRot>
+
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<designatorDropdown>UFLI_Big_2X1_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_ATfountain</defName> 
+    <label>UF AT fountain</label> 
+    <description>An unknown designer named Wan Qing caused a huge stir by converting a scrapped AT shield into a fountain installation. The uproar wasn't due to any outstanding design or groundbreaking concept, but simply because he failed to drain the coolant before filling it with water. As a result, the water that sprayed out glowed.</description> 
+	<uiIconPath>Things/Building/Decoration/UFLI_ATfountain_Icon</uiIconPath>
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_ATfountain</texPath> 
+      <graphicClass>Graphic_Single</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(5.5,5.5)</drawSize> 
+	  <drawOffset>(0,0,0.20)</drawOffset>
+    </graphicData>
+	<altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <passability>Impassable</passability> 
+	<rotatable>false</rotatable>
+	<uiIconScale>1.1</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>1000</MaxHitPoints>  
+      <WorkToBuild>12000</WorkToBuild> 
+      <Mass>100</Mass> 
+      <Flammability>0</Flammability> 
+      <Beauty>400</Beauty> 
+	  <BeautyOutdoors>400</BeautyOutdoors> 
+    </statBases>
+    <pathCost>25</pathCost>
+	<fillPercent>1</fillPercent>
+	<size>(3,3)</size>
+	<costList>  
+      <Steel>600</Steel>
+    </costList>
+	<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps> 
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Decoration/UFLI_ATfountain_light</texPath> 
+			<drawSize>(5.5,5.5)</drawSize> 
+			<drawOffset>(0,0,0.20)</drawOffset>
+		</graphicDataExtra>
+	  </li>
+	  <li Class="CompProperties_Glower"> 
+        <glowRadius>3</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designatorDropdown>UFLI_Big_huge_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_AGravefountain</defName> 
+    <label>UF Grave Engine fountain</label> 
+    <description>The fountain crafted from a completely damaged Anti-Gravity Core embodies the enduring core spirit of environmentalism that continues to shine brightly in the Age of Radiance.</description> 
+	<uiIconPath>Things/Building/Decoration/UFLI_AGravefountain</uiIconPath>
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_AGravefountain</texPath> 
+      <graphicClass>Graphic_Single</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(5.5,5.5)</drawSize> 
+	  <drawOffset>(0,0,0.20)</drawOffset>
+    </graphicData>
+	<altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <passability>Impassable</passability> 
+	<rotatable>false</rotatable>
+	<uiIconScale>1.1</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>1000</MaxHitPoints>  
+      <WorkToBuild>12000</WorkToBuild> 
+      <Mass>100</Mass> 
+      <Flammability>0</Flammability> 
+      <Beauty>400</Beauty> 
+	  <BeautyOutdoors>400</BeautyOutdoors> 
+    </statBases>
+    <pathCost>25</pathCost>
+	<fillPercent>1</fillPercent>
+	<size>(3,3)</size>
+	<costList>  
+      <Steel>600</Steel>
+    </costList>
+	<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps> 
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Decoration/UFLI_AGravefountain_light</texPath> 
+			<drawSize>(5.5,5.5)</drawSize> 
+			<drawOffset>(0,0,0.20)</drawOffset>
+		</graphicDataExtra>
+	  </li>
+	  <li Class="CompProperties_Glower"> 
+        <glowRadius>3</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designatorDropdown>UFLI_Big_huge_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase" MayRequire="Ariandel.MiliraImperium">
+    <defName>UFLI_MEKiiro</defName> 
+    <label>勇者之战雕塑</label> 
+    <description>这栩栩如生的雕塑展示了传奇勇者呜莉与年少的见习勇者西莉娅娜在星痕号武斗场上的一场私下对练。两位绮罗勇者使出百般五艺，使得记录这张对决的米莉拉在片尾给出了高度评价。\n\n在这场决斗中，两位绮罗勇者不断发出“啊，我要搞死你哈，坏蛋坏蛋。” “Do you like 玩游戏？” “我也是个广东人，所以我们可能是老乡。” “哦卖宵的，酸萝卜别吃。” “啊？！乖乖站好，奥义很爽。” “哦夜色！有点骚。” “Oh Thank you sir.”之类的战吼。 \n\n最终两位绮罗勇者战至力竭，在互相行礼后对练结束，这样的故事还会继续传承下去。这场对决发生于5220年茶象。</description> 
+	<uiIconPath>Things/Building/Decoration/UFLI_MEKiiro</uiIconPath>
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_MEKiiro</texPath> 
+      <graphicClass>Graphic_Single</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(5.5,5.5)</drawSize> 
+	  <drawOffset>(0,0,0.85)</drawOffset>
+    </graphicData>
+	<altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <passability>Impassable</passability> 
+	<rotatable>false</rotatable>
+	<uiIconScale>1.1</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>1000</MaxHitPoints>  
+      <WorkToBuild>12000</WorkToBuild> 
+      <Mass>100</Mass> 
+      <Flammability>0</Flammability> 
+      <Beauty>400</Beauty> 
+	  <BeautyOutdoors>400</BeautyOutdoors> 
+    </statBases>
+    <pathCost>25</pathCost>
+	<fillPercent>1</fillPercent>
+	<size>(3,3)</size>
+	<costList>  
+      <Steel>600</Steel>
+    </costList>
+	<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps> 
+	  <li Class="CompProperties_Glower"> 
+        <glowRadius>3</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designatorDropdown>UFLI_Big_huge_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase" MayRequire="TOT.CeleTech.MKIII">
+    <defName>UFLI_CeleTech</defName> 
+    <label>天居铸造雕像</label> 
+    <description>这是边缘世界一个小小的村庄，村庄为了展现他们的信仰，在村庄的中心立了一个猪猪雕像，传闻是为了纪念N多年前一位联合成员留下的纪念礼物，直到有一天，异形来袭，村民没有时间呼叫支援，它们肆无忌惮的屠杀村庄的村民们，一个小孩子被异形逼往绝路，他捂着破裂的肋骨，浑身上下重度失血，背靠着村庄中心的猪猪雕像，异形一步步向他走去，孩子看着血肉横飞的街道，往日的温馨繁荣早已不在，他心中再一次向着“伟大的联合之主海豹”“天工铸造之主罐头”祈祷，他咬着牙，想站起来与异形拼命，但他的身体已经不支持他这么做了，这时，男孩看见旁边有一阵红光闪过，这是猪猪雕像破碎掉下来的饕鬄模型，尽管男孩也不知道这是什么，他也清楚的知道这个玩意儿只是石头做的，但他的直觉告诉他，“举起”“射击”…………</description> 
+	<uiIconPath>Things/Building/Decoration/UFLI_CeleTech</uiIconPath>
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_CeleTech</texPath> 
+      <graphicClass>Graphic_Single</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(5.5,5.5)</drawSize> 
+	  <drawOffset>(0,0,0.85)</drawOffset>
+    </graphicData>
+	<altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <passability>Impassable</passability> 
+	<rotatable>false</rotatable>
+	<uiIconScale>1.1</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>1000</MaxHitPoints>  
+      <WorkToBuild>12000</WorkToBuild> 
+      <Mass>100</Mass> 
+      <Flammability>0</Flammability> 
+      <Beauty>400</Beauty> 
+	  <BeautyOutdoors>400</BeautyOutdoors> 
+    </statBases>
+    <pathCost>25</pathCost>
+	<fillPercent>1</fillPercent>
+	<size>(3,3)</size>
+	<costList>  
+      <Steel>600</Steel>
+    </costList>
+	<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps> 
+	  <li Class="CompProperties_Glower"> 
+        <glowRadius>3</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designatorDropdown>UFLI_Big_huge_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_AVoidFountain</defName> 
+    <label>UF Void fountain</label> 
+    <description>Horax is crying</description> 
+	<uiIconPath>Things/Building/Decoration/UFLI_AVoidFountain</uiIconPath>
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_AVoidFountain</texPath> 
+      <graphicClass>Graphic_Single</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(6.5,6.5)</drawSize> 
+	  <drawOffset>(0,0,0.10)</drawOffset>
+    </graphicData>
+	<altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <passability>Impassable</passability> 
+	<rotatable>false</rotatable>
+	<uiIconScale>1.1</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>1000</MaxHitPoints>  
+      <WorkToBuild>12000</WorkToBuild> 
+      <Mass>100</Mass> 
+      <Flammability>0</Flammability> 
+      <Beauty>800</Beauty> 
+	  <BeautyOutdoors>800</BeautyOutdoors> 
+    </statBases>
+    <pathCost>25</pathCost>
+	<fillPercent>1</fillPercent>
+	<size>(5,5)</size>
+	<costList>  
+      <Steel>700</Steel>
+    </costList>
+	<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps> 
+	  <li Class="CompProperties_Glower"> 
+        <glowRadius>3</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designatorDropdown>UFLI_Big_huge_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_AMechFountain</defName> 
+    <label>UF CerebrexCore fountain</label> 
+    <description>Poor CerebrexCore.</description> 
+	<uiIconPath>Things/Building/Decoration/UFLI_AMechFountain</uiIconPath>
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_AMechFountain</texPath> 
+      <graphicClass>Graphic_Single</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(6.5,6.5)</drawSize> 
+	  <drawOffset>(0,0,0.10)</drawOffset>
+    </graphicData>
+	<altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <passability>Impassable</passability> 
+	<rotatable>false</rotatable>
+	<uiIconScale>1.1</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>1000</MaxHitPoints>  
+      <WorkToBuild>12000</WorkToBuild> 
+      <Mass>100</Mass> 
+      <Flammability>0</Flammability> 
+      <Beauty>800</Beauty> 
+	  <BeautyOutdoors>800</BeautyOutdoors> 
+    </statBases>
+    <pathCost>25</pathCost>
+	<fillPercent>1</fillPercent>
+	<size>(5,5)</size>
+	<costList>  
+      <Steel>700</Steel>
+    </costList>
+	<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps> 
+	  <li Class="CompProperties_Glower"> 
+        <glowRadius>3</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designatorDropdown>UFLI_Big_huge_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_ArchonexushFountain</defName> 
+    <label>UF Archonexush fountain</label> 
+    <description>The trees in the pool won't scream.</description> 
+	<uiIconPath>Things/Building/Decoration/UFLI_ArchonexushFountain</uiIconPath>
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_ArchonexushFountain</texPath> 
+      <graphicClass>Graphic_Single</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(6.5,6.5)</drawSize> 
+	  <drawOffset>(0,0,0.10)</drawOffset>
+    </graphicData>
+	<altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <passability>Impassable</passability> 
+	<rotatable>false</rotatable>
+	<uiIconScale>1.1</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>1000</MaxHitPoints>  
+      <WorkToBuild>12000</WorkToBuild> 
+      <Mass>100</Mass> 
+      <Flammability>0</Flammability> 
+      <Beauty>800</Beauty> 
+	  <BeautyOutdoors>800</BeautyOutdoors> 
+    </statBases>
+    <pathCost>25</pathCost>
+	<fillPercent>1</fillPercent>
+	<size>(5,5)</size>
+	<costList>  
+      <Steel>700</Steel>
+    </costList>
+	<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps> 
+	  <li Class="CompProperties_Glower"> 
+        <glowRadius>3</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designatorDropdown>UFLI_Big_huge_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  <ThingDef ParentName="ArtableFurnitureBase" MayRequire="Ariandel.MiliraImperium">
+    <defName>UFLI_AMEFountain</defName> 
+    <label>Milira SunLight tower fountain</label> 
+    <description>A Milira SunLight tower damaged due to misuse is beyond repair and can only be repurposed as a fountain.</description> 
+	<uiIconPath>Things/Building/Decoration/UFLI_AMEFountain</uiIconPath>
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_AMEFountain</texPath> 
+      <graphicClass>Graphic_Single</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(8.5,8.5)</drawSize> 
+	  <drawOffset>(0,0,1.30)</drawOffset>
+    </graphicData>
+	<altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <passability>Impassable</passability> 
+	<rotatable>false</rotatable>
+	<uiIconScale>1.1</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>1500</MaxHitPoints>  
+      <WorkToBuild>12000</WorkToBuild> 
+      <Mass>100</Mass> 
+      <Flammability>0</Flammability> 
+      <Beauty>1200</Beauty> 
+	  <BeautyOutdoors>1200</BeautyOutdoors> 
+    </statBases>
+    <pathCost>25</pathCost>
+	<fillPercent>1</fillPercent>
+	<size>(5,5)</size>
+	<costList>  
+      <Steel>700</Steel>
+    </costList>
+	<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps> 
+	  <li Class="CompProperties_Glower"> 
+        <glowRadius>5</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designatorDropdown>UFLI_Big_huge_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  <ThingDef ParentName="ArtableFurnitureBase" MayRequire="sleepycot.wingsofdemocracy">
+    <defName>UFLI_AMDFountain</defName> 
+    <label>Milira Broken Wing Fountain</label> 
+    <description>The wings of democracy? I've broken them.</description> 
+	<uiIconPath>Things/Building/Decoration/UFLI_AMDFountain</uiIconPath>
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_AMDFountain</texPath> 
+      <graphicClass>Graphic_Single</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(8.5,8.5)</drawSize> 
+	  <drawOffset>(0,0,1.30)</drawOffset>
+    </graphicData>
+	<altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <passability>Impassable</passability> 
+	<rotatable>false</rotatable>
+	<uiIconScale>1.1</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>1500</MaxHitPoints>  
+      <WorkToBuild>12000</WorkToBuild> 
+      <Mass>100</Mass> 
+      <Flammability>0</Flammability> 
+      <Beauty>1200</Beauty> 
+	  <BeautyOutdoors>1200</BeautyOutdoors> 
+    </statBases>
+    <pathCost>25</pathCost>
+	<fillPercent>1</fillPercent>
+	<size>(5,5)</size>
+	<costList>  
+      <Steel>700</Steel>
+    </costList>
+	<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps> 
+	  <li Class="CompProperties_Glower"> 
+        <glowRadius>5</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designatorDropdown>UFLI_Big_huge_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase" MayRequire="SunsetModerTeam.SunsetTechnology3">
+    <defName>UFLI_ASunsetFountain</defName> 
+    <label>Sunset Fountain</label> 
+    <description>Sunset corn.</description> 
+	<uiIconPath>Things/Building/Decoration/UFLI_ASunsetFountain</uiIconPath>
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_ASunsetFountain</texPath> 
+      <graphicClass>Graphic_Single</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(6.5,6.5)</drawSize> 
+	  <drawOffset>(0,0,0.10)</drawOffset>
+    </graphicData>
+	<altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <passability>Impassable</passability> 
+	<rotatable>false</rotatable>
+	<uiIconScale>1.1</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>1500</MaxHitPoints>  
+      <WorkToBuild>12000</WorkToBuild> 
+      <Mass>100</Mass> 
+      <Flammability>0</Flammability> 
+      <Beauty>1200</Beauty> 
+	  <BeautyOutdoors>1200</BeautyOutdoors> 
+    </statBases>
+    <pathCost>25</pathCost>
+	<fillPercent>1</fillPercent>
+	<size>(5,5)</size>
+	<costList>  
+      <Steel>700</Steel>
+    </costList>
+	<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps> 
+	  <li Class="CompProperties_Glower"> 
+        <glowRadius>5</glowRadius> 
+        <glowColor>(220,225,255,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+    </comps>
+	<designatorDropdown>UFLI_Big_huge_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_Radar</defName> 
+    <label>UF Radar</label> 
+    <description>A radar station</description> 
+	<uiIconPath>Things/Building/Decoration/UFLI_Radar_east</uiIconPath>
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_Radar</texPath> 
+      <graphicClass>Graphic_Multi</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(8.5,8.5)</drawSize> 
+	  <drawOffset>(0,0,1.75)</drawOffset>
+    </graphicData>
+	<altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <passability>Impassable</passability> 
+	<rotatable>true</rotatable>
+	<uiIconScale>1.1</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>2000</MaxHitPoints>  
+      <WorkToBuild>12000</WorkToBuild> 
+      <Mass>100</Mass> 
+      <Flammability>0</Flammability> 
+      <Beauty>1600</Beauty> 
+	  <BeautyOutdoors>1600</BeautyOutdoors> 
+    </statBases>
+    <pathCost>25</pathCost>
+	<fillPercent>1</fillPercent>
+	<size>(5,5)</size>
+	<costList>  
+      <Steel>1000</Steel>
+	  <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+	<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps>
+      <li Class="SRA.CompProperties_RemoteMapMonitor" MayRequire="KindSeal.LOL">
+        <requiredResearch>KT_Remote_Monitoring_tech</requiredResearch>
+        <selectIconPath>KT_UI/UI_Mapview</selectIconPath>
+        <openIconPath>KT_UI/UI_Mapview</openIconPath>
+        <disconnectIconPath>KT_UI/UI_Mapview_off</disconnectIconPath>
+      </li>
+	</comps>
+	<designatorDropdown>UFLI_Big_huge_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_zongzi</defName> 
+    <label>UF Mysterious high-tech zongzi</label> 
+    <description>The zongzi-shaped building, whose purpose is unknown, looks very high-tech and emits a faint green light.</description> 
+	<uiIconPath>Things/Building/Decoration/UFLI_zongzi</uiIconPath>
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_zongzi</texPath> 
+      <graphicClass>Graphic_Multi</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(9,9)</drawSize> 
+	  <drawOffset>(0,0,1.75)</drawOffset>
+    </graphicData>
+	<altitudeLayer>BuildingBelowTop</altitudeLayer>
+    <passability>Impassable</passability> 
+	<rotatable>false</rotatable>
+	<uiIconScale>1.1</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>1500</MaxHitPoints>  
+      <WorkToBuild>12000</WorkToBuild> 
+      <Mass>100</Mass> 
+      <Flammability>0</Flammability> 
+      <Beauty>1600</Beauty> 
+	  <BeautyOutdoors>1600</BeautyOutdoors> 
+    </statBases>
+    <pathCost>25</pathCost>
+	<fillPercent>1</fillPercent>
+	<size>(5,5)</size>
+	<costList>  
+      <Steel>1000</Steel>
+    </costList>
+	<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps>
+      <li Class="CompProperties_Glower"> 
+        <glowRadius>5</glowRadius> 
+        <glowColor>(0,200,10,0)</glowColor> 
+        <colorPickerEnabled>true</colorPickerEnabled> 
+        <darklightToggle>true</darklightToggle> 
+      </li>
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Decoration/UFLI_zongzi_light</texPath>
+			<drawSize>(7.5,7.5)</drawSize>
+      		<drawOffset>(0,0,1.75)</drawOffset>
+		</graphicDataExtra>
+	  </li>
+	</comps>
+	<designatorDropdown>UFLI_Big_huge_DecorationMenu</designatorDropdown>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_CarpetA</defName> 
+    <label>UF Small Carpet</label> 
+    <description>Small carpet.</description> 
+    <surfaceType>Item</surfaceType> 
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_CarpetA</texPath> 
+      <graphicClass>Graphic_Multi</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(2,2)</drawSize> 
+    </graphicData>
+	<altitudeLayer>Shadows</altitudeLayer> 
+    <passability>Standable</passability> 
+	<uiIconScale>0.8</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>300</MaxHitPoints>  
+      <WorkToBuild>500</WorkToBuild> 
+      <Mass>2</Mass> 
+      <Flammability>0.1</Flammability> 
+      <Beauty>20</Beauty> 
+    </statBases>
+    <pathCost>0</pathCost>
+	<fillPercent>0</fillPercent>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<size>(2,2)</size>
+	<stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+	<building>
+	  <isEdifice>false</isEdifice> 
+	  <paintable>true</paintable>
+    </building>
+	<clearBuildingArea>false</clearBuildingArea>
+	<constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_CarpetB</defName> 
+    <label>UF Large Carpet</label> 
+    <description>Large carpet with complex texture.</description> 
+    <surfaceType>Item</surfaceType> 
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_CarpetB</texPath> 
+      <graphicClass>Graphic_Multi</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(3,3)</drawSize> 
+    </graphicData>
+	<altitudeLayer>Shadows</altitudeLayer> 
+    <passability>Standable</passability> 
+	<uiIconScale>0.8</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>400</MaxHitPoints>  
+      <WorkToBuild>700</WorkToBuild> 
+      <Mass>4</Mass> 
+      <Flammability>0.1</Flammability> 
+      <Beauty>45</Beauty> 
+    </statBases>
+    <pathCost>0</pathCost>
+	<fillPercent>0</fillPercent>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<size>(3,3)</size>
+	<stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>35</costStuffCount>
+	<building>
+	  <isEdifice>false</isEdifice> 
+	  <paintable>true</paintable>
+    </building>
+	<clearBuildingArea>false</clearBuildingArea>
+	<constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+  </ThingDef>
+  
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>UFLI_CarpetC</defName> 
+    <label>UF Massive Carpet</label> 
+    <description>Massive carpet with complex texture.</description> 
+    <surfaceType>Item</surfaceType> 
+    <graphicData> 
+      <texPath>Things/Building/Decoration/UFLI_CarpetC</texPath> 
+      <graphicClass>Graphic_Multi</graphicClass> 
+      <shaderType>CutoutComplex</shaderType> 
+      <drawSize>(5.2,5.2)</drawSize> 
+	  <drawOffsetNorth>(0,0,0.1)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.1)</drawOffsetSouth>
+      <drawOffsetWest>(0,0,0.1)</drawOffsetWest>
+      <drawOffsetEast>(0,0,0.1)</drawOffsetEast>
+    </graphicData>
+	<altitudeLayer>Shadows</altitudeLayer> 
+    <passability>Standable</passability> 
+	<uiIconScale>0.8</uiIconScale>  
+    <statBases>  
+      <MaxHitPoints>600</MaxHitPoints>  
+      <WorkToBuild>1000</WorkToBuild> 
+      <Mass>8</Mass> 
+      <Flammability>0.1</Flammability> 
+      <Beauty>120</Beauty> 
+    </statBases>
+    <pathCost>0</pathCost>
+	<fillPercent>0</fillPercent>
+    <defaultPlacingRot>North</defaultPlacingRot>
+	<size>(5,5)</size>
+	<stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>90</costStuffCount>
+	<building>
+	  <isEdifice>false</isEdifice> 
+	  <paintable>true</paintable>
+    </building>
+	<clearBuildingArea>false</clearBuildingArea>
+	<constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+	<uiOrder>1506</uiOrder>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UF_MachineSpiritInvocation.label>binary invocation</UF_MachineSpiritInvocation.label>
+  <UF_MachineSpiritInvocation.logRulesInitiator.rulesStrings><li>r_logentry->[INITIATOR_nameDef] intoned a binary invocation to [RECIPIENT_nameDef].</li></UF_MachineSpiritInvocation.logRulesInitiator.rulesStrings>
+</LanguageData>

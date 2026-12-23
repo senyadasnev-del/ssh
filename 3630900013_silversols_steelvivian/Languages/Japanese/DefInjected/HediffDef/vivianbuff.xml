@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <Hediff_Viviantune.label>ビビアン・チューン</Hediff_Viviantune.label>
-  <Hediff_Viviantune.description>ビビアンによってチューニングされた機体です。電力効率を犠牲にして、各種ボーナスを得ます。</Hediff_Viviantune.description>
-<Hediff_Gracetune.label>ワン・フォー・ワン</Hediff_Gracetune.label>
-  <Hediff_Gracetune.description>グレースによってチューニングされた機体です。条件を満たした機体に各種ボーナスを獲得します。</Hediff_Gracetune.description>
-<Hediff_Gracedritune.label>ワン・バイ・ワン</Hediff_Gracedritune.label>
-  <Hediff_Gracedritune.description>グレイスによってチューニングされています。「シルバーテック製大型支援機」に限り、特別チューニングが施されています。</Hediff_Gracedritune.description>
-</LanguageData>

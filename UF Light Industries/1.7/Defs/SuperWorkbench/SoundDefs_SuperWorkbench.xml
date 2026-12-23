@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <SoundDef>
+    <defName>UFRecipes_SuperWorkbench_Ambient</defName>
+    <context>MapOnly</context>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustain>True</sustain>
+    <sustainFadeoutTime>0.35</sustainFadeoutTime>
+    <subSounds>
+      <li>
+        <muteWhenPaused>True</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>WorkBench_Ambient</clipPath>
+          </li>
+        </grains>
+        <volumeRange>64~64</volumeRange>
+        <pitchRange>0.98~1.02</pitchRange>
+        <distRange>0~35</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>UFRecipes_SuperWorkbench_Arm</defName>
+    <context>MapOnly</context>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustain>True</sustain>
+    <sustainFadeoutTime>0.35</sustainFadeoutTime>
+    <subSounds>
+      <li>
+        <muteWhenPaused>True</muteWhenPaused>
+        <randomStartPoint>True</randomStartPoint>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>WorkBench_Arm</clipPath>
+          </li>
+        </grains>
+        <volumeRange>80~90</volumeRange>
+        <pitchRange>0.98~1.02</pitchRange>
+        <distRange>0~24</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+</Defs>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFRecipes_WorkbenchBooster</defName>
+    <label>workbench booster</label>
+    <description>When powered and placed near a Super Workbench, increases its fixed skill level by 1 and its product quality offset by 1. Requires power to stay active.</description>
+    <thingClass>Building</thingClass>
+    <size>(1,1)</size>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <fillPercent>0.5</fillPercent>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <altitudeLayer>Building</altitudeLayer>
+    <castEdgeShadows>true</castEdgeShadows>
+    <graphicData>
+      <texPath>Things/Building/Production/AUTo/UFLI_3dprinter_buff</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(4.8,4.8)</drawSize>
+      <drawOffset>(0,0,0.75)</drawOffset>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/Production/AUTo/UFLI_3dprinter_buff</uiIconPath>
+    <uiIconScale>2.2</uiIconScale>
+    <rotatable>false</rotatable>
+    <statBases>
+      <WorkToBuild>800</WorkToBuild>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+      <Mass>10</Mass>
+    </statBases>
+
+    <designationCategory>UFLI_designation_group</designationCategory>
+
+    <researchPrerequisites>
+      <li>AdvancedFabrication</li>
+    </researchPrerequisites>
+    <constructionSkillPrerequisite>14</constructionSkillPrerequisite>
+    <costList>
+      <Steel>100</Steel>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
+    <overrideMinifiedRot>South</overrideMinifiedRot>
+    <minifiedDrawOffset>(0, 0, 0.8)</minifiedDrawOffset>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+  
+    <comps>
+      <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+        <graphicDataExtra>
+          <shaderType>TransparentPostLight</shaderType>
+          <texPath>Things/Building/Production/AUTo/UFLI_3dprinter_buff_light</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <drawSize>(4.8,4.8)</drawSize>
+          <drawOffset>(0,0,0.75)</drawOffset>
+        </graphicDataExtra>
+      </li>
+
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <WorkTableWorkSpeedFactor>0.15</WorkTableWorkSpeedFactor>
+          <UFRecipes_SkillLevel>2</UFRecipes_SkillLevel>
+          <UFRecipes_QualityOffset>1</UFRecipes_QualityOffset>
+        </statOffsets>
+        <maxSimultaneous>3</maxSimultaneous>
+      </li>
+
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1000</basePowerConsumption>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

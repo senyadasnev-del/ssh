@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThingDef ParentName="BasedHygieneMom" MayRequire="Dubwise.DubsBadHygiene">
+		<defName>UF_ToiletStallDoor</defName>
+		<label>UF stall door</label>
+		<holdsRoof>false</holdsRoof>
+		<fillPercent>0.15</fillPercent>
+		<description>Thin door which only blocks line of sight to people using bathroom fixtures. Does not create new rooms or prevent heat loss.</description>
+		<thingClass>DubsBadHygiene.Building_StallDoor</thingClass>
+		<graphicData>
+      		<texPath>Things/Building/Hygiene/Door/UFLI_ToiletStallDoor_MOVER</texPath>
+      		<graphicClass>Graphic_Single</graphicClass>
+	  		<shaderType>CutoutComplex</shaderType> 
+      		<damageData>
+        		<enabled>false</enabled>
+      		</damageData>
+    	</graphicData>
+		<uiIconPath>Things/Building/Hygiene/Door/UFLI_ToiletStallDoor</uiIconPath>
+		<costStuffCount>5</costStuffCount>
+		<designationHotKey>Misc1</designationHotKey>
+		
+		<damageMultipliers>
+      		<li>
+        		<damageDef>Flame</damageDef>
+        		<multiplier>0</multiplier>
+      		</li>
+      		<li>
+        		<damageDef>Bomb</damageDef>
+        		<multiplier>0.15</multiplier>
+      		</li>
+      		<li>
+        		<damageDef>Thump</damageDef>
+        		<multiplier>0.15</multiplier>
+      		</li>
+    	</damageMultipliers>
+		<uiOrder>1710</uiOrder>
+        <designationCategory>UFLI_designation_group_II</designationCategory>
+		<category>Building</category>
+		<altitudeLayer>DoorMoveable</altitudeLayer>
+		<useHitPoints>true</useHitPoints>
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Woody</li>
+			<li>Stony</li>
+		</stuffCategories>
+		<statBases>
+			<WorkToBuild>250</WorkToBuild>
+			<MaxHitPoints>250</MaxHitPoints>
+			<Flammability>0</Flammability>
+		</statBases>
+		<passability>Standable</passability>
+		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+		<tickerType>Normal</tickerType>
+		<rotatable>false</rotatable>
+		<staticSunShadowHeight>1.0</staticSunShadowHeight>
+		<blockLight>false</blockLight>
+		<drawerType>RealtimeOnly</drawerType>
+		<building>
+			<soundDoorOpenManual>StallDoor</soundDoorOpenManual>
+			<blueprintGraphicData>
+				<texPath>DBH/Things/Building/Door_Blueprint</texPath>
+			</blueprintGraphicData>
+			<blueprintClass>Blueprint_Door</blueprintClass>
+			<isEdifice>true</isEdifice>
+			<isInert>true</isInert>
+			<canPlaceOverWall>true</canPlaceOverWall>
+		</building>
+		<comps>
+			<li Class="CompProperties_Forbiddable"/>
+		</comps>
+		<placeWorkers>
+			<li>PlaceWorker_DoorLearnOpeningSpeed</li>
+		</placeWorkers>
+		
+		<modExtensions>
+			<li Class="UFLIFB.SmartBedProperties">
+				<preventsDisturbedSleep>true</preventsDisturbedSleep>
+				<preventsTemperatureThoughts>true</preventsTemperatureThoughts>
+			</li>
+		</modExtensions>
+	</ThingDef>
+	
+	<ThingDef ParentName="BasedHygieneMom" MayRequire="Dubwise.DubsBadHygiene.Lite">
+		<defName>UF_ToiletStallDoor_lite</defName>
+		<label>UF stall door</label>
+		<holdsRoof>false</holdsRoof>
+		<fillPercent>0.15</fillPercent>
+		<description>Thin door which only blocks line of sight to people using bathroom fixtures. Does not create new rooms or prevent heat loss.</description>
+		<thingClass>DubsBadHygiene.Building_StallDoor</thingClass>
+		<graphicData>
+      		<texPath>Things/Building/Hygiene/Door/UFLI_ToiletStallDoor_MOVER</texPath>
+      		<graphicClass>Graphic_Single</graphicClass>
+	  		<shaderType>CutoutComplex</shaderType> 
+      		<damageData>
+        		<enabled>false</enabled>
+      		</damageData>
+    	</graphicData>
+		<uiIconPath>Things/Building/Hygiene/Door/UFLI_ToiletStallDoor</uiIconPath>
+		<costStuffCount>5</costStuffCount>
+		<designationHotKey>Misc1</designationHotKey>
+        <designationCategory>UFLI_designation_group_II</designationCategory>		
+		<damageMultipliers>
+      		<li>
+        		<damageDef>Flame</damageDef>
+        		<multiplier>0</multiplier>
+      		</li>
+      		<li>
+        		<damageDef>Bomb</damageDef>
+        		<multiplier>0.15</multiplier>
+      		</li>
+      		<li>
+        		<damageDef>Thump</damageDef>
+        		<multiplier>0.15</multiplier>
+      		</li>
+    	</damageMultipliers>
+		<uiOrder>1710</uiOrder>
+
+		<category>Building</category>
+		<altitudeLayer>DoorMoveable</altitudeLayer>
+		<useHitPoints>true</useHitPoints>
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Woody</li>
+			<li>Stony</li>
+		</stuffCategories>
+		<statBases>
+			<WorkToBuild>250</WorkToBuild>
+			<MaxHitPoints>250</MaxHitPoints>
+			<Flammability>0</Flammability>
+		</statBases>
+		<passability>Standable</passability>
+		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+		<tickerType>Normal</tickerType>
+		<rotatable>false</rotatable>
+		<staticSunShadowHeight>1.0</staticSunShadowHeight>
+		<blockLight>false</blockLight>
+		<drawerType>RealtimeOnly</drawerType>
+		<building>
+			<soundDoorOpenManual>StallDoor</soundDoorOpenManual>
+			<blueprintGraphicData>
+				<texPath>DBH/Things/Building/Door_Blueprint</texPath>
+			</blueprintGraphicData>
+			<blueprintClass>Blueprint_Door</blueprintClass>
+			<isEdifice>true</isEdifice>
+			<isInert>true</isInert>
+			<canPlaceOverWall>true</canPlaceOverWall>
+		</building>
+		<comps>
+			<li Class="CompProperties_Forbiddable"/>
+		</comps>
+		<placeWorkers>
+			<li>PlaceWorker_DoorLearnOpeningSpeed</li>
+		</placeWorkers>
+		
+		<modExtensions>
+			<li Class="UFLIFB.SmartBedProperties">
+				<preventsDisturbedSleep>true</preventsDisturbedSleep>
+				<preventsTemperatureThoughts>true</preventsTemperatureThoughts>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>

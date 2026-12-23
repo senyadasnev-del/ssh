@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UF_MachineSpiritOutcome.description>仪式质量决定其能否修复故障，或为所有已加载地图上的打印机带来灵感。</UF_MachineSpiritOutcome.description>
+  <UF_MachineSpiritOutcome.comps.0.label>参与人数</UF_MachineSpiritOutcome.comps.0.label>
+  <UF_MachineSpiritOutcome.comps.1.label>主祭制造技能</UF_MachineSpiritOutcome.comps.1.label>
+  <UF_MachineSpiritOutcome.outcomeChances.0.label>沉默回响</UF_MachineSpiritOutcome.outcomeChances.0.label>
+  <UF_MachineSpiritOutcome.outcomeChances.0.description>{0}结束了，机魂没有回应。</UF_MachineSpiritOutcome.outcomeChances.0.description>
+  <UF_MachineSpiritOutcome.outcomeChances.1.label>安抚机魂</UF_MachineSpiritOutcome.outcomeChances.1.label>
+  <UF_MachineSpiritOutcome.outcomeChances.1.description>{0}平息了不悦的机魂。</UF_MachineSpiritOutcome.outcomeChances.1.description>
+  <UF_MachineSpiritOutcome.outcomeChances.2.label>启示降临</UF_MachineSpiritOutcome.outcomeChances.2.label>
+  <UF_MachineSpiritOutcome.outcomeChances.2.description>{0}为打印机带来了灵感。</UF_MachineSpiritOutcome.outcomeChances.2.description>
+  <UF_MachineSpiritOutcome.outcomeChances.3.label>圣油祝祷</UF_MachineSpiritOutcome.outcomeChances.3.label>
+  <UF_MachineSpiritOutcome.outcomeChances.3.description>{0}修复并启迪了打印机。</UF_MachineSpiritOutcome.outcomeChances.3.description>
+  <UF_MachineSpiritOutcome.outcomeChances.4.label>超维恩赐</UF_MachineSpiritOutcome.outcomeChances.4.label>
+  <UF_MachineSpiritOutcome.outcomeChances.4.description>{0}祝福了所有尚无机魂状态的打印机。</UF_MachineSpiritOutcome.outcomeChances.4.description>
+</LanguageData>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFLIFB_SettingsCategory>UF Light Industries</UFLIFB_SettingsCategory>
+  <UFLIFB_DisableStuffColorMask>Disable stuff color mask for buildings</UFLIFB_DisableStuffColorMask>
+  <UFLIFB_DisableStuffColorMaskDesc>When enabled, buildings with StuffColorDisableExtension will not change color based on material.</UFLIFB_DisableStuffColorMaskDesc>
+  
+  <Holographic.LabelNext>"Switch Image"</Holographic.LabelNext>
+	<Holographic.DescNext>"Manually switch to the next holographic image."</Holographic.DescNext>
+	<Holographic.LabelAutoplay>"Auto Cycle"</Holographic.LabelAutoplay>
+	<Holographic.DescAutoplay>"Enable or disable automatic cycling playback."</Holographic.DescAutoplay>
+	<Holographic.DisableReasonNoPower>"Insufficient power for holographic projection!"</Holographic.DisableReasonNoPower>
+	<Holographic.DisableReasonChanging>"Switching holographic projection."</Holographic.DisableReasonChanging>
+	
+	  <UFLIFB_IdeoReformatterStart>Start reformatting</UFLIFB_IdeoReformatterStart>
+  <UFLIFB_IdeoReformatterStartDesc>Prepare {0} to reformat a person. No materials are consumed after construction.\n\nDuration: {1}</UFLIFB_IdeoReformatterStartDesc>
+  <UFLIFB_IdeoReformatterInsertDesc>Choose a colonist, slave, or prisoner to place into {0}.</UFLIFB_IdeoReformatterInsertDesc>
+  <UFLIFB_IdeoReformatterCancel>Cancel reformatting</UFLIFB_IdeoReformatterCancel>
+  <UFLIFB_IdeoReformatterCancelDesc>Cancel the current reformatting operation and eject any occupant.</UFLIFB_IdeoReformatterCancelDesc>
+  <UFLIFB_IdeoReformatterNotStarted>The reformatter has not been started.</UFLIFB_IdeoReformatterNotStarted>
+  <UFLIFB_IdeoReformatterWaitingForPawn>Waiting for occupant.</UFLIFB_IdeoReformatterWaitingForPawn>
+  <UFLIFB_IdeoReformatterNoPrimaryIdeo>The colony has no primary ideoligion.</UFLIFB_IdeoReformatterNoPrimaryIdeo>
+  <UFLIFB_IdeoReformatterPawnHasNoIdeo>{PAWN_nameDef} has no ideoligion to reformat.</UFLIFB_IdeoReformatterPawnHasNoIdeo>
+  <UFLIFB_IdeoReformatterNoPawns>No reformattable pawns available.</UFLIFB_IdeoReformatterNoPawns>
+  <UFLIFB_IdeoReformatterChooseStatusTitle>Reformatting complete</UFLIFB_IdeoReformatterChooseStatusTitle>
+  <UFLIFB_IdeoReformatterChooseStatusText>{PAWN_nameDef} now follows the colony's primary ideoligion and is no longer unwaveringly loyal.\n\nChoose their final status.</UFLIFB_IdeoReformatterChooseStatusText>
+  <UFLIFB_IdeoReformatterStatusColonist>Colonist</UFLIFB_IdeoReformatterStatusColonist>
+  <UFLIFB_IdeoReformatterStatusSlave>Slave</UFLIFB_IdeoReformatterStatusSlave>
+  <UFLIFB_IdeoReformatterStatusUnchanged>Unchanged</UFLIFB_IdeoReformatterStatusUnchanged>
+  <UFLIFB_IdeoReformatterOutcomeColonistMessage>{PAWN_nameDef} has joined as a colonist.</UFLIFB_IdeoReformatterOutcomeColonistMessage>
+  <UFLIFB_IdeoReformatterOutcomeSlaveMessage>{PAWN_nameDef} has been enslaved.</UFLIFB_IdeoReformatterOutcomeSlaveMessage>
+  <UFLIFB_IdeoReformatterOutcomeUnchangedMessage>{PAWN_nameDef}'s status was left unchanged.</UFLIFB_IdeoReformatterOutcomeUnchangedMessage>
+</LanguageData>

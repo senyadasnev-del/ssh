@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <UFLI_AllowNonWashableApparel.label>允许不可清洗衣物</UFLI_AllowNonWashableApparel.label>
+  <UFLI_AllowNonWashableApparel.description>允许不可清洗的衣物。</UFLI_AllowNonWashableApparel.description>
+  
+  <UFLI_AllowNonWashableWeapons.label>允许不可清洗武器</UFLI_AllowNonWashableWeapons.label>
+  <UFLI_AllowNonWashableWeapons.description>允许不可清洗的武器。</UFLI_AllowNonWashableWeapons.description>
+  
+</LanguageData>

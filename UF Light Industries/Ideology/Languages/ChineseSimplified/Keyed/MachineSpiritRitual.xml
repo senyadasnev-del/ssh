@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UFRecipes.RitualResult>已修复故障：{0}。获得灵感的打印机：{1}。</UFRecipes.RitualResult>
+  <UFRecipes.RitualAltarRoomTooSmall>{ALTAR}所在房间至少需要 5×5（25 格）的空间才能举行仪式。</UFRecipes.RitualAltarRoomTooSmall>
+</LanguageData>

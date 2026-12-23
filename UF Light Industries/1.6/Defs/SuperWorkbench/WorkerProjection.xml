@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>UFRecipes_WorkerProjection</defName>
+    <label>worker projection implant</label>
+    <description>A bionic implant that projects its holder's work performance to UF super workbenches.</description>
+    <descriptionHyperlinks>
+      <ThingDef>UFRecipes_WorkerProjectionImplant</ThingDef>
+    </descriptionHyperlinks>
+    <hediffClass>UFRecipes.Hediff_WorkerProjection</hediffClass>
+    <isBad>false</isBad>
+    <keepOnBodyPartRestoration>true</keepOnBodyPartRestoration>
+	<spawnThingOnRemoved>UFRecipes_WorkerProjectionImplant</spawnThingOnRemoved>
+    <comps>
+      <li Class="UFRecipes.HediffCompProperties_WorkerProjectionRemoval" />
+    </comps>
+  </HediffDef>
+
+  <ThingDef ParentName="BodyPartBionicBase">
+    <defName>UFRecipes_WorkerProjectionImplant</defName>
+    <label>worker projection implant</label>
+    <description>A one-use bionic implant that projects its holder's work performance to UF super workbenches.</description>
+    <descriptionHyperlinks>
+      <ThingDef>UFLlA0Tome</ThingDef>
+    </descriptionHyperlinks>
+    <thingClass>ThingWithComps</thingClass>
+    <stackLimit>1</stackLimit>
+    <techLevel>Ultra</techLevel>
+    <graphicData>
+      <texPath>Things/Implant/WorkerProjection</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.80</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <MarketValue>1800</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <costList>
+      <Plasteel>40</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>AdvancedFabrication</researchPrerequisite>
+    </recipeMaker>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Use {0_label}</useLabel>
+        <useDuration>120</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="UFRecipes.CompProperties_UseEffectInstallWorkerProjection">
+        <hediffDef>UFRecipes_WorkerProjection</hediffDef>
+        <bodyPart>Brain</bodyPart>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+  
+  <RecipeDef ParentName="SurgeryRemoveImplantBase">
+    <defName>Remove_UFRecipes_WorkerProjectionImplant</defName>
+    <label>remove worker projection implant</label>
+    <description>Remove worker projection implant</description>
+    <descriptionHyperlinks>
+      <ThingDef>UFRecipes_WorkerProjectionImplant</ThingDef>
+      <HediffDef>UFRecipes_WorkerProjection</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Removing worker projection implant.</jobString>
+    <removesHediff>UFRecipes_WorkerProjection</removesHediff>
+  </RecipeDef>
+</Defs>

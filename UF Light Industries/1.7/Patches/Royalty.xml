@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="PatchOperationFindMod">
+        <mods>
+            <li>Royalty</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationConditional">
+                    <xpath>
+                        Defs/RoyalTitleDef/bedroomRequirements//li[@Class="RoomRequirement_Thing"][thingDef="EndTable"]
+                    </xpath>
+                    <match Class="PatchOperationReplace">
+                        <xpath>
+                            Defs/RoyalTitleDef/bedroomRequirements//li[@Class="RoomRequirement_Thing"][thingDef="EndTable"]
+                        </xpath>
+                        <value>
+                            <li Class="RoomRequirement_ThingAnyOf">
+                                <things>
+                                    <li>EndTable</li>
+                                </things>
+                            </li>
+                        </value>
+                    </match>
+                </li>
+                <li Class="PatchOperationConditional">
+                    <xpath>
+                        Defs/RoyalTitleDef/bedroomRequirements//li[@Class="RoomRequirement_Thing"][thingDef="Dresser"]
+                    </xpath>
+                    <match Class="PatchOperationReplace">
+                        <xpath>
+                            Defs/RoyalTitleDef/bedroomRequirements//li[@Class="RoomRequirement_Thing"][thingDef="Dresser"]
+                        </xpath>
+                        <value>
+                            <li Class="RoomRequirement_ThingAnyOf">
+                                <things>
+                                    <li>Dresser</li>
+                                </things>
+                            </li>
+                        </value>
+                    </match>
+                </li>
+                <li Class="PatchOperationConditional">
+                    <xpath>
+                        Defs/RoyalTitleDef/bedroomRequirements//li[@Class="RoomRequirement_ThingCount"][thingDef="Drape"]
+                    </xpath>
+                    <match Class="PatchOperationReplace">
+                        <xpath>
+                            Defs/RoyalTitleDef/bedroomRequirements//li[@Class="RoomRequirement_ThingCount"][thingDef="Drape"]
+                        </xpath>
+                        <value>
+                            <li Class="RoomRequirement_ThingAnyOfCount">
+                                <things>
+                                    <li>Drape</li>
+                                </things>
+                                <count>1</count>
+                            </li>
+                        </value>
+                    </match>
+                </li>
+				
+				<li Class="PatchOperationConditional">
+                    <xpath>Defs/RoyalTitleDef[defName="Knight"]/throneRoomRequirements//li[@Class="RoomRequirement_ThingCount"][thingDef="Column"]</xpath>
+                    <match Class="PatchOperationReplace">
+                        <xpath>Defs/RoyalTitleDef[defName="Knight"]/throneRoomRequirements//li[@Class="RoomRequirement_ThingCount"][thingDef="Column"]</xpath>
+                        <value>
+                            <li Class="RoomRequirement_ThingAnyOfCount">
+                                <things>
+                                    <li>Column</li>
+                                </things>
+                                <count>2</count>
+                            </li>
+                        </value>
+                    </match>
+                </li>
+                <li Class="PatchOperationConditional">
+                    <xpath>Defs/RoyalTitleDef[defName="Praetor" or defName="Baron"]/throneRoomRequirements//li[@Class="RoomRequirement_ThingCount"][thingDef="Column"]</xpath>
+                    <match Class="PatchOperationReplace">
+                        <xpath>Defs/RoyalTitleDef[defName="Praetor" or defName="Baron"]/throneRoomRequirements//li[@Class="RoomRequirement_ThingCount"][thingDef="Column"]</xpath>
+                        <value>
+                            <li Class="RoomRequirement_ThingAnyOfCount">
+                                <things>
+                                    <li>Column</li>
+                                </things>
+                                <count>4</count>
+                            </li>
+                        </value>
+                    </match>
+                </li>
+                <li Class="PatchOperationConditional">
+                    <xpath>Defs/RoyalTitleDef[defName="Count" or @Name="BaseEmpireTitleNPC"]/throneRoomRequirements//li[@Class="RoomRequirement_ThingCount"][thingDef="Column"]</xpath>
+                    <match Class="PatchOperationReplace">
+                        <xpath>Defs/RoyalTitleDef[defName="Count" or @Name="BaseEmpireTitleNPC"]/throneRoomRequirements//li[@Class="RoomRequirement_ThingCount"][thingDef="Column"]</xpath>
+                        <value>
+                            <li Class="RoomRequirement_ThingAnyOfCount">
+                                <things>
+                                    <li>Column</li>
+                                </things>
+                                <count>6</count>
+                            </li>
+                        </value>
+                    </match>
+                </li>
+                <li Class="PatchOperationInsert" MayRequire="Ludeon.RimWorld.Royalty">
+                    <xpath>Defs/RoyalTitleDef/throneRoomRequirements//li[@Class='RoomRequirement_ThingAnyOfCount']/things/li[text()="Column"]</xpath>
+                    <value>
+                        <li>UFLI_Column</li>
+						<li>UFLI_Column_sun</li>
+						<li>UFLI_Column_Invisible</li>
+                    </value>
+                </li>
+
+                <li Class="PatchOperationInsert" MayRequire="Ludeon.RimWorld.Royalty">
+                    <xpath>
+                        Defs/RoyalTitleDef/bedroomRequirements//li[@Class='RoomRequirement_ThingAnyOf']/things/li[text()="RoyalBed"]
+                    </xpath>
+                    <value>
+                        <li>UFLI_DoubleBed</li>
+						<li>UFLI_TripleBed</li>
+						<li>UFLI_4PBed</li>
+                    </value>
+                </li>
+                <li Class="PatchOperationInsert" MayRequire="Ludeon.RimWorld.Royalty">
+                    <xpath>
+                        Defs/RoyalTitleDef/bedroomRequirements//li[@Class='RoomRequirement_ThingAnyOf']/things/li[text()="EndTable"]
+                    </xpath>
+                    <value>
+                        <li>UFLI_Endtable</li>
+                    </value>
+                </li>
+                <li Class="PatchOperationInsert" MayRequire="Ludeon.RimWorld.Royalty">
+                    <xpath>
+                        Defs/RoyalTitleDef/bedroomRequirements//li[@Class='RoomRequirement_ThingAnyOf']/things/li[text()="Dresser"]
+                    </xpath>
+                    <order>Append</order>
+                    <value>
+                        <li>UFLI_CabinetA</li>
+                        <li>UFLI_CabinetB</li>
+						<li>UFLI_CabinetC</li>
+                        <li>UFLI_CabinetD</li>
+						<li>UFLI_CabinetE</li>
+                    </value>
+                </li>
+                <li Class="PatchOperationInsert" MayRequire="Ludeon.RimWorld.Royalty">
+                    <xpath>
+                        Defs/RoyalTitleDef/bedroomRequirements//li[@Class='RoomRequirement_ThingAnyOfCount']/things/li[text()="Drape"]
+                    </xpath>
+                    <order>Append</order>
+                    <value>
+                        <li>UFLI_CabinetF</li>
+                        <li>UFLI_Doorcurtain</li>
+                    </value>
+                </li>
+            </operations>
+        </match>
+    </Operation>
+</Patch>

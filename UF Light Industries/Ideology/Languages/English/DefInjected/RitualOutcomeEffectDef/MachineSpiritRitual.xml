@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UF_MachineSpiritOutcome.description>Depending on quality, the ceremony may repair breakdowns or inspire printers across all loaded maps.</UF_MachineSpiritOutcome.description>
+  <UF_MachineSpiritOutcome.comps.0.label>participants</UF_MachineSpiritOutcome.comps.0.label>
+  <UF_MachineSpiritOutcome.comps.1.label>officiant crafting skill</UF_MachineSpiritOutcome.comps.1.label>
+  <UF_MachineSpiritOutcome.outcomeChances.0.label>Silent echo</UF_MachineSpiritOutcome.outcomeChances.0.label>
+  <UF_MachineSpiritOutcome.outcomeChances.0.description>The {0} ended without a response.</UF_MachineSpiritOutcome.outcomeChances.0.description>
+  <UF_MachineSpiritOutcome.outcomeChances.1.label>Spirits appeased</UF_MachineSpiritOutcome.outcomeChances.1.label>
+  <UF_MachineSpiritOutcome.outcomeChances.1.description>The {0} calmed troubled machine spirits.</UF_MachineSpiritOutcome.outcomeChances.1.description>
+  <UF_MachineSpiritOutcome.outcomeChances.2.label>Revelation</UF_MachineSpiritOutcome.outcomeChances.2.label>
+  <UF_MachineSpiritOutcome.outcomeChances.2.description>The {0} brought inspiration to the printers.</UF_MachineSpiritOutcome.outcomeChances.2.description>
+  <UF_MachineSpiritOutcome.outcomeChances.3.label>Sacred unction</UF_MachineSpiritOutcome.outcomeChances.3.label>
+  <UF_MachineSpiritOutcome.outcomeChances.3.description>The {0} restored and inspired the printers.</UF_MachineSpiritOutcome.outcomeChances.3.description>
+  <UF_MachineSpiritOutcome.outcomeChances.4.label>Transcendent grace</UF_MachineSpiritOutcome.outcomeChances.4.label>
+  <UF_MachineSpiritOutcome.outcomeChances.4.description>The {0} blessed every unoccupied printer spirit.</UF_MachineSpiritOutcome.outcomeChances.4.description>
+</LanguageData>

@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <UFLI_FLOORMenu.label>联合地板</UFLI_FLOORMenu.label>
+	<UFLI_FLOOR.label>联合工业地板</UFLI_FLOOR.label>
+	<UFLI_FLOOR.description>干净整洁的高科技地面，常见于舰船和工业设施。</UFLI_FLOOR.description>
+	
+	<UFLI_FLOORB.label>联合飞船涂装甲板（深色）</UFLI_FLOORB.label>
+	<UFLI_FLOORB.description>联合舰船常用的标准配色之一。</UFLI_FLOORB.description>
+	
+	<UFLI_FLOORC.label>联合飞船涂装甲板（浅色）</UFLI_FLOORC.label>
+	<UFLI_FLOORC.description>联合舰船常用的标准配色之一。</UFLI_FLOORC.description>
+	
+	<UFLI_FLOORD.label>联合蜂窝地板</UFLI_FLOORD.label>
+	<UFLI_FLOORD.description>某些实验室会用到的神秘黑色蜂窝地板。</UFLI_FLOORD.description>
+	
+	<UFLI_FLOORE.label>联合大方块地板</UFLI_FLOORE.label>
+	<UFLI_FLOORE.description>某些设施会用到的神秘黑色方块地板。</UFLI_FLOORE.description>
+	
+	<UFLI_FLOORT.label>联合网格地板（浅色）</UFLI_FLOORT.label>
+	<UFLI_FLOORT.description>浅色的网格地板，透气透水，常见于需要排水透风的地方。</UFLI_FLOORT.description>
+	
+	<UFLI_FLOORU.label>联合网格地板（深色）</UFLI_FLOORU.label>
+	<UFLI_FLOORU.description>深浅色的网格地板，透气透水，常见于需要排水透风的地方。</UFLI_FLOORU.description>
+	
+	<UFLI_FLOORS.label>联合货舱地板</UFLI_FLOORS.label>
+	<UFLI_FLOORS.description>一种货舱地板。</UFLI_FLOORS.description>
+ 
+    <UFLI_FLOORF.label>联合警戒线</UFLI_FLOORF.label>
+	<UFLI_FLOORF.description>前方为警戒区域！</UFLI_FLOORF.description>
+	
+	<UFLI_FLOORG.label>联合人造草坪</UFLI_FLOORG.label>
+	<UFLI_FLOORG.description>高科技人造草坪，肥沃度极高。</UFLI_FLOORG.description>
+	
+	<UFLI_FLOORGII.label>联合人造草坪（禁种植）</UFLI_FLOORGII.label>
+	<UFLI_FLOORGII.description>高科技人造草坪，无法种植，植物不会在上面生长。</UFLI_FLOORGII.description>
+	
+	<UFLI_FLOORH.label>联合木地板</UFLI_FLOORH.label>
+	<UFLI_FLOORH.description>高级木地板，传闻原材料是一种生长在太空中的奇特树种，耐燃且很难被弄脏。</UFLI_FLOORH.description>
+	
+	<UFLI_FLOORL.label>联合木地板（深色）</UFLI_FLOORL.label>
+	<UFLI_FLOORL.description>标准木地板不慎被黑色油墨侵染，索性打上黑钻木标签并以更高的价格售出。</UFLI_FLOORL.description>
+	
+	<UFLI_FLOORI.label>联合金边地砖</UFLI_FLOORI.label>
+	<UFLI_FLOORI.description>金边都是镀金，别想着扣下来卖钱。</UFLI_FLOORI.description>
+	
+	<UFLI_FLOORJ.label>联合方砖（浅色）</UFLI_FLOORJ.label>
+	<UFLI_FLOORJ.description>浅色的方砖地板。</UFLI_FLOORJ.description>
+	
+	<UFLI_FLOORP.label>联合方砖（深色）</UFLI_FLOORP.label>
+	<UFLI_FLOORP.description>深色的方砖地板。</UFLI_FLOORP.description>
+	
+	<UFLI_FLOORK.label>联合广场地砖</UFLI_FLOORK.label>
+	<UFLI_FLOORK.description>常见于广场和现代画风小型花园中的室外地砖。</UFLI_FLOORK.description>
+	
+	<UFLI_FLOORM.label>联合马赛克地砖</UFLI_FLOORM.label>
+	<UFLI_FLOORM.description>铺设厕所和厨房的绝佳选择，而且为了打造懒人之家，使用了特殊技术使这款地砖不会被弄脏。</UFLI_FLOORM.description>
+	
+	<UFLI_FLOORN.label>联合碎石纹地砖</UFLI_FLOORN.label>
+	<UFLI_FLOORN.description>不规则的人造石板路面，适合铺设在公园小径。</UFLI_FLOORN.description>
+	
+	<UFLI_FLOORO.label>联合户外木地板</UFLI_FLOORO.label>
+	<UFLI_FLOORO.description>经过特殊处理的户外木地板，可以抵御户外多变的环境，非常适合铺设在钓鱼佬的平台上。</UFLI_FLOORO.description>
+	
+	<UFLI_FLOORQ.label>联合鱼鳞纹地砖</UFLI_FLOORQ.label>
+	<UFLI_FLOORQ.description>以小块砖块排列组成鱼鳞形的路面，适合复古的公园使用。</UFLI_FLOORQ.description>
+ 
+    <UFLI_FLOORR.label>联合六边形地砖</UFLI_FLOORR.label>
+	<UFLI_FLOORR.description>常见于花园中的六边形室外地砖。</UFLI_FLOORR.description>
+	
+	<UFLI_Sand.label>联合人造沙地</UFLI_Sand.label>
+	<UFLI_Sand.description>人造沙地，对比自然沙子那是相当干净整洁。</UFLI_Sand.description>
+    <UFLI_WaterShallow.label>联合人造浅水</UFLI_WaterShallow.label>
+	<UFLI_WaterShallow.description>人造水池，不需要耗费资源但需要更多建造时间。（这款人造水可以和人造地砖形成垂直过渡）</UFLI_WaterShallow.description>
+    <UFLI_HotSpring.label>联合人造温泉</UFLI_HotSpring.label>
+	<UFLI_HotSpring.description>我殖民地人杰地灵风水宝地，随便一挖就有温泉怎么了，这款地形不需要耗费资源但需要更多建造时间。（这款人造水可以和人造地砖形成垂直过渡）</UFLI_HotSpring.description>
+	
+	<UFLI_HeavyBridge.label>联合重型桥梁</UFLI_HeavyBridge.label>
+	<UFLI_HeavyBridge.description>可在水面沼泽等地形铺设的重型桥梁，可满足重型地形的需求，而且免疫爆炸，绝对不会损坏。</UFLI_HeavyBridge.description>
+ 
+    <UFLI_FLOORV.label>联合公路地面</UFLI_FLOORV.label>
+	<UFLI_FLOORV.description>想致富，先修路。</UFLI_FLOORV.description>
+	
+	<UFLI_FLOORW.label>联合木地板（复杂纹路）</UFLI_FLOORW.label>
+	<UFLI_FLOORW.description>复杂纹路的木地板，展现你不一样的个性。</UFLI_FLOORW.description>
+	
+	<UFLI_FLOORX.label>联合木地板（复杂纹路II）</UFLI_FLOORX.label>
+	<UFLI_FLOORX.description>复杂纹路的木地板，展现你不一样的个性。</UFLI_FLOORX.description>
+	
+	<UFLI_FLOORY.label>联合木地板（复杂纹路III）</UFLI_FLOORY.label>
+	<UFLI_FLOORY.description>复杂纹路的木地板，展现你不一样的个性。</UFLI_FLOORY.description>
+</LanguageData>

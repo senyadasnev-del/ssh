@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ThingDef ParentName="AdaptiveStorageBase"  MayRequire="adaptive.storage.framework">
+        <defName>UFLI_Container_1X2_AS</defName>
+        <label>UF Storage Rack (1X2)</label>
+        <graphicData>
+           <texPath>Things/Building/Storage/UFLI_Container_AS/UFLI_Container_1X2_AS_Base</texPath>
+           <graphicClass>Graphic_Multi</graphicClass>
+           <drawSize>(3.2,3.2)</drawSize>
+	       <drawOffsetNorth>(0,0,0.2)</drawOffsetNorth>
+           <drawOffsetSouth>(0,0,0.2)</drawOffsetSouth>
+           <drawOffsetWest>(0,0,0.04)</drawOffsetWest>
+           <drawOffsetEast>(0,0,0.04)</drawOffsetEast>
+        </graphicData>
+        <description>Storage boxes are firmly secured to the rack, very practical. As for the 2X3 size, rumor has it the designer went on strike.\n&lt;color=#FFAA00&gt;&lt;i&gt;Single tile storage exceeding 25 may impact performance&lt;/i&gt;&lt;/color&gt;\n\nStorage Capacity: 50</description>
+        <fillPercent>0.7</fillPercent>
+        <uiIconPath>Things/Building/Storage/UFLI_Container_AS/UFLI_Container_1X2_AS_2_south</uiIconPath>
+        <uiIconScale>1</uiIconScale>
+        <size>(2,1)</size>
+        <defaultPlacingRot>South</defaultPlacingRot>
+        <rotatable>true</rotatable>
+        <altitudeLayer>Building</altitudeLayer>
+        <statBases>
+            <Beauty>10</Beauty>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToBuild>400</WorkToBuild>
+            <Flammability>0</Flammability>
+            <Mass>5</Mass>
+        </statBases>
+		<costList>
+      		<Steel>25</Steel>
+    	</costList>
+        <leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+        <building>
+            <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+            <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+            <maxItemsInCell>25</maxItemsInCell>
+        </building>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsFurniture</li>
+        </thingCategories>
+		
+		<designationCategory>UFLI_designation_group_II</designationCategory>
+    	<uiOrder>1602</uiOrder>
+    </ThingDef>
+	
+	<ThingDef ParentName="AdaptiveStorageBase"  MayRequire="adaptive.storage.framework">
+        <defName>UFLI_Container_2X2_AS</defName>
+        <label>UF Storage Rack (2X2)</label>
+        <graphicData>
+           <texPath>Things/Building/Storage/UFLI_Container_AS/UFLI_Container_2X2_AS_Base</texPath>
+           <graphicClass>Graphic_Single</graphicClass>
+           <drawSize>(3.2,3.2)</drawSize>
+	       <drawOffset>(0,0,0.03)</drawOffset>
+        </graphicData>
+        <description>Storage boxes are firmly secured to the rack, very practical. As for the 2X3 size, rumor has it the designer went on strike.\n&lt;color=#FFAA00&gt;&lt;i&gt;Single tile storage exceeding 25 may impact performance&lt;/i&gt;&lt;/color&gt;\n\nStorage Capacity: 100</description>
+        <fillPercent>0.7</fillPercent>
+        <uiIconPath>Things/Building/Storage/UFLI_Container_AS/UFLI_Container_2X2_AS_4</uiIconPath>
+        <uiIconScale>1</uiIconScale>
+        <size>(2,2)</size>
+        <defaultPlacingRot>North</defaultPlacingRot>
+        <rotatable>false</rotatable>
+        <altitudeLayer>Building</altitudeLayer>
+        <statBases>
+            <Beauty>10</Beauty>
+            <MaxHitPoints>500</MaxHitPoints>
+            <WorkToBuild>700</WorkToBuild>
+            <Flammability>0</Flammability>
+            <Mass>10</Mass>
+        </statBases>
+		<costList>
+      		<Steel>45</Steel>
+    	</costList>
+        <leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+        <building>
+            <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+            <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+            <maxItemsInCell>25</maxItemsInCell>
+        </building>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsFurniture</li>
+        </thingCategories>
+		
+		<designationCategory>UFLI_designation_group_II</designationCategory>
+    	<uiOrder>1602</uiOrder>
+    </ThingDef>
+	
+	<ThingDef ParentName="AdaptiveStorageBase"  MayRequire="adaptive.storage.framework">
+        <defName>UFLI_Container_4X8_AS</defName>
+        <label>UF Storage Container (4X8)</label>
+        <graphicData>
+           <texPath>Things/Building/Storage/UFLI_Container_AS/UFLI_Container_4X8_AS_Base</texPath>
+		   <graphicClass>Graphic_Multi</graphicClass>
+           <drawSize>(11,5.5)</drawSize>
+	       <drawOffsetNorth>(0,0,0.5)</drawOffsetNorth>
+           <drawOffsetSouth>(0,0,0.5)</drawOffsetSouth>
+           <drawOffsetWest>(0,0,0.4)</drawOffsetWest>
+           <drawOffsetEast>(0,0,0.4)</drawOffsetEast>
+        </graphicData>
+        <description>Storage boxes are firmly secured to the rack, very practical. As for the 2X3 size, rumor has it the designer went on strike.\n&lt;color=#FFAA00&gt;&lt;i&gt;Single tile storage exceeding 25 may impact performance&lt;/i&gt;&lt;/color&gt;\n\nStorage Capacity: 50</description>
+        <fillPercent>0.8</fillPercent>
+        <uiIconPath>Things/Building/Storage/UFLI_Container_AS/UFLI_Container_4X8_AS_8_south</uiIconPath>
+        <uiIconScale>1.2</uiIconScale>
+        <size>(8,4)</size>
+        <defaultPlacingRot>North</defaultPlacingRot>
+        <rotatable>True</rotatable>
+        <altitudeLayer>Building</altitudeLayer>
+        <statBases>
+            <Beauty>10</Beauty>
+            <MaxHitPoints>5000</MaxHitPoints>
+            <WorkToBuild>1000</WorkToBuild>
+            <Flammability>0</Flammability>
+            <Mass>50</Mass>
+        </statBases>
+		<costList>
+      		<Steel>300</Steel>
+    	</costList>
+        <leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+        <building>
+            <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+            <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+            <maxItemsInCell>25</maxItemsInCell>
+        </building>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsFurniture</li>
+        </thingCategories>
+		
+		<designationCategory>UFLI_designation_group_II</designationCategory>
+    	<uiOrder>1602</uiOrder>
+    </ThingDef>
+</Defs>

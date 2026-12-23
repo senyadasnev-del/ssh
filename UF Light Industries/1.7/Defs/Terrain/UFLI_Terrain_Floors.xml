@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <TerrainDef ParentName="FloorBase" Name="UFLI_lFloorBase" Abstract="True">
+    <renderPrecedence>240</renderPrecedence>
+    <color>(1, 1, 1)</color>
+    <constructEffect>ConstructMetal</constructEffect>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+	<isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>300</WorkToBuild>
+      <Beauty>3</Beauty>
+	  <FilthMultiplier>0.10</FilthMultiplier>
+      <Cleanliness>0.9</Cleanliness>
+      <CleaningTimeFactor>0.1</CleaningTimeFactor>
+	  <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <Steel>5</Steel>
+    </costList>
+    <uiOrder>1500</uiOrder>
+	<affordances Inherit="False">
+      <li>Light</li>
+      <li>Medium</li>
+      <li>Heavy</li>
+	  <li>Walkable</li>
+    </affordances>
+	<tags>
+      <li>FineFloor</li>
+    </tags>
+	<terrainAffordanceNeeded Inherit="False">Light</terrainAffordanceNeeded>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="FloorBase" Name="UFLI_2FloorBase" Abstract="True">
+    <renderPrecedence>240</renderPrecedence>
+    <color>(1, 1, 1)</color>
+    <constructEffect>ConstructMetal</constructEffect>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+	<isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>300</WorkToBuild>
+      <Beauty>5</Beauty>
+	  <FilthMultiplier>0.20</FilthMultiplier>
+      <Cleanliness>0.7</Cleanliness>
+      <CleaningTimeFactor>0.2</CleaningTimeFactor>
+	  <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <WoodLog>8</WoodLog>
+    </costList>
+    <uiOrder>1500</uiOrder>
+	<affordances Inherit="False">
+      <li>Light</li>
+      <li>Medium</li>
+      <li>Heavy</li>
+      <li>GrowSoil</li>
+      <li>Diggable</li>
+	  <li>Walkable</li>
+    </affordances>
+	<fertility>1.5</fertility>
+    <takeFootprints>True</takeFootprints>
+    <tags>
+      <li>Soil</li>
+	  <li>FineFloor</li>
+    </tags>
+	<terrainAffordanceNeeded Inherit="False">Light</terrainAffordanceNeeded>
+  </TerrainDef>
+  
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_FLOORMenu</defName>
+     <label>UFLI_FLOORMenu</label>
+  </DesignatorDropdownGroupDef>
+  
+  <DesignatorDropdownGroupDef>
+     <defName>UFLI_FLOOROUTDOORMenu</defName>
+     <label>UFLI_FLOOROUTDOORMenu</label>
+  </DesignatorDropdownGroupDef>
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOOR</defName>
+    <label>UF Industrial Floor</label>
+    <description>Clean, orderly high-tech flooring commonly seen on ships and industrial facilities.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOOR</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOOR_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORD</defName>
+    <label>UF Honeycomb Floor</label>
+    <description>Mysterious black honeycomb flooring used in certain laboratories.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORD</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORD_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORE</defName>
+    <label>UF Cube Floor</label>
+    <description>Mysterious black cube flooring used in certain facilities.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORE</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORE_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORS</defName>
+    <label>UF Cube Floor II</label>
+    <description>Mysterious black cube flooring used in certain facilities.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORS</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORS_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORT</defName>
+    <label>UF Mesh Flooring (Light)</label>
+    <description>Light-colored mesh flooring that is breathable and permeable to water, commonly used in areas requiring drainage and ventilation.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORT</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORT_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORU</defName>
+    <label>UF Mesh Flooring (Dark)</label>
+    <description>Light-colored mesh flooring that is breathable and permeable to water, commonly used in areas requiring drainage and ventilation.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORU</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORU_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORI</defName>
+    <label>UF Gold-Bordered Floor Tiles</label>
+    <description>The gold borders are merely gold-plated—don't think about scraping them off to sell for money.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORI</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORI_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORJ</defName>
+    <label>UF Checkered Tiles (Light)</label>
+    <description>Simple Light tiles.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORJ</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORJ_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORP</defName>
+    <label>UF Checkered Tiles (Dark)</label>
+    <description>Simple Dark tiles.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORP</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORP_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORM</defName>
+    <label>UF Mosaic Tiles</label>
+    <description>Simple Mosaic tiles.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORM</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORM_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+	<filthAcceptanceMask>
+      <li>None</li>
+    </filthAcceptanceMask>
+	<statBases>
+      <Cleanliness>1.2</Cleanliness>
+    </statBases>
+  </TerrainDef>
+  
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORH</defName>
+    <label>UF Wood Flooring</label>
+    <description>Premium wood flooring. Rumored to be made from a peculiar tree species that grows in space, it is flame-resistant and difficult to stain.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORH</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORH_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+	<costList Inherit="False">
+      <WoodLog>8</WoodLog>
+    </costList>
+	<statBases Inherit="False">
+      <WorkToBuild>300</WorkToBuild>
+      <Beauty>5</Beauty>
+	  <FilthMultiplier>0.10</FilthMultiplier>
+      <Cleanliness>0.8</Cleanliness>
+      <CleaningTimeFactor>0.1</CleaningTimeFactor>
+	  <Flammability>0</Flammability>
+    </statBases>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORL</defName>
+    <label>UF Wood Flooring (Dark)</label>
+    <description>Standard wood flooring accidentally stained with black ink. It was simply relabeled as "Black Diamond Wood" and sold at a higher price.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORL</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORL_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+	<costList Inherit="False">
+      <WoodLog>8</WoodLog>
+    </costList>
+	<statBases Inherit="False">
+      <WorkToBuild>300</WorkToBuild>
+      <Beauty>5</Beauty>
+	  <FilthMultiplier>0.10</FilthMultiplier>
+      <Cleanliness>0.8</Cleanliness>
+      <CleaningTimeFactor>0.1</CleaningTimeFactor>
+	  <Flammability>0</Flammability>
+    </statBases>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORW</defName>
+    <label>UF Wood Flooring (Complex patterns)</label>
+    <description>Premium wood flooring. Rumored to be made from a peculiar tree species that grows in space, it is flame-resistant and difficult to stain.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORW</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORW_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+	<costList Inherit="False">
+      <WoodLog>8</WoodLog>
+    </costList>
+	<statBases Inherit="False">
+      <WorkToBuild>300</WorkToBuild>
+      <Beauty>5</Beauty>
+	  <FilthMultiplier>0.10</FilthMultiplier>
+      <Cleanliness>0.8</Cleanliness>
+      <CleaningTimeFactor>0.1</CleaningTimeFactor>
+	  <Flammability>0</Flammability>
+    </statBases>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORX</defName>
+    <label>UF Wood Flooring (Complex patterns II)</label>
+    <description>Premium wood flooring. Rumored to be made from a peculiar tree species that grows in space, it is flame-resistant and difficult to stain.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORX</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORX_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+	<costList Inherit="False">
+      <WoodLog>8</WoodLog>
+    </costList>
+	<statBases Inherit="False">
+      <WorkToBuild>300</WorkToBuild>
+      <Beauty>5</Beauty>
+	  <FilthMultiplier>0.10</FilthMultiplier>
+      <Cleanliness>0.8</Cleanliness>
+      <CleaningTimeFactor>0.1</CleaningTimeFactor>
+	  <Flammability>0</Flammability>
+    </statBases>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORY</defName>
+    <label>UF Wood Flooring (Complex patterns III)</label>
+    <description>Premium wood flooring. Rumored to be made from a peculiar tree species that grows in space, it is flame-resistant and difficult to stain.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORY</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORY_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+	<costList Inherit="False">
+      <WoodLog>8</WoodLog>
+    </costList>
+	<statBases Inherit="False">
+      <WorkToBuild>300</WorkToBuild>
+      <Beauty>5</Beauty>
+	  <FilthMultiplier>0.10</FilthMultiplier>
+      <Cleanliness>0.8</Cleanliness>
+      <CleaningTimeFactor>0.1</CleaningTimeFactor>
+	  <Flammability>0</Flammability>
+    </statBases>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_2FloorBase">
+    <defName>UFLI_FLOORG</defName>
+    <label>UF Lawn ground</label>
+    <description>Lawn ground.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORG</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORG_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORGII</defName>
+    <label>UF Lawn ground (Cannot be planted)</label>
+    <description>Lawn ground, cannot be planted.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORG</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORG_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+    <costList Inherit="False">
+      <WoodLog >5</WoodLog>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORO</defName>
+    <label>UF Outdoor Wood Flooring</label>
+    <description>Outdoor wood flooring, the angler's favorite.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORO</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORO_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+	<costList Inherit="False">
+      <WoodLog>8</WoodLog>
+    </costList>
+	<statBases Inherit="False">
+      <WorkToBuild>300</WorkToBuild>
+      <Beauty>5</Beauty>
+	  <FilthMultiplier>0.10</FilthMultiplier>
+      <Cleanliness>0.8</Cleanliness>
+      <CleaningTimeFactor>0.1</CleaningTimeFactor>
+	  <Flammability>0</Flammability>
+    </statBases>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORF</defName>
+    <label>UF Cordon line</label>
+    <description>Ahead lies a restricted zone.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORF</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORF_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORN</defName>
+    <label>UF Reconstituted Stone Tiles</label>
+    <description>Reconstituted Stone Crazy Paving.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORN</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORN_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORQ</defName>
+    <label>UF Fish Scale Pattern Floor Tile</label>
+    <description>A pavement composed of small tiles arranged in a fish scale pattern, suitable for retro parks.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORQ</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORQ_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORK</defName>
+    <label>UF Outdoor Pavers</label>
+    <description>Outdoor paving tiles commonly found in outdoor plazas or elegant small gardens.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORK</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORK_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORR</defName>
+    <label>UF Outdoor Hexagon Pavers</label>
+    <description>Outdoor hexagon paving tiles commonly found in outdoor plazas or elegant small gardens.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORR</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORR_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORC</defName>
+    <label>UF Starship Armor Plate (Light)</label>
+    <description>One of the standard color schemes commonly used on UF starships.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORC</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORC_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORB</defName>
+    <label>UF Starship Armor Plate (Dark)</label>
+    <description>One of the standard color schemes commonly used on UF starships.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORB</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORB_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_FLOORV</defName>
+    <label>UF Road paving</label>
+    <description>Road paving.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_FLOORV</texturePath>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_FLOORV_Icon</uiIconPath>
+    <designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="UFLI_lFloorBase">
+    <defName>UFLI_Sand</defName>
+    <label>UF Sand</label>
+    <description>Sand~</description>
+    <texturePath>Terrain/Surfaces/Sand</texturePath>
+	<renderPrecedence>200</renderPrecedence>
+    <pollutedTexturePath>Terrain/Surfaces/SandPolluted</pollutedTexturePath>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionSand</pollutionOverlayTexturePath>
+    <designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+    <isPaintable>true</isPaintable>
+	
+	<statBases>
+      <WorkToBuild>350</WorkToBuild>
+      <Beauty>5</Beauty>
+	  <FilthMultiplier>0.10</FilthMultiplier>
+      <Cleanliness>0.5</Cleanliness>
+      <CleaningTimeFactor>0.2</CleaningTimeFactor>
+	  <Flammability>0</Flammability>
+    </statBases>
+	
+	<costList>
+      <Steel>2</Steel>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="WaterShallowBase">
+    <defName>UFLI_WaterShallow</defName>
+    <label>UF shallow water</label>
+    <description>Artificial shallow water.</description>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <texturePath>Terrain/Surfaces/WaterShallowRamp</texturePath>
+    <pollutedTexturePath>Terrain/Surfaces/WaterShallowRampPolluted</pollutedTexturePath>
+    <waterDepthShader>Map/WaterDepth</waterDepthShader>
+    <renderPrecedence>200</renderPrecedence>
+    <statBases>
+      <Beauty>5</Beauty>
+      <Cleanliness>0</Cleanliness>
+      <WorkToBuild>1500</WorkToBuild>
+    </statBases>
+	<costList Inherit="False">
+    </costList>
+	<designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <constructEffect>ConstructDirt</constructEffect>
+	<terrainAffordanceNeeded Inherit="False"></terrainAffordanceNeeded>
+    <layerable>true</layerable>
+    <takeFootprints>True</takeFootprints>
+    <affordances Inherit="false">
+        <li>ShallowWater</li>
+		<li>WaterproofConduitable</li>
+        <li>Bridgeable</li>
+        <li>Walkable</li>
+    </affordances>
+    <tags MayRequire="Ludeon.RimWorld.Royalty">
+        <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+  <TerrainDef ParentName="WaterShallowBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>UFLI_HotSpring</defName>
+    <label>UF hot spring water</label>
+    <description>Artificial hot spring water.</description>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <texturePath>Terrain/Surfaces/HotSpringRamp</texturePath>
+    <pollutedTexturePath>Terrain/Surfaces/PollutedHotSpringRamp</pollutedTexturePath>
+    <waterDepthShader>Map/WaterDepth</waterDepthShader>
+    <renderPrecedence>200</renderPrecedence>
+	<traversedThought>HotSpring</traversedThought>
+    <meltSnowRadius>4</meltSnowRadius>
+    <heatPerTick>0.01</heatPerTick>
+    <canFreeze>false</canFreeze>
+	<waterBodyType>Other</waterBodyType>
+    <floodTerrain>SpringFlood</floodTerrain>
+    <throwFleckChance>0.25</throwFleckChance>
+	<fleckData>
+      <fleck>AirPuff</fleck>
+      <velocitySpeedRange>0.01~0.5</velocitySpeedRange>
+      <velocityAngleRange>-90~90</velocityAngleRange>
+      <rotationSpeedRange>-50~50</rotationSpeedRange>
+      <solidTicksRange>1~3</solidTicksRange>
+      <scaleRange>1.5~3</scaleRange>
+    </fleckData>
+    <statBases>
+      <Beauty>5</Beauty>
+      <Cleanliness>0</Cleanliness>
+      <WorkToBuild>2000</WorkToBuild>
+    </statBases>
+	<costList Inherit="False">
+    </costList>
+	<designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <constructEffect>ConstructDirt</constructEffect>
+	<terrainAffordanceNeeded Inherit="False"></terrainAffordanceNeeded>
+    <layerable>true</layerable>
+    <takeFootprints>True</takeFootprints>
+    <affordances Inherit="false">
+        <li>ShallowWater</li>
+		<li>WaterproofConduitable</li>
+        <li>Bridgeable</li>
+        <li>Walkable</li>
+    </affordances>
+    <tags MayRequire="Ludeon.RimWorld.Royalty">
+        <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+  
+   <TerrainDef ParentName="BridgeBase" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>UFLI_HeavyBridge</defName>
+    <label>UF heavy bridge</label>
+    <description>Heavy-duty bridges that can be laid on water, swamps, and other terrains meet the needs of heavy terrain, and are immune to explosions and will never be damaged.</description>
+    <texturePath>Things/Terrain/Surfaces/UFLI_GenericFloorTile</texturePath>
+    <bridgePropsPath>Terrain/Misc/HeavyBridgeProps</bridgePropsPath>
+    <color>(0.5, 0.5, 0.5)</color>
+    <uiIconPath>Things/Terrain/Surfaces/UFLI_HeavyBridge_MenuIcon</uiIconPath>
+    <affordances>
+      <li>Light</li>
+      <li>Medium</li>
+      <li>Heavy</li>
+      <li>Walkable</li>
+    </affordances>
+	
+	<designatorDropdown>UFLI_FLOOROUTDOORMenu</designatorDropdown>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <constructEffect>ConstructMetal</constructEffect>
+    <statBases>
+      <WorkToBuild>2500</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+  </TerrainDef>
+
+  
+</Defs>

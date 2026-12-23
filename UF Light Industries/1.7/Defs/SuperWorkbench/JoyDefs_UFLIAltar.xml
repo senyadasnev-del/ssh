@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <JoyKindDef>
+    <defName>UFRecipes_MachineSpirits</defName>
+    <label>machine spirit rituals</label>
+  </JoyKindDef>
+
+  <JoyGiverDef>
+    <defName>UF_UseAltar</defName>
+    <baseChance>4</baseChance>
+    <giverClass>UFRecipes.JoyGiver_UseAltar</giverClass>
+    <jobDef>UF_GoToAltar</jobDef>
+    <joyKind>UFRecipes_MachineSpirits</joyKind>
+    <requiredCapacities>
+      <li>Sight</li>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <thingDefs>
+      <li>UFRecipes_MachineSpiritAltar</li>
+    </thingDefs>
+  </JoyGiverDef>
+</Defs>

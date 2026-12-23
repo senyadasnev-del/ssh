@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+  <UFLIHygiene.UFLIHygieneEffectDef>
+    <defName>UFLI_Effects_Config</defName>
+
+    <fixtureDefNames>
+      <li>UFLI_Toilet_Smart</li>
+	  <li>UFLI_Toilet_Smart_golden</li>
+      <li>UFLI_Shower</li>
+      <li>UFLI_Bathtub</li>
+      <li>UFLI_BathroomSink</li>
+    </fixtureDefNames>
+    <bathtubDefName>UFLI_Bathtub</bathtubDefName>
+    <showerDefName>UFLI_Shower</showerDefName>
+    <showerSteamDefName>UFLI_Mote_ShowerSteam</showerSteamDefName>
+    <takeBathJobDefName>takeBath</takeBathJobDefName>
+
+    <bathWaterFrames>
+      <li>Things/Building/Hygiene/Bath/BathWater_1</li>
+      <li>Things/Building/Hygiene/Bath/BathWater_2</li>
+      <li>Things/Building/Hygiene/Bath/BathWater_3</li>
+      <li>Things/Building/Hygiene/Bath/BathWater_4</li>
+	  <li>Things/Building/Hygiene/Bath/BathWater_5</li>
+	  <li>Things/Building/Hygiene/Bath/BathWater_6</li>
+	  <li>Things/Building/Hygiene/Bath/BathWater_7</li>
+	  <li>Things/Building/Hygiene/Bath/BathWater_8</li>
+    </bathWaterFrames>
+
+    <bathOverPath>Things/Building/Hygiene/Bath/BathOver</bathOverPath>
+    <bathTicksPerFrame>10</bathTicksPerFrame>
+    <bathDrawSizeX>2</bathDrawSizeX>
+    <bathDrawSizeY>3</bathDrawSizeY>
+
+    <showerSteamFrames>
+      <li>Things/Building/Hygiene/Shower/Steam_1</li>
+      <li>Things/Building/Hygiene/Shower/Steam_2</li>
+      <li>Things/Building/Hygiene/Shower/Steam_3</li>
+      <li>Things/Building/Hygiene/Shower/Steam_4</li>
+    </showerSteamFrames>
+
+    <showerFramesPerSecond>8</showerFramesPerSecond>
+    <showerDrawSizeX>1</showerDrawSizeX>
+    <showerDrawSizeY>1</showerDrawSizeY>
+
+  </UFLIHygiene.UFLIHygieneEffectDef>
+
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>UFLI_Mote_ShowerSteam</defName>
+
+    <graphicData>
+      <texPath>Things/Building/Hygiene/Shower/Steam_1</texPath>
+      <graphicClass>UFLIHygiene.UFLI_Graphic_FleckFrames</graphicClass>
+    </graphicData>
+
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>1</fadeInTime>
+    <solidTime>0</solidTime>
+    <fadeOutTime>2</fadeOutTime>
+    <growthRate>0.12</growthRate>
+
+  </FleckDef>
+
+</Defs>

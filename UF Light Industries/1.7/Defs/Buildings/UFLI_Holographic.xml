@@ -1,0 +1,413 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <DesignatorDropdownGroupDef>
+        <defName>UFLI_HolographicMenu</defName>
+        <label>UFLI_Holographic</label>
+    </DesignatorDropdownGroupDef>
+	
+	<ThingDef ParentName="BuildingBase">
+		<defName>UFLI_Holographic_logo</defName>
+		<uiOrder>1507</uiOrder> 
+		<label>UF Holographic projection (logo)</label>
+		<description>The symbols used by various UF convention countries in the past are not remembered by the extradimensional beings as to what power they once belonged to; they were simply created because they thought they looked good.</description>
+		<designatorDropdown>UFLI_HolographicMenu</designatorDropdown>
+		<altitudeLayer>Building</altitudeLayer>
+		<drawerType>MapMeshAndRealTime</drawerType>
+		<designationCategory>UFLI_designation_group_II</designationCategory> 
+		<graphicData>
+			<drawSize>(1,1)</drawSize>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_HolographicBase</texPath>
+		</graphicData>
+		<building>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+	        <isEdifice>false</isEdifice>
+	        <canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
+        </building>
+		<clearBuildingArea>false</clearBuildingArea>
+		<size>(1,1)</size>
+		<pathCost>10</pathCost>
+		<stealable>true</stealable>
+		<tickerType>Normal</tickerType>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<passability>PassThroughOnly</passability>
+		<rotatable>false</rotatable> 
+		<thingCategories>
+			<li>BuildingsMisc</li>
+		</thingCategories>
+		<costList>
+			<Steel>30</Steel>
+			<ComponentIndustrial>1</ComponentIndustrial>
+		</costList>
+		<statBases>
+			<Mass>10</Mass>
+			<Beauty>60</Beauty>
+			<Flammability>0</Flammability>
+			<MarketValue>1000</MarketValue>
+			<MaxHitPoints>100</MaxHitPoints>
+		</statBases>
+		<comps>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>100</basePowerConsumption>
+			</li>
+			<li Class="CompProperties_Glower">
+				<glowRadius>2</glowRadius>
+				<glowColor>(255,255,255,0)</glowColor>
+				<darklightToggle>true</darklightToggle>
+				<colorPickerEnabled>true</colorPickerEnabled>
+			</li>
+			<li Class="UFLIFB.CompProperties_Holographic">
+				<opacity>0.75</opacity>
+				<floatSpeed>0.01</floatSpeed>
+				<floatAmplitude>0.3</floatAmplitude>
+				<transitionDuration>100</transitionDuration>
+				<altitudeLayer>MetaOverlays</altitudeLayer>
+				<autoplayIntervalTicks>300</autoplayIntervalTicks>
+				<uiIconPathNext>Things/Building/Decoration/UFLI_Holographic/UFLI_UI_Nexticon</uiIconPathNext>
+				<uiIconPathAutoplay>Things/Building/Decoration/UFLI_Holographic/UFLI_UI_Autoicon</uiIconPathAutoplay>
+				<descNext>Holographic.DescNext</descNext>
+				<labelNext>Holographic.LabelNext</labelNext>
+				<descAutoplay>Holographic.DescAutoplay</descAutoplay>
+				<labelAutoplay>Holographic.LabelAutoplay</labelAutoplay>
+				<disableReasonNoPower>Holographic.DisableReasonNoPower</disableReasonNoPower>
+				<disableReasonChanging>Holographic.DisableReasonChanging</disableReasonChanging>
+				<graphics>
+					<li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_logo_A</texPath>
+					</li>
+                    <li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4.5)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_logo_B</texPath>
+					</li>
+					<li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4.5)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_logo_C</texPath>
+					</li>
+					<li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4.5)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_logo_D</texPath>
+					</li>
+					<li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4.5)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_logo_E</texPath>
+					</li>
+					<li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4.5)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_logo_F</texPath>
+					</li>
+					<li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4.5)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_logo_G</texPath>
+					</li>
+					<li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4.5)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_logo_H</texPath>
+					</li>
+				</graphics>
+			</li>
+		</comps>
+	</ThingDef>
+	
+	<ThingDef ParentName="BuildingBase">
+		<defName>UFLI_Holographic_logo_small</defName>
+		<label>UF Holographic projection (Small logo)</label>
+		<uiOrder>1500</uiOrder> 
+		<description>The symbols used by various UF convention countries in the past are not remembered by the extradimensional beings as to what power they once belonged to; they were simply created because they thought they looked good.</description>
+		<designatorDropdown>UFLI_HolographicMenu</designatorDropdown>
+		<altitudeLayer>Building</altitudeLayer>
+		<drawerType>MapMeshAndRealTime</drawerType>
+		<designationCategory>UFLI_designation_group_II</designationCategory> 
+		<graphicData>
+			<drawSize>(1,1)</drawSize>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_HolographicBase</texPath>
+		</graphicData>
+		<building>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+	        <isEdifice>false</isEdifice>
+	        <canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
+        </building>
+		<clearBuildingArea>false</clearBuildingArea>
+		<size>(1,1)</size>
+		<pathCost>10</pathCost>
+		<stealable>true</stealable>
+		<tickerType>Normal</tickerType>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<passability>PassThroughOnly</passability>
+		<rotatable>false</rotatable> 
+		<thingCategories>
+			<li>BuildingsMisc</li>
+		</thingCategories>
+		<costList>
+			<Steel>30</Steel>
+			<ComponentIndustrial>1</ComponentIndustrial>
+		</costList>
+		<statBases>
+			<Mass>10</Mass>
+			<Beauty>60</Beauty>
+			<Flammability>0</Flammability>
+			<MarketValue>1000</MarketValue>
+			<MaxHitPoints>100</MaxHitPoints>
+		</statBases>
+		<comps>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>100</basePowerConsumption>
+			</li>
+			<li Class="CompProperties_Glower">
+				<glowRadius>2</glowRadius>
+				<glowColor>(255,255,255,0)</glowColor>
+				<darklightToggle>true</darklightToggle>
+				<colorPickerEnabled>true</colorPickerEnabled>
+			</li>
+			<li Class="UFLIFB.CompProperties_Holographic">
+				<opacity>0.75</opacity>
+				<floatSpeed>0.01</floatSpeed>
+				<floatAmplitude>0.3</floatAmplitude>
+				<transitionDuration>100</transitionDuration>
+				<altitudeLayer>MetaOverlays</altitudeLayer>
+				<autoplayIntervalTicks>300</autoplayIntervalTicks>
+				<uiIconPathNext>Things/Building/Decoration/UFLI_Holographic/UFLI_UI_Nexticon</uiIconPathNext>
+				<uiIconPathAutoplay>Things/Building/Decoration/UFLI_Holographic/UFLI_UI_Autoicon</uiIconPathAutoplay>
+				<descNext>Holographic.DescNext</descNext>
+				<labelNext>Holographic.LabelNext</labelNext>
+				<descAutoplay>Holographic.DescAutoplay</descAutoplay>
+				<labelAutoplay>Holographic.LabelAutoplay</labelAutoplay>
+				<disableReasonNoPower>Holographic.DisableReasonNoPower</disableReasonNoPower>
+				<disableReasonChanging>Holographic.DisableReasonChanging</disableReasonChanging>
+				<graphics>
+					<li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_small_logo_A</texPath>
+					</li>
+                    <li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4.5)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_small_logo_B</texPath>
+					</li>
+					<li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_small_logo_C</texPath>
+					</li>
+                    <li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4.5)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_small_logo_D</texPath>
+					</li>
+					<li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_small_logo_E</texPath>
+					</li>
+                    <li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4.5)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_small_logo_F</texPath>
+					</li>
+					<li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4.5)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_small_logo_I</texPath>
+					</li>
+					<li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_small_logo_J</texPath>
+					</li>
+                    <li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4.5)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_small_logo_K</texPath>
+					</li>
+					<li>
+						<drawSize>(5, 10)</drawSize>
+						<drawOffset>(0, 0, 4.5)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_small_logo_L</texPath>
+					</li>
+				</graphics>
+			</li>
+		</comps>
+	</ThingDef>
+	
+	<ThingDef ParentName="BuildingBase">
+		<defName>UFLI_Holographic_advertisement</defName>
+		<label>UF Holographic projection (Advertisement)</label>
+		<description>Rubbish advertising—only a fool would believe it.</description>
+		<uiOrder>1500</uiOrder> 
+		<designatorDropdown>UFLI_HolographicMenu</designatorDropdown>
+		<altitudeLayer>Building</altitudeLayer>
+		<drawerType>MapMeshAndRealTime</drawerType>
+		<designationCategory>UFLI_designation_group_II</designationCategory> 
+		<graphicData>
+			<drawSize>(1,1)</drawSize>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_HolographicBase</texPath>
+		</graphicData>
+		<building>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+	        <isEdifice>false</isEdifice>
+	        <canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
+        </building>
+		<clearBuildingArea>false</clearBuildingArea>
+		<size>(1,1)</size>
+		<pathCost>10</pathCost>
+		<stealable>true</stealable>
+		<tickerType>Normal</tickerType>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<passability>PassThroughOnly</passability>
+		<rotatable>false</rotatable> 
+		<thingCategories>
+			<li>BuildingsMisc</li>
+		</thingCategories>
+		<costList>
+			<Steel>30</Steel>
+			<ComponentIndustrial>1</ComponentIndustrial>
+		</costList>
+		<statBases>
+			<Mass>10</Mass>
+			<Beauty>60</Beauty>
+			<BeautyOutdoors>25</BeautyOutdoors>
+			<Flammability>0</Flammability>
+			<MarketValue>1000</MarketValue>
+			<MaxHitPoints>100</MaxHitPoints>
+		</statBases>
+		<comps>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>100</basePowerConsumption>
+			</li>
+			<li Class="CompProperties_Glower">
+				<glowRadius>2</glowRadius>
+				<glowColor>(255,255,255,0)</glowColor>
+				<darklightToggle>true</darklightToggle>
+				<colorPickerEnabled>true</colorPickerEnabled>
+			</li>
+			<li Class="UFLIFB.CompProperties_Holographic">
+				<opacity>0.75</opacity>
+				<floatSpeed>0.01</floatSpeed>
+				<floatAmplitude>0.3</floatAmplitude>
+				<transitionDuration>100</transitionDuration>
+				<altitudeLayer>MetaOverlays</altitudeLayer>
+				<autoplayIntervalTicks>300</autoplayIntervalTicks>
+				<uiIconPathNext>Things/Building/Decoration/UFLI_Holographic/UFLI_UI_Nexticon</uiIconPathNext>
+				<uiIconPathAutoplay>Things/Building/Decoration/UFLI_Holographic/UFLI_UI_Autoicon</uiIconPathAutoplay>
+				<descNext>Holographic.DescNext</descNext>
+				<labelNext>Holographic.LabelNext</labelNext>
+				<descAutoplay>Holographic.DescAutoplay</descAutoplay>
+				<labelAutoplay>Holographic.LabelAutoplay</labelAutoplay>
+				<disableReasonNoPower>Holographic.DisableReasonNoPower</disableReasonNoPower>
+				<disableReasonChanging>Holographic.DisableReasonChanging</disableReasonChanging>
+				<graphics>
+					<li>
+						<drawSize>(2.5, 5)</drawSize>
+						<drawOffset>(0, 0, 3)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_advertisement_A</texPath>
+					</li>
+                    <li>
+						<drawSize>(2.5, 5)</drawSize>
+						<drawOffset>(0, 0, 3)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_advertisement_B</texPath>
+					</li>
+					<li>
+						<drawSize>(2.5, 5)</drawSize>
+						<drawOffset>(0, 0, 3)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_advertisement_C</texPath>
+					</li>
+					<li>
+						<drawSize>(2.5, 5)</drawSize>
+						<drawOffset>(0, 0, 3)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_advertisement_D</texPath>
+					</li>
+					<li>
+						<drawSize>(2.5, 5)</drawSize>
+						<drawOffset>(0, 0, 3)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_advertisement_E</texPath>
+					</li>
+					<li>
+						<drawSize>(2.5, 5)</drawSize>
+						<drawOffset>(0, 0, 3)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_advertisement_F</texPath>
+					</li>
+					<li>
+						<drawSize>(2.5, 5)</drawSize>
+						<drawOffset>(0, 0, 3)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_advertisement_G</texPath>
+					</li>
+					<li>
+						<drawSize>(2.5, 5)</drawSize>
+						<drawOffset>(0, 0, 3)</drawOffset>
+						<graphicClass>Graphic_Single</graphicClass>
+						<shaderType>TransparentPostLight</shaderType>
+						<texPath>Things/Building/Decoration/UFLI_Holographic/UFLI_Holographic_advertisement_H</texPath>
+					</li>
+				</graphics>
+			</li>
+		</comps>
+	</ThingDef>
+</Defs>

@@ -1,0 +1,662 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="FurnitureWithQualityBase">
+    <defName>UFLI_ChessTable</defName>
+    <label>UF Chess table</label>
+    <description>Chess table.\n\nThis building requires adjacent chairs or stools to use.</description>
+    <graphicData>
+      <texPath>Things/Building/Joy/UFLI_ChessTable</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.65, 0.25, 0.6)</volume>
+        <offset>(0, 0, -0.15)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.09375,0.296875,0.796875,0.703125)</rect>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+	  <drawSize>(1.3,1.3)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <rotatable>false</rotatable>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <fillPercent>0.40</fillPercent>
+    <minTechLevelToBuild>Medieval</minTechLevelToBuild>
+    <building>
+      <joyKind>Gaming_Cerebral</joyKind>
+      <paintable>true</paintable>
+    </building>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+      <Mass>5</Mass>
+      <Flammability>0.1</Flammability>
+      <Beauty>6</Beauty>
+      <JoyGainFactor>1.2</JoyGainFactor>
+    </statBases>
+    <costList>
+      <Steel>70</Steel>
+    </costList>
+    <pathCost>30</pathCost>
+	<uiOrder>1580</uiOrder>
+    <passability>PassThroughOnly</passability>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <designationHotKey>Misc2</designationHotKey>
+  </ThingDef>
+  
+  <ThingDef ParentName="FurnitureWithQualityBase">
+    <defName>UFLI_PokerTable</defName>
+    <label>UF poker table</label>
+    <description>A table designed for playing gambling card games like poker. A great way to test your strategic skills and a bit of luck.\n\nThis building requires adjacent chairs or stools to use.</description>
+	<uiOrder>1580</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/Joy/UFLI_PokerTable</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.3,2.3)</drawSize>
+	  <drawOffset>(0,0,-0.11)</drawOffset> 
+      <shadowData>
+        <volume>(1.6, 0.3, 1.6)</volume>
+        <offset>(0, 0, -0.15)</offset>
+      </shadowData>
+    </graphicData>
+	<uiIconPath>Things/Building/Joy/UFLI_PokerTable_Icon</uiIconPath>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps>
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Joy/UFLI_PokerTable_light</texPath>
+			<drawSize>(2.3,2.3)</drawSize>
+	  		<drawOffset>(0,0,-0.11)</drawOffset> 
+		</graphicDataExtra>
+	  </li>
+    </comps>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <fillPercent>0.40</fillPercent>
+    <building>
+      <joyKind>Gaming_Cerebral</joyKind>
+      <buildingSizeCategory>Medium</buildingSizeCategory>
+      <paintable>true</paintable>
+    </building>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>10000</WorkToBuild>
+      <Mass>30</Mass>
+      <Flammability>0.1</Flammability>
+      <Beauty>5</Beauty>
+      <JoyGainFactor>1.4</JoyGainFactor>
+    </statBases>
+    <size>(2,2)</size>
+    <costList>
+      <Steel>120</Steel>
+    </costList>
+    <pathCost>42</pathCost>
+    <passability>PassThroughOnly</passability>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <designationHotKey>Misc5</designationHotKey>
+    <canOverlapZones>false</canOverlapZones>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <uiIconScale>0.8</uiIconScale>
+  </ThingDef>
+  
+  <ThingDef ParentName="FurnitureWithQualityBase">
+    <defName>UFLI_BilliardsTable</defName>
+    <label>UF billiards table</label>
+    <description>A Billiards Table.</description>
+    <graphicData>
+      <texPath>Things/Building/Joy/UFLI_BilliardsTable</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(4.6,2.3)</drawSize>
+	  <drawOffsetNorth>(-0.1,0,-0.1)</drawOffsetNorth> 
+      <drawOffsetSouth>(-0.1,0,-0.1)</drawOffsetSouth> 
+      <drawOffsetWest>(0,0,-0.05)</drawOffsetWest> 
+      <drawOffsetEast>(0,0,-0.05)</drawOffsetEast> 
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+	<uiIconPath>Things/Building/Joy/UFLI_BilliardsTable_Icon</uiIconPath>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<comps>
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Joy/UFLI_BilliardsTable_light</texPath>
+			<drawSize>(4.6,2.3)</drawSize>
+	  		<drawOffsetNorth>(-0.1,0,-0.1)</drawOffsetNorth> 
+      		<drawOffsetSouth>(-0.1,0,-0.1)</drawOffsetSouth> 
+      		<drawOffsetWest>(0,0,-0.05)</drawOffsetWest> 
+      		<drawOffsetEast>(0,0,-0.05)</drawOffsetEast> 
+		</graphicDataExtra>
+	  </li>
+    </comps>
+    <staticSunShadowHeight>0.2</staticSunShadowHeight>
+    <castEdgeShadows>True</castEdgeShadows>
+    <altitudeLayer>Building</altitudeLayer>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <fillPercent>0.40</fillPercent>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <building>
+      <joyKind>Gaming_Dexterity</joyKind>
+      <buildingSizeCategory>Medium</buildingSizeCategory>
+      <paintable>true</paintable>
+    </building>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>12000</WorkToBuild>
+      <Mass>60</Mass>
+      <Flammability>0.1</Flammability>
+      <Beauty>5</Beauty>
+      <JoyGainFactor>1.5</JoyGainFactor>
+    </statBases>
+    <size>(3,2)</size>
+    <costList>
+      <Steel>250</Steel>
+    </costList>
+    <pathCost>42</pathCost>
+    <uiOrder>1580</uiOrder>
+    <passability>PassThroughOnly</passability>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <designationHotKey>Misc3</designationHotKey>
+    <canOverlapZones>false</canOverlapZones>
+    <placeWorkers>
+      <li>PlaceWorker_NeverAdjacentUnstandable</li>
+    </placeWorkers>
+    <constructionSkillPrerequisite>7</constructionSkillPrerequisite>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Telescope</defName>
+    <label>UF Telescope</label>
+    <description>This telescope for children actually achieves distant observation by creating a miniature portal within its structure. Thus, rather than using it to gaze upon the starry skies crowded with spacecraft from all races at the edge of the cosmos, one might better employ its unique properties to spy on the celestial fox bathing at the neighbouring outpost.</description>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Things/Building/Joy/UFLI_Telescope</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+	  <drawSize>(1.3,1.3)</drawSize>
+      <shadowData>
+        <volume>(0.3, 0.7, 0.3)</volume>
+        <offset>(-0.03,0,-0.35)</offset>
+      </shadowData>
+    </graphicData>
+    <fillPercent>0.15</fillPercent>
+    <altitudeLayer>Building</altitudeLayer>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,1)</interactionCellOffset>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+	<uiOrder>1580</uiOrder>
+    <building>
+      <joyKind>Telescope</joyKind>
+    </building>
+    <costList>
+      <Steel>80</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+	  <WorkToBuild>2000</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <MarketValue>400</MarketValue>
+	  <Beauty>3</Beauty>
+      <Mass>9</Mass>
+      <JoyGainFactor>1.5</JoyGainFactor>
+    </statBases>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Television</defName>
+    <label>UF television</label>
+    <description>This high-tech, retractable TV features an adjustable screen curvature and can be controlled by mind control, eliminating worries about losing the remote. It also offers free access to 8.7 billion TV channels from multiple parallel universes.</description>
+    <graphicData>
+      <texPath>Things/Building/Joy/UFLI_TV</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shadowData>
+        <volume>(1.6, 0.6, 0.1)</volume>
+        <offset>(0, 0, 0.35)</offset>
+      </shadowData>
+      <drawSize>(2,2)</drawSize>
+	  <drawOffsetNorth>(0,0,0.35)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.35)</drawOffsetSouth>
+	  <drawOffsetWest>(0.3,0,0.1)</drawOffsetWest>
+      <drawOffsetEast>(-0.3,0,0.1)</drawOffsetEast>	
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+	<uiOrder>1580</uiOrder>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <rotatable>true</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <fillPercent>0.35</fillPercent>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+    <costList>
+      <Steel>200</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <WorkToBuild>4000</WorkToBuild>
+      <MaxHitPoints>180</MaxHitPoints>
+      <Flammability>0.1</Flammability>
+      <Mass>5</Mass>
+      <JoyGainFactor>1.8</JoyGainFactor>
+    </statBases>
+    <pathCost>50</pathCost>
+    <passability>PassThroughOnly</passability>
+    <size>(2,1)</size>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <researchPrerequisites><li>TubeTelevision</li></researchPrerequisites>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <building>
+      <joyKind>Television</joyKind>
+      <spawnedConceptLearnOpportunity>TVForSickPeople</spawnedConceptLearnOpportunity>
+      <boughtConceptLearnOpportunity>TVForSickPeople</boughtConceptLearnOpportunity>
+      <watchBuildingStandDistanceRange>2~8</watchBuildingStandDistanceRange>
+      <watchBuildingStandRectWidth>8</watchBuildingStandRectWidth>
+      <watchBuildingInSameRoom>true</watchBuildingInSameRoom>
+      <effectWatching>WatchingTelevision</effectWatching>
+    </building>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <placeWorkers>
+      <li>PlaceWorker_WatchArea</li>
+    </placeWorkers>
+	<drawerType>MapMeshAndRealTime</drawerType>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>true</shortCircuitInRain>
+        <basePowerConsumption>250</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+	  <li Class="UFLIFB.CompProperties_BuildingDrawExtraFourRot">
+		<graphicDataExtra>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<texPath>Things/Building/Joy/UFLI_TV_light</texPath>
+      		<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(2,2)</drawSize>
+      		<drawOffsetNorth>(0,0,0.35)</drawOffsetNorth>
+      		<drawOffsetSouth>(0,0,0.35)</drawOffsetSouth>
+	  		<drawOffsetWest>(0,0,0.1)</drawOffsetWest>
+      		<drawOffsetEast>(0,0,0.1)</drawOffsetEast>
+		</graphicDataExtra>
+	  </li>
+    </comps>
+    <tradeTags>
+      <li>Television</li>
+    </tradeTags>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Hugescreen</defName>
+    <label>UF Huge screen</label>
+    <description>The oversized screen provides ultimate visual enjoyment. The massive screen is even suitable for use as a miniature home theater.</description>
+    <graphicData>
+      <texPath>Things/Building/Joy/UFLI_Hugescreen</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shadowData>
+        <volume>(1.6, 0.6, 0.1)</volume>
+        <offset>(0, 0, 0.35)</offset>
+      </shadowData>
+      <drawSize>(5,2)</drawSize>
+	  <drawOffsetNorth>(0,0,0.30)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,0.55)</drawOffsetSouth>
+	  <drawOffsetWest>(-0.35,0,0.1)</drawOffsetWest>
+      <drawOffsetEast>(0.35,0,0.1)</drawOffsetEast>	
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+	<uiOrder>1580</uiOrder>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <rotatable>true</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <fillPercent>0.35</fillPercent>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+    <costList>
+      <Steel>350</Steel>
+	  <Plasteel>50</Plasteel>
+      <ComponentIndustrial>15</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <statBases>
+      <WorkToBuild>10000</WorkToBuild>
+      <MaxHitPoints>400</MaxHitPoints>
+      <Flammability>0.1</Flammability>
+      <Mass>15</Mass>
+      <JoyGainFactor>2</JoyGainFactor>
+    </statBases>
+    <pathCost>50</pathCost>
+    <passability>PassThroughOnly</passability>
+    <size>(5,1)</size>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <researchPrerequisites><li>TubeTelevision</li></researchPrerequisites>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <building>
+      <joyKind>Television</joyKind>
+      <spawnedConceptLearnOpportunity>TVForSickPeople</spawnedConceptLearnOpportunity>
+      <boughtConceptLearnOpportunity>TVForSickPeople</boughtConceptLearnOpportunity>
+      <watchBuildingStandDistanceRange>2~20</watchBuildingStandDistanceRange>
+      <watchBuildingStandRectWidth>15</watchBuildingStandRectWidth>
+      <watchBuildingInSameRoom>true</watchBuildingInSameRoom>
+      <effectWatching>WatchingTelevision</effectWatching>
+    </building>
+    <designationCategory>UFLI_designation_group_II</designationCategory>
+    <placeWorkers>
+      <li>PlaceWorker_WatchArea</li>
+    </placeWorkers>
+	<drawerType>MapMeshAndRealTime</drawerType>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>true</shortCircuitInRain>
+        <basePowerConsumption>500</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <tradeTags>
+      <li>Television</li>
+    </tradeTags>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+     <defName>UFLI_laptop</defName>
+     <label>UF laptop</label>
+     <description>This laptop-shaped device was once a commercial failure. The manufacturer's original concept: despite Pact Nation citizens universally using retinal implants, brain-computer terminals, or at minimum card-sized holographic projectors to access the civilian hyperdimensional network, this retro-styled terminal might attract some nostalgic individuals. The result was zero market interest, driving the manufacturer into bankruptcy.\n\nFortunately, this artifact remains an extraordinary creation in the RimWorld. Although prohibited from accessing the hyperdimensional network, its built-in 4YB storage space contains pornography covering various species and genres—still sufficient to meet most people's needs.</description>
+     <graphicData>
+         <texPath>Things/Building/Joy/UFLI_laptop</texPath>
+         <graphicClass>Graphic_Multi</graphicClass>
+         <drawSize>(1,1)</drawSize>
+		 <drawOffset>(0, 0, 0.1)</drawOffset>
+     </graphicData>
+     <hasInteractionCell>true</hasInteractionCell>
+     <interactionCellOffset>(0,0,1)</interactionCellOffset>
+     <thingCategories>
+         <li>BuildingsJoy</li>
+     </thingCategories>
+	 <altitudeLayer>BuildingOnTop</altitudeLayer>
+     <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+     <rotatable>true</rotatable>
+     <minifiedDef>MinifiedThing</minifiedDef>
+     <socialPropernessMatters>true</socialPropernessMatters>
+     <fillPercent>0.35</fillPercent>
+     <pathCost>50</pathCost>
+     <passability>PassThroughOnly</passability>
+     <defaultPlacingRot>South</defaultPlacingRot>
+     <clearBuildingArea>false</clearBuildingArea>
+     <costList>
+         <Steel>150</Steel>
+         <ComponentIndustrial>10</ComponentIndustrial>
+     </costList>
+     <statBases>
+         <WorkToBuild>25000</WorkToBuild>
+         <MaxHitPoints>120</MaxHitPoints>
+         <Flammability>0</Flammability>
+         <Mass>1.5</Mass>
+         <JoyGainFactor>2.2</JoyGainFactor>
+     </statBases>
+     <size>(1,1)</size>
+     <researchPrerequisites>
+         <li>FlatscreenTelevision</li>
+     </researchPrerequisites>
+     <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+     <building>
+         <isEdifice>false</isEdifice>
+         <joyKind>Television</joyKind>
+         <effectWatching>WatchingTelevision</effectWatching>
+     </building>
+     <placeWorkers>
+         <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+     </placeWorkers>
+     <designationCategory>UFLI_designation_group_II</designationCategory>
+	 <uiOrder>1580</uiOrder>
+     <comps>
+         <li Class="CompProperties_Power">
+             <compClass>CompPowerTrader</compClass>
+             <shortCircuitInRain>true</shortCircuitInRain>
+             <basePowerConsumption>120</basePowerConsumption>
+         </li>
+         <li Class="CompProperties_Flickable" />
+     </comps>
+     <tradeTags>
+         <li>Television</li>
+     </tradeTags>
+    </ThingDef>
+ 
+   <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Treadmill</defName>
+    <label>UF Treadmill</label>
+    <description>This treadmill is designed for athletic professionals and can be set to a running speed of up to 1300 kilometers per hour.</description>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Things/Building/Joy/UFLI_Treadmill</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawRotated>false</drawRotated>
+	  <drawSize>(2.1,2.1)</drawSize>
+      <shadowData>
+        <volume>(0.3, 0.7, 0.3)</volume>
+        <offset>(-0.03,0,-0.35)</offset>
+      </shadowData>
+    </graphicData>
+    <fillPercent>0.15</fillPercent>
+    <altitudeLayer>Building</altitudeLayer>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,1)</interactionCellOffset>
+    <passability>Standable</passability>
+    <pathCost>10</pathCost>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <socialPropernessMatters>true</socialPropernessMatters>
+	<size>(1,2)</size>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+	<uiOrder>1580</uiOrder>
+    <building>
+      <joyKind>UFLI_Gym</joyKind>
+    </building>
+    <costList>
+      <Steel>80</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+	<defaultPlacingRot>West</defaultPlacingRot>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+	  <WorkToBuild>2000</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <MarketValue>400</MarketValue>
+	  <Beauty>3</Beauty>
+      <Mass>9</Mass>
+      <JoyGainFactor>1.5</JoyGainFactor>
+    </statBases>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Gymbike</defName>
+    <label>UF Exercise Bike</label>
+    <description>Originally intended to generate power while cycling, but the adapter turned out to be incompatible.</description>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Things/Building/Joy/UFLI_Gymbike</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawRotated>false</drawRotated>
+	  <drawSize>(2.2,2.2)</drawSize>
+      <shadowData>
+        <volume>(0.3, 0.7, 0.3)</volume>
+        <offset>(-0.03,0,-0.35)</offset>
+      </shadowData>
+    </graphicData>
+    <fillPercent>0.15</fillPercent>
+    <altitudeLayer>Building</altitudeLayer>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,1)</interactionCellOffset>
+    <passability>Standable</passability>
+    <pathCost>10</pathCost>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <socialPropernessMatters>true</socialPropernessMatters>
+	<size>(1,2)</size>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+	<uiOrder>1580</uiOrder>
+    <building>
+      <joyKind>UFLI_Gym</joyKind>
+    </building>
+    <costList>
+      <Steel>80</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+	<defaultPlacingRot>West</defaultPlacingRot>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+	  <WorkToBuild>2000</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <MarketValue>400</MarketValue>
+	  <Beauty>3</Beauty>
+      <Mass>9</Mass>
+      <JoyGainFactor>1.5</JoyGainFactor>
+    </statBases>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Benchrack</defName>
+    <label>UF Benchrack</label>
+    <description>A bench press rack for weightlifting training. If the user suffers fatal chest or neck compression due to insufficient strength or improper operation, the first responder should immediately add three times the number of plates to the barbell to maintain the deceased's dignity.</description>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Things/Building/Joy/UFLI_Benchrack</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawRotated>false</drawRotated>
+	  <drawSize>(2.2,2.2)</drawSize>
+      <shadowData>
+        <volume>(0.3, 0.7, 0.3)</volume>
+        <offset>(-0.03,0,-0.35)</offset>
+      </shadowData>
+    </graphicData>
+    <fillPercent>0.15</fillPercent>
+    <altitudeLayer>Building</altitudeLayer>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,0)</interactionCellOffset>
+    <passability>Standable</passability>
+    <pathCost>10</pathCost>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <socialPropernessMatters>true</socialPropernessMatters>
+	<size>(1,2)</size>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+	<uiOrder>1580</uiOrder>
+    <building>
+      <joyKind>UFLI_Gym</joyKind>
+    </building>
+    <costList>
+      <Steel>100</Steel>
+    </costList>
+	<defaultPlacingRot>West</defaultPlacingRot>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+	  <WorkToBuild>2000</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <MarketValue>400</MarketValue>
+	  <Beauty>3</Beauty>
+      <Mass>50</Mass>
+      <JoyGainFactor>1.35</JoyGainFactor>
+    </statBases>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>UFLI_Dumbbellrack</defName>
+    <label>UF Dumbbellrack</label>
+    <description>A rack filled with dumbbells of various weights. Failure to return them to their proper place after use may cause devastating damage to others' small toes.</description>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Things/Building/Joy/UFLI_Dumbbellrack</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawRotated>false</drawRotated>
+	  <drawSize>(2.4,2.4)</drawSize>
+      <shadowData>
+        <volume>(0.3, 0.7, 0.3)</volume>
+        <offset>(-0.03,0,-0.35)</offset>
+      </shadowData>
+    </graphicData>
+    <fillPercent>0.15</fillPercent>
+    <altitudeLayer>Building</altitudeLayer>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <passability>Standable</passability>
+    <pathCost>10</pathCost>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <socialPropernessMatters>true</socialPropernessMatters>
+	<size>(2,1)</size>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+	<uiOrder>1580</uiOrder>
+    <building>
+      <joyKind>UFLI_Gym</joyKind>
+    </building>
+    <costList>
+      <Steel>100</Steel>
+    </costList>
+	<defaultPlacingRot>North</defaultPlacingRot>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+	  <WorkToBuild>2000</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <MarketValue>400</MarketValue>
+	  <Beauty>3</Beauty>
+      <Mass>50</Mass>
+      <JoyGainFactor>1.35</JoyGainFactor>
+    </statBases>
+	<drawerType>MapMeshAndRealTime</drawerType>
+	<designationCategory>UFLI_designation_group_II</designationCategory>
+  </ThingDef>
+</Defs>

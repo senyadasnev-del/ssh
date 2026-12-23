@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>UF_DoSuperWorkbenchBill</defName>
+    <driverClass>UFRecipes.JobDriver_DoSuperWorkbenchBill</driverClass>
+    <reportString>working at.</reportString>
+    <suspendable>false</suspendable>
+  </JobDef>
+  <JobDef>
+    <defName>UF_MaintainSuperWorkbench</defName>
+    <driverClass>UFRecipes.JobDriver_MaintainSuperWorkbench</driverClass>
+    <reportString>maintaining.</reportString>
+    <suspendable>false</suspendable>
+  </JobDef>
+  <JobDef>
+    <defName>UF_WorkMachineSpirit</defName>
+    <driverClass>UFRecipes.JobDriver_WorkMachineSpirit</driverClass>
+    <reportString>communing with machine spirit.</reportString>
+    <suspendable>false</suspendable>
+    <joyKind>UFRecipes_MachineSpirits</joyKind>
+    <joyDuration>300</joyDuration>
+  </JobDef>
+
+  <JobDef>
+    <defName>UF_GoToAltar</defName>
+    <driverClass>UFRecipes.JobDriver_GoToAltar</driverClass>
+    <reportString>using Altar.</reportString>
+    <joyKind>UFRecipes_MachineSpirits</joyKind>
+    <joyDuration>4000</joyDuration>
+    <joyMaxParticipants>1</joyMaxParticipants>
+  </JobDef>
+</Defs>

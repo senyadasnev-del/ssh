@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <UFRecipes.SettingsCategory>UF Printer &amp; Workbench Settings</UFRecipes.SettingsCategory>
+  <UFRecipes.WorkbenchTuning>Workbench Tuning</UFRecipes.WorkbenchTuning>
+  <UFRecipes.WorkSpeedSetting>Base Work Speed</UFRecipes.WorkSpeedSetting>
+  <UFRecipes.EfficiencySetting>Base Production Efficiency</UFRecipes.EfficiencySetting>
+  <UFRecipes.BaseSkillSetting>Base Skill Level</UFRecipes.BaseSkillSetting>
+  <UFRecipes.QualityOffsetSetting>Base Quality Offset</UFRecipes.QualityOffsetSetting>
+  <UFRecipes.ResetSettingsDefaults>Restore default settings</UFRecipes.ResetSettingsDefaults>
+  <UFRecipes.QualityPreview>Quality Outcome Probability Preview (Calculated using base values ​​on the left)</UFRecipes.QualityPreview>
+  <UFRecipes.QualityPreviewAverage>Average Quality</UFRecipes.QualityPreviewAverage>
+  <UFRecipes.QualityPreviewSampleTip>Displays results based on base values ​​only; final quality is still subject to vanilla algorithms and workbench bonuses.</UFRecipes.QualityPreviewSampleTip>
+  <UFRecipes.TuningGlobalNote>The following values ​​apply globally.\nOnly base values ​​are adjusted; post-processing calculations remain unchanged.</UFRecipes.TuningGlobalNote>
+  <UFRecipes.WorkSpeedSettingTip>Base Work Speed: The workbench's base work speed.</UFRecipes.WorkSpeedSettingTip>
+  <UFRecipes.EfficiencySettingTip>Base Output Efficiency: The workbench's base output efficiency.</UFRecipes.EfficiencySettingTip>
+  <UFRecipes.BaseSkillSettingTip>Base Skill Level: The workbench's skill level (capped at 20).</UFRecipes.BaseSkillSettingTip>
+  <UFRecipes.QualityOffsetSettingTip>Base Quality Offset: Adjusts the product quality by steps (-6 to +6) after the skill level calculation.</UFRecipes.QualityOffsetSettingTip>
+  <UFRecipes.OpenSettings>Open Recipe Enumerator Settings</UFRecipes.OpenSettings>
+  <UFRecipes.GizmoFullAutoMode>Full-auto mode (global)\n pulls materials from storage automatically</UFRecipes.GizmoFullAutoMode>
+  <UFRecipes.GizmoManualMode>Semi-auto mode (global)\ncolonists must manually haul materials</UFRecipes.GizmoManualMode>
+  <UFRecipes.ModeSwitchBlockedActive>Cannot switch automation mode while any printer has an active bill. Finish or cancel it first.</UFRecipes.ModeSwitchBlockedActive>
+  <UFRecipes.InspirationSettings>Machine-spirit inspiration</UFRecipes.InspirationSettings>
+  <UFRecipes.InspirationGained>{0} gained a machine-spirit inspiration: {1}</UFRecipes.InspirationGained>
+  <UFRecipes.InspirationGainedLabel>Machine-spirit inspiration: {0}</UFRecipes.InspirationGainedLabel>
+  <UFRecipes.BreakDownGained>The machine spirit of {0} is displeased: {1}</UFRecipes.BreakDownGained>
+  <UFRecipes.BreakDownGainedLabel>Displeased: {0}</UFRecipes.BreakDownGainedLabel>
+  <UFRecipes.BreakDownFixed>A rite of appeasement was sung at {0}; the machine spirit is no longer displeased: {1}</UFRecipes.BreakDownFixed>
+  <UFRecipes.BreakDownFixedLabel>Appeased: {0}</UFRecipes.BreakDownFixedLabel>
+  <UFRecipes.InspirationExpired>The machine-spirit inspiration on {0} faded.</UFRecipes.InspirationExpired>
+  <UFRecipes.InspirationExhausted>The machine-spirit inspiration on {0} has been used up.</UFRecipes.InspirationExhausted>
+  <UFRecipes.Inspiration_FreeCraft>Devoted Inspiration</UFRecipes.Inspiration_FreeCraft>
+  <UFRecipes.Inspiration_DoubleOutput>Generous Inspiration</UFRecipes.Inspiration_DoubleOutput>
+  <UFRecipes.Inspiration_DoubleSpeed>Zealous Inspiration</UFRecipes.Inspiration_DoubleSpeed>
+  <UFRecipes.Inspiration_InstantComplete>Fervent Inspiration</UFRecipes.Inspiration_InstantComplete>
+  <UFRecipes.InspirationDesc_FreeCraft>The next production requires no ingredients; the printer still completes the normal work time.</UFRecipes.InspirationDesc_FreeCraft>
+  <UFRecipes.InspirationDesc_DoubleOutput>For the next {0} days, this printer's output is doubled.</UFRecipes.InspirationDesc_DoubleOutput>
+  <UFRecipes.InspirationDesc_DoubleSpeed>For the next {0} days, this printer's work speed is doubled.</UFRecipes.InspirationDesc_DoubleSpeed>
+  <UFRecipes.InspirationDesc_InstantComplete>The printer instantly completes its current recipe.</UFRecipes.InspirationDesc_InstantComplete>
+  <UFRecipes.BreakDown_HalfSpeed>Lethargic</UFRecipes.BreakDown_HalfSpeed>
+  <UFRecipes.BreakDown_LessQuality>Neglectful</UFRecipes.BreakDown_LessQuality>
+  <UFRecipes.BreakDown_LockSemiAuto>Obstinate</UFRecipes.BreakDown_LockSemiAuto>
+  <UFRecipes.BreakDownDesc_HalfSpeed>The awakening litany was sung off-key, and the machine spirit sulks in torpor, ignoring every rite of stimulus. Work speed is halved for the next 3 days.</UFRecipes.BreakDownDesc_HalfSpeed>
+  <UFRecipes.BreakDownDesc_LessQuality>The sacred unguents were applied by an unanointed hand, and every consecration falls short of the Omnissiah's perfection. Quality offset is reduced by 2 for the next 2 days.</UFRecipes.BreakDownDesc_LessQuality>
+  <UFRecipes.BreakDownDesc_LockSemiAuto>The machine spirit has withdrawn into silent meditation, answering only the old binary cant. Full-auto mode is locked for the next 2 days.</UFRecipes.BreakDownDesc_LockSemiAuto>
+  <UFRecipes.BreakDownModeSwitchBlocked>The machine spirit is displeased and refuses full-auto mode.</UFRecipes.BreakDownModeSwitchBlocked>
+  <UFRecipes.LockSemiAutoEnded>The machine spirit of {0} is appeased; the displeasure has passed.</UFRecipes.LockSemiAutoEnded>
+  <UFRecipes.InspirationState>Inspiration: {0} ({1})</UFRecipes.InspirationState>
+  <UFRecipes.MachineSpiritState>Machine spirit: {0} ({1})</UFRecipes.MachineSpiritState>
+  <UFRecipes.InspirationRemainingDays>{0} days remaining</UFRecipes.InspirationRemainingDays>
+  <UFRecipes.InspirationCharges>{0} use(s) remaining</UFRecipes.InspirationCharges>
+  <UFRecipes.InspirationNone>No active inspiration</UFRecipes.InspirationNone>
+  <UFRecipes.Setting_InspirationTriggerChance>Inspiration chance</UFRecipes.Setting_InspirationTriggerChance>
+  <UFRecipes.Setting_InspirationWeightFreeCraft>Devoted weight</UFRecipes.Setting_InspirationWeightFreeCraft>
+  <UFRecipes.Setting_InspirationWeightDoubleOutput>Generous weight</UFRecipes.Setting_InspirationWeightDoubleOutput>
+  <UFRecipes.Setting_InspirationWeightDoubleSpeed>Zealous weight</UFRecipes.Setting_InspirationWeightDoubleSpeed>
+  <UFRecipes.Setting_InspirationWeightInstantComplete>Fervent weight</UFRecipes.Setting_InspirationWeightInstantComplete>
+  <UFRecipes.Setting_InspirationBreakDownChance>Displeasure chance</UFRecipes.Setting_InspirationBreakDownChance>
+  <UFRecipes.Setting_InspirationWeightBreakDownHalfSpeed>Lethargy weight</UFRecipes.Setting_InspirationWeightBreakDownHalfSpeed>
+  <UFRecipes.Setting_InspirationWeightBreakDownLessQuality>Neglect weight</UFRecipes.Setting_InspirationWeightBreakDownLessQuality>
+  <UFRecipes.Setting_InspirationWeightBreakDownLockSemiAuto>Obstinacy weight</UFRecipes.Setting_InspirationWeightBreakDownLockSemiAuto>
+  <UFRecipes.InspirationPositiveHeader>Machine Inspirations</UFRecipes.InspirationPositiveHeader>
+  <UFRecipes.BreakDownWeightsHeader>Machine displeasure</UFRecipes.BreakDownWeightsHeader>
+  <UFRecipes.FreeCraftUnsupportedSpecial>Devoted Inspiration cannot process special recipes: {0}. Normal material production will be used.</UFRecipes.FreeCraftUnsupportedSpecial>
+  <UFRecipes.FreeCraftDeliveryFailed>Devoted Inspiration products could not be delivered: {0}. Production will retry later.</UFRecipes.FreeCraftDeliveryFailed>
+  <UFRecipes.FreeCraftPartialDelivery>Devoted Inspiration delivered only part of the products: {0}. Production ended to prevent duplicate output.</UFRecipes.FreeCraftPartialDelivery>
+  <UFRecipes.ProjectionSettings>UF Holographic Control Terminal Settings</UFRecipes.ProjectionSettings>
+  <UFRecipes.EnableProjection>Enable control terminal</UFRecipes.EnableProjection>
+  <UFRecipes.ProjectionRefreshInterval>Refresh interval (ticks)</UFRecipes.ProjectionRefreshInterval>
+  <UFRecipes.ProjectedSpeedMultiplier>Terminal speed post multi</UFRecipes.ProjectedSpeedMultiplier>
+  <UFRecipes.InspirationDurationDoubleOutput>Generous days</UFRecipes.InspirationDurationDoubleOutput>
+  <UFRecipes.InspirationDurationDoubleSpeed>Zealous days</UFRecipes.InspirationDurationDoubleSpeed>
+  <UFRecipes.SelectProjectionHolder>Select holder</UFRecipes.SelectProjectionHolder>
+  <UFRecipes.ProjectionSelectHolder>Select terminal holder</UFRecipes.ProjectionSelectHolder>
+  <UFRecipes.ProjectionHolderInactive>Unavailable</UFRecipes.ProjectionHolderInactive>
+  <UFRecipes.ProjectionNoHolders>No colonists with an installed UF holographic control terminal found (no holder).</UFRecipes.ProjectionNoHolders>
+  <UFRecipes.ProjectionInstallNotEligible>Only colonists who are not imprisoned or enslaved can install this implant.</UFRecipes.ProjectionInstallNotEligible>
+  <UFRecipes.ProjectionAlreadyAssigned>Another holder is already assigned: {0}.</UFRecipes.ProjectionAlreadyAssigned>
+  <UFRecipes.ProjectionHediffInactive>Control terminal inactive: {0}</UFRecipes.ProjectionHediffInactive>
+  <UFRecipes.ProjectionNoHolderReason>No valid holder</UFRecipes.ProjectionNoHolderReason>
+  <UFRecipes.ProjectionPrisonerReason>Holder is imprisoned</UFRecipes.ProjectionPrisonerReason>
+  <UFRecipes.ProjectionSlaveReason>Holder is enslaved</UFRecipes.ProjectionSlaveReason>
+  <UFRecipes.ProjectionUnavailableReason>Holder is temporarily unavailable</UFRecipes.ProjectionUnavailableReason>
+  <UFRecipes.ProjectionWorkSpeed>Terminal speed-up: {0}</UFRecipes.ProjectionWorkSpeed>
+  <UFRecipes.ProjectionWorkSpeedFormula>Global work speed {0} * Consciousness {1} + Skill {2} * 2.5%</UFRecipes.ProjectionWorkSpeedFormula>
+  <UFRecipes.ProjectionQuality>Quality offset: {0}</UFRecipes.ProjectionQuality>
+  <UFRecipes.ProjectionRemoved>UF holographic control terminal removed from {0}.</UFRecipes.ProjectionRemoved>
+  <UFRecipes.ProjectionLost>Control terminal unavailable. Full-auto mode switched to semi-auto.</UFRecipes.ProjectionLost>
+  <UFRecipes.ProjectionRestored>Control terminal restored from {0}. Full-auto still requires manual activation.</UFRecipes.ProjectionRestored>
+  <UFRecipes.ProjectionBenchDisabled>Projection: disabled in settings</UFRecipes.ProjectionBenchDisabled>
+  <UFRecipes.ProjectionBenchConnected>Projection: connected — {0}</UFRecipes.ProjectionBenchConnected>
+  <UFRecipes.ProjectionBenchUnavailable>Projection: unavailable — {0}; full-auto disabled</UFRecipes.ProjectionBenchUnavailable>
+  <UFRecipes.ProjectionFullAutoUnavailable>Full-auto requires a valid UF holographic control terminal holder.</UFRecipes.ProjectionFullAutoUnavailable>
+  <UFRecipes.FullAutoWithoutImplant>Full-auto mode does not require an implant</UFRecipes.FullAutoWithoutImplant>
+  <UFRecipes.ProjectionSelectedHolder>Current holder: {0}</UFRecipes.ProjectionSelectedHolder>
+  <UFRecipes.ProjectionLostNoGate>Projection lost. Workbenches continue with their own attributes.</UFRecipes.ProjectionLostNoGate>
+  <UFRecipes.ProjectionBenchUnavailableNoGate>Projection: unavailable — {0}</UFRecipes.ProjectionBenchUnavailableNoGate>
+
+  <UFRecipes.SearchBenches>Search workbenches</UFRecipes.SearchBenches>
+  <UFRecipes.Recipes>Recipes</UFRecipes.Recipes>
+  <UFRecipes.SearchRecipes>Search recipes</UFRecipes.SearchRecipes>
+  <UFRecipes.NoRecipes>No matching recipes.</UFRecipes.NoRecipes>
+
+  <UFRecipes.SourceInjected>Injected</UFRecipes.SourceInjected>
+  <UFRecipes.SourceHandwritten>Handwritten</UFRecipes.SourceHandwritten>
+  <UFRecipes.HiddenCount>Hidden: {0}</UFRecipes.HiddenCount>
+
+  <UFRecipes.Hide>Hide</UFRecipes.Hide>
+  <UFRecipes.Show>Show</UFRecipes.Show>
+  <UFRecipes.Favorite>Favorite</UFRecipes.Favorite>
+  <UFRecipes.Unfavorite>Unfavorite</UFRecipes.Unfavorite>
+  <UFRecipes.AddRecipeBill>Add bill</UFRecipes.AddRecipeBill>
+  <UFRecipes.AddNRecipeBills>Add {0} selected recipes as bills</UFRecipes.AddNRecipeBills>
+  <UFRecipes.HideNRecipes>Hide {0} selected recipes</UFRecipes.HideNRecipes>
+  <UFRecipes.ShowNRecipes>Show {0} selected recipes</UFRecipes.ShowNRecipes>
+  <UFRecipes.FavoriteNRecipes>Favorite {0} selected recipes</UFRecipes.FavoriteNRecipes>
+  <UFRecipes.UnfavoriteNRecipes>Unfavorite {0} selected recipes</UFRecipes.UnfavoriteNRecipes>
+  <UFRecipes.ClearRecipeChecks>Clear all recipe checks</UFRecipes.ClearRecipeChecks>
+  <UFRecipes.RecipeCheckedRightClickRejected>Recipes are already checked. Right-click a checked recipe, or clear all checks first.</UFRecipes.RecipeCheckedRightClickRejected>
+  <UFRecipes.AddRecipeBillsFailed>{0} recipes could not be added.</UFRecipes.AddRecipeBillsFailed>
+
+
+  <UFRecipes.Bills>Bills</UFRecipes.Bills>
+  <UFRecipes.NoBills>No bills yet. Click a recipe in the middle panel to add one.</UFRecipes.NoBills>
+  <UFRecipes.DeleteCompleted>Delete completed</UFRecipes.DeleteCompleted>
+  <UFRecipes.RemoveAllBills>Remove all</UFRecipes.RemoveAllBills>
+  <UFRecipes.RemoveAllBillsTip>Delete all bills on this printer.</UFRecipes.RemoveAllBillsTip>
+  <UFRecipes.PasteList>Paste list</UFRecipes.PasteList>
+  <UFRecipes.PasteListTip>Parse recipes from the clipboard and batch-add bills.</UFRecipes.PasteListTip>
+  <UFRecipes.CopyAllTip>Copy all bills on this printer to the clipboard (can be pasted across printers).</UFRecipes.CopyAllTip>
+  <UFRecipes.PasteBillsTip>Paste bills from the clipboard (pasting to vanilla workbenches is not yet supported).</UFRecipes.PasteBillsTip>
+  <UFRecipes.CopyListText>Copy bill list as text</UFRecipes.CopyListText>
+  <UFRecipes.CopyListTextN>Copy {0} bills as text</UFRecipes.CopyListTextN>
+  <UFRecipes.BillRowTip>\nDouble-click to view recipe info;\nRight-click to open the action menu;\nShift+left-drag to multi-select;\nShift+right-click to quickly remove;\nShift / Ctrl / Alt + scroll wheel to adjust the bill count.</UFRecipes.BillRowTip>
+  <UFRecipes.DetailsTip>Detailed recipe settings</UFRecipes.DetailsTip>
+  <UFRecipes.CopyBill>Copy bill</UFRecipes.CopyBill>
+  <UFRecipes.PasteBill>Paste bill</UFRecipes.PasteBill>
+  <UFRecipes.RemoveBill>Remove bill</UFRecipes.RemoveBill>
+  <UFRecipes.CopyNBills>Copy {0} bills</UFRecipes.CopyNBills>
+  <UFRecipes.PasteNBills>Paste {0} bills</UFRecipes.PasteNBills>
+  <UFRecipes.RemoveNBills>Remove {0} bills</UFRecipes.RemoveNBills>
+
+  <UFRecipes.ProductInfo>Product info</UFRecipes.ProductInfo>
+  <UFRecipes.NoRecipeSelected>No recipe selected. Click a recipe in the Recipe browser panel in the middle to view its product info.</UFRecipes.NoRecipeSelected>
+  <UFRecipes.CategorySpecificInfo>Category info</UFRecipes.CategorySpecificInfo>
+  <UFRecipes.StatDamage>Damage</UFRecipes.StatDamage>
+  <UFRecipes.StatDPS>DPS</UFRecipes.StatDPS>
+  <UFRecipes.StatRange>Range</UFRecipes.StatRange>
+  <UFRecipes.StatAimTime>Aim time</UFRecipes.StatAimTime>
+  <UFRecipes.StatCooldown>Cooldown</UFRecipes.StatCooldown>
+  <UFRecipes.StatBurst>Burst</UFRecipes.StatBurst>
+  <UFRecipes.StatArmorPenetration>Armor pen.</UFRecipes.StatArmorPenetration>
+  <UFRecipes.StatArmorBlunt>Blunt</UFRecipes.StatArmorBlunt>
+  <UFRecipes.StatArmorSharp>Sharp</UFRecipes.StatArmorSharp>
+  <UFRecipes.StatArmorHeat>Heat</UFRecipes.StatArmorHeat>
+  <UFRecipes.StatEquippedOffsets>Worn stats</UFRecipes.StatEquippedOffsets>
+  <UFRecipes.StatEffect>Drug effect</UFRecipes.StatEffect>
+  <UFRecipes.StatDuration>Duration</UFRecipes.StatDuration>
+  <UFRecipes.StatImplantEffect>Implant effect</UFRecipes.StatImplantEffect>
+  <UFRecipes.StatPartEfficiency>Part efficiency</UFRecipes.StatPartEfficiency>
+  <UFRecipes.NoHediffEffects>No stat effects</UFRecipes.NoHediffEffects>
+  <UFRecipes.StatNoData>—</UFRecipes.StatNoData>
+  <UFRecipes.StatEfficiency>Efficiency</UFRecipes.StatEfficiency>
+  <UFRecipes.SectionDescription>Description</UFRecipes.SectionDescription>
+
+  <UFRecipes.ApparelMaterialPreview>Material preview</UFRecipes.ApparelMaterialPreview>
+  <UFRecipes.MaterialDefault>Default (no material)</UFRecipes.MaterialDefault>
+  <UFRecipes.StatMaterial>Material</UFRecipes.StatMaterial>
+  <UFRecipes.ApparelRightClickHint>Right-click to select a material and preview the armor it provides</UFRecipes.ApparelRightClickHint>
+
+  <UFRecipes.SectionIngredients>Ingredients</UFRecipes.SectionIngredients>
+  <UFRecipes.SectionProducts>Products</UFRecipes.SectionProducts>
+  <UFRecipes.SectionWorkAmount>Work amount</UFRecipes.SectionWorkAmount>
+  <UFRecipes.SectionPowerConsumption>Recipe power consumption</UFRecipes.SectionPowerConsumption>
+  <UFRecipes.NoIngredients>No ingredients</UFRecipes.NoIngredients>
+  <UFRecipes.NoProducts>No products (breakdown / transformation)</UFRecipes.NoProducts>
+  <UFRecipes.WorkAmountSecondsUnit>sec</UFRecipes.WorkAmountSecondsUnit>
+  <UFRecipes.ProductEfficiencyTip>\nBase output {0} × {1} = {2}</UFRecipes.ProductEfficiencyTip>
+
+  <UFRecipes.IngredientStock>Stock: {0}</UFRecipes.IngredientStock>
+  <UFRecipes.IngredientOutOfStock>No stock of this ingredient on the current map</UFRecipes.IngredientOutOfStock>
+  <UFRecipes.IngredientOutOfStockShort>Out of stock</UFRecipes.IngredientOutOfStockShort>
+
+  <UFRecipes.ProductClass.Default>Other</UFRecipes.ProductClass.Default>
+  <UFRecipes.ProductClass.Weapon>Weapon</UFRecipes.ProductClass.Weapon>
+  <UFRecipes.ProductClass.Apparel>Apparel</UFRecipes.ProductClass.Apparel>
+  <UFRecipes.ProductClass.Addictive>Addictive</UFRecipes.ProductClass.Addictive>
+  <UFRecipes.ProductClass.Implant>Implant</UFRecipes.ProductClass.Implant>
+
+  <UFRecipes.ResetWindowPos>Reset window position</UFRecipes.ResetWindowPos>
+  <UFRecipes.ResetWindowPosTip>Reset the window position.</UFRecipes.ResetWindowPosTip>
+
+  <UFRecipes.ExportConfig>Export</UFRecipes.ExportConfig>
+  <UFRecipes.ImportConfig>Import</UFRecipes.ImportConfig>
+  <UFRecipes.ExportConfigTip>Export favorites and hidden recipes to a config file.</UFRecipes.ExportConfigTip>
+  <UFRecipes.ImportConfigTip>Import favorites and hidden recipes from a config file.</UFRecipes.ImportConfigTip>
+  <UFRecipes.ExportConfigTitle>Export recipes config</UFRecipes.ExportConfigTitle>
+  <UFRecipes.ImportConfigTitle>Import recipes config</UFRecipes.ImportConfigTitle>
+  <UFRecipes.ExportConfigDone>Config saved as {0}.</UFRecipes.ExportConfigDone>
+  <UFRecipes.ImportConfigDone>Config {0} imported.</UFRecipes.ImportConfigDone>
+  <UFRecipes.ImportConfigMissingFile>Config file not found.</UFRecipes.ImportConfigMissingFile>
+  <UFRecipes.ImportConfigParseError>Failed to parse the config file.</UFRecipes.ImportConfigParseError>
+  <UFRecipes.InvalidName>Please enter a valid config name.</UFRecipes.InvalidName>
+  <UFRecipes.NoConfigs>No configs found. Export one first.</UFRecipes.NoConfigs>
+  <UFRecipes.IncludeFavorites>Include favorites</UFRecipes.IncludeFavorites>
+  <UFRecipes.IncludeHidden>Include hidden recipes</UFRecipes.IncludeHidden>
+  <UFRecipes.DeleteConfigTip>Delete this config</UFRecipes.DeleteConfigTip>
+
+  <UFRecipes.RecipeBrowser>Recipe browser</UFRecipes.RecipeBrowser>
+  <UFRecipes.NoBench>No workbench selected.</UFRecipes.NoBench>
+  <UFRecipes.RecipeRowTip>\nShift+click to add 100;\nCtrl+click to add 10;\nAlt+click to add 1.</UFRecipes.RecipeRowTip>
+  <UFRecipes.GroupHeaderTip>\n{0} recipes\nClick the header to collapse or expand this group</UFRecipes.GroupHeaderTip>
+  <UFRecipes.ExpandGroup>Expand this group</UFRecipes.ExpandGroup>
+  <UFRecipes.CollapseGroup>Collapse this group</UFRecipes.CollapseGroup>
+  <UFRecipes.CollapseAllGroups>Collapse all</UFRecipes.CollapseAllGroups>
+  <UFRecipes.ExpandAllGroups>Expand all</UFRecipes.ExpandAllGroups>
+  <UFRecipes.CollapseAllTip>Collapse all groups in the current list.</UFRecipes.CollapseAllTip>
+  <UFRecipes.ExpandAllTip>Expand all groups in the current list.</UFRecipes.ExpandAllTip>
+  <UFRecipes.SearchPlaceholder>Search recipes…</UFRecipes.SearchPlaceholder>
+  <UFRecipes.SearchSyntaxHint>ESC to exit search focus.\nSpace-separated multi-select;\nSearches recipe names / products, etc.\nSupports English input.</UFRecipes.SearchSyntaxHint>
+  <UFRecipes.SearchAssistant>Search assistant</UFRecipes.SearchAssistant>
+
+  <UFRecipes.SequencePanel>Auto sequence</UFRecipes.SequencePanel>
+  <UFRecipes.NotSuperWorkbench>This building is not a Super Workbench (thingClass must be UFRecipes.Building_SuperWorkbench).</UFRecipes.NotSuperWorkbench>
+  <UFRecipes.CancelRun>Cancel run</UFRecipes.CancelRun>
+  <UFRecipes.CancelRunDesc>Stop the active batch, try to eject container materials to the ground, and pause the workbench. Bills are kept; click again to resume.</UFRecipes.CancelRunDesc>
+  <UFRecipes.ResumeRun>Resume run</UFRecipes.ResumeRun>
+  <UFRecipes.ResumeRunDesc>Resume the paused workbench.</UFRecipes.ResumeRunDesc>
+
+  <UFRecipes.StateIdle>Idle</UFRecipes.StateIdle>
+  <UFRecipes.StateReady>Ready</UFRecipes.StateReady>
+  <UFRecipes.StateWorking>Working</UFRecipes.StateWorking>
+  <UFRecipes.StateNeedsMaintenance>Needs maintenance</UFRecipes.StateNeedsMaintenance>
+  <UFRecipes.StatePendingProduction>Awaiting production</UFRecipes.StatePendingProduction>
+  <UFRecipes.WorkerInvalid>This worker cannot work at this bench</UFRecipes.WorkerInvalid>
+  <UFRecipes.WorkerAssigned>This bill is assigned to {0}</UFRecipes.WorkerAssigned>
+  <UFRecipes.WorkerSlaves>Only slaves can complete this bill</UFRecipes.WorkerSlaves>
+  <UFRecipes.WorkerMechs>Only controlled mechanoids can complete this bill</UFRecipes.WorkerMechs>
+  <UFRecipes.WorkerNonMechs>Mechanoids cannot complete this bill</UFRecipes.WorkerNonMechs>
+  <UFRecipes.WorkerMechanitor>This recipe requires a mechanitor</UFRecipes.WorkerMechanitor>
+  <UFRecipes.WorkerRestricted>Worker does not meet the bill restrictions</UFRecipes.WorkerRestricted>
+  <UFRecipes.WorkerDisabled>Cannot use {0}</UFRecipes.WorkerDisabled>
+  <UFRecipes.WorkerRange>{0} level is {1}, but the bill allows {2}–{3}</UFRecipes.WorkerRange>
+  <UFRecipes.WorkerMinimum>{0} level is {1}, but the recipe requires at least {2}</UFRecipes.WorkerMinimum>
+  <UFRecipes.WorkerRequirements>Worker does not meet the recipe skill requirements</UFRecipes.WorkerRequirements>
+  <UFRecipes.WorkerUnsupported>This worker cannot perform the work required by the recipe</UFRecipes.WorkerUnsupported>
+  <UFRecipes.StateOutputPending>Awaiting delivery</UFRecipes.StateOutputPending>
+  <UFRecipes.OutputPendingDetail>{0} product stacks are buffered. Delivery will retry automatically; new production waits until the buffer is empty.</UFRecipes.OutputPendingDetail>
+  <UFRecipes.StateProductionFault>Production fault</UFRecipes.StateProductionFault>
+  <UFRecipes.ProductionFaultDetail>Production stopped after an error. The current batch is isolated (resuming or reloading will not retry it) and the payment status of any buffered products is uncertain. Check the error log, then dispose of any buffered products or clear the fault.</UFRecipes.ProductionFaultDetail>
+  <UFRecipes.SequenceState>State: {0}</UFRecipes.SequenceState>
+  <UFRecipes.CurrentRecipe>Current recipe: {0}</UFRecipes.CurrentRecipe>
+  <UFRecipes.PausedReason>Paused: {0}</UFRecipes.PausedReason>
+  <UFRecipes.PausedMaterials>Missing materials</UFRecipes.PausedMaterials>
+  <UFRecipes.PausedPower>Power off</UFRecipes.PausedPower>
+  <UFRecipes.PausedStoredPower>Insufficient stored power</UFRecipes.PausedStoredPower>
+  <UFRecipes.PausedFlicker>Switch off</UFRecipes.PausedFlicker>
+  <UFRecipes.PausedBreakdown>Broken down</UFRecipes.PausedBreakdown>
+  <UFRecipes.PausedManual>Manually paused</UFRecipes.PausedManual>
+  <UFRecipes.StageXofY>Stage {0}/{1}</UFRecipes.StageXofY>
+  <UFRecipes.StageIdle>Stage: no pending recipe available</UFRecipes.StageIdle>
+  <UFRecipes.TotalProgress>Total progress: {0}%</UFRecipes.TotalProgress>
+  <UFRecipes.MaterialsReady>Materials ready</UFRecipes.MaterialsReady>
+  <UFRecipes.MaterialsMissing>Materials missing</UFRecipes.MaterialsMissing>
+  <UFRecipes.MaintenanceHint>The machine completes a stage every {0} work.</UFRecipes.MaintenanceHint>
+  <UFRecipes.MissingMaterials>Missing materials: {0}. The sequence resumes automatically once they arrive.</UFRecipes.MissingMaterials>
+  <UFRecipes.WorkSpeedGrew>Work speed increased to {0}</UFRecipes.WorkSpeedGrew>
+  <UFRecipes.SkillGrew>Skill level increased to {0}</UFRecipes.SkillGrew>
+  <UFRecipes.GrowthSummary>Growth: speed {0} · skill {1}</UFRecipes.GrowthSummary>
+  <UFRecipes.PowerStatus>Power: {0} W · Grid stored {1} Wd</UFRecipes.PowerStatus>
+  <UFRecipes.GizmoWorkProgress>Work progress:</UFRecipes.GizmoWorkProgress>
+  <UFRecipes.GizmoEfficiency>Work efficiency: {0}</UFRecipes.GizmoEfficiency>
+  <UFRecipes.GizmoSkillLevel>Skill level: {0}</UFRecipes.GizmoSkillLevel>
+  <UFRecipes.GizmoQualityOffset>Quality offset: {0}</UFRecipes.GizmoQualityOffset>
+  <UFRecipes.GizmoStatus>Printer status:</UFRecipes.GizmoStatus>
+  <UFRecipes.GizmoProperties>Properties:</UFRecipes.GizmoProperties>
+
+  <UFRecipes.PanelLayoutInfo>UF Holographic Printer panel: {0}×{1}</UFRecipes.PanelLayoutInfo>
+  <UFRecipes.ResetLayout>Reset panel layout</UFRecipes.ResetLayout>
+
+  <UFRecipes.Category.All>All</UFRecipes.Category.All>
+  <UFRecipes.Category.Apparel>Apparel</UFRecipes.Category.Apparel>
+  <UFRecipes.Category.Weapon>Weapons</UFRecipes.Category.Weapon>
+  <UFRecipes.Category.Implant>Implants</UFRecipes.Category.Implant>
+  <UFRecipes.Category.Medicine>Medicine</UFRecipes.Category.Medicine>
+  <UFRecipes.Category.Stuff>Stuff</UFRecipes.Category.Stuff>
+  <UFRecipes.Category.Breakdown>Breakdown</UFRecipes.Category.Breakdown>
+  <UFRecipes.Category.Other>Other</UFRecipes.Category.Other>
+  <UFRecipes.Category.Favorite>Favorite recipes</UFRecipes.Category.Favorite>
+  <UFRecipes.Category.Hidden>Hidden recipes</UFRecipes.Category.Hidden>
+
+  <UFRecipes.OpenTutorial>Open tutorial</UFRecipes.OpenTutorial>
+  <UFRecipes.Tutorial.Title>Holo printer — Controls Guide</UFRecipes.Tutorial.Title>
+  <UFRecipes.Tutorial.BillOps.Title>Bill row controls</UFRecipes.Tutorial.BillOps.Title>
+  <UFRecipes.Tutorial.BillOps.1>Double-click a row: view recipe details</UFRecipes.Tutorial.BillOps.1>
+  <UFRecipes.Tutorial.BillOps.2>Right-click a row: open the action menu</UFRecipes.Tutorial.BillOps.2>
+  <UFRecipes.Tutorial.BillOps.3>Shift + left-click drag: multi-select rows</UFRecipes.Tutorial.BillOps.3>
+  <UFRecipes.Tutorial.BillOps.4>Shift + right-click drag: quick-remove rows</UFRecipes.Tutorial.BillOps.4>
+  <UFRecipes.Tutorial.BillOps.5>Shift / Ctrl / Alt + scroll wheel: adjust repeat count</UFRecipes.Tutorial.BillOps.5>
+  <UFRecipes.Tutorial.RecipeAdd.Title>Adding recipes — selection and batch actions</UFRecipes.Tutorial.RecipeAdd.Title>
+  <UFRecipes.Tutorial.RecipeAdd.1>Double-click a recipe: add one bill</UFRecipes.Tutorial.RecipeAdd.1>
+  <UFRecipes.Tutorial.RecipeAdd.2>Checkbox or Shift + left-drag: select recipes for batch actions</UFRecipes.Tutorial.RecipeAdd.2>
+  <UFRecipes.Tutorial.RecipeAdd.3>Right-click a selected recipe: add, hide, or favorite all selected recipes</UFRecipes.Tutorial.RecipeAdd.3>
+  <UFRecipes.Tutorial.Panel.Title>Panel and entries</UFRecipes.Tutorial.Panel.Title>
+  <UFRecipes.Tutorial.Panel.1>The workbench gizmo panel toggles full-auto / semi-auto mode globally and opens mod settings</UFRecipes.Tutorial.Panel.1>
+  <UFRecipes.Tutorial.Panel.2>Reopen this tutorial from the panel's "?" button or the mod settings "Open tutorial" button</UFRecipes.Tutorial.Panel.2>
+  <UFRecipes.Tutorial.Panel.3>Hover over any panel value for its meaning</UFRecipes.Tutorial.Panel.3>
+
+  <UFRecipes.AltarMachineSpiritInspect>Current {0} points, +{1} points per cycle</UFRecipes.AltarMachineSpiritInspect>
+  <UFRecipes.AltarMachineSpiritInspectDesc>Through entertainment "daily Machine-Spirit rituals" to increase points</UFRecipes.AltarMachineSpiritInspectDesc>
+
+  <UFRecipes.AltarReport.0>chatting with Sister G</UFRecipes.AltarReport.0>
+  <UFRecipes.AltarReport.1>post-training a model</UFRecipes.AltarReport.1>
+  <UFRecipes.AltarReport.2>pre-training a model</UFRecipes.AltarReport.2>
+  <UFRecipes.AltarReport.3>de-bugging the potatoes</UFRecipes.AltarReport.3>
+  <UFRecipes.AltarReport.4>reciting litanies</UFRecipes.AltarReport.4>
+  <UFRecipes.AltarReport.5>debugging engineering prompts</UFRecipes.AltarReport.5>
+  <UFRecipes.AltarReport.6>watering Sister G</UFRecipes.AltarReport.6>
+  <UFRecipes.AltarReport.7>pleasing the machine spirit</UFRecipes.AltarReport.7>
+  <UFRecipes.AltarReport.8>soothing the machine spirit</UFRecipes.AltarReport.8>
+  <UFRecipes.AltarReport.9>pruning potato sprouts</UFRecipes.AltarReport.9>
+
+  <UFRecipes.MoveBillsToTop>Move to top (selected bills keep their stack order)</UFRecipes.MoveBillsToTop>
+  <UFRecipes.BillSuspend>Suspend</UFRecipes.BillSuspend>
+  <UFRecipes.BillResume>Resume</UFRecipes.BillResume>
+  <UFRecipes.BillTop>Top</UFRecipes.BillTop>
+  <UFRecipes.BillGroup>Bill group</UFRecipes.BillGroup>
+  <UFRecipes.GroupBills>Group bills...</UFRecipes.GroupBills>
+  <UFRecipes.NewBillGroup>New group</UFRecipes.NewBillGroup>
+  <UFRecipes.UngroupBills>Remove from group</UFRecipes.UngroupBills>
+  <UFRecipes.DissolveBillGroup>Ungroup all bills</UFRecipes.DissolveBillGroup>
+  <UFRecipes.BillGroupTip>{0} bills\nClick to expand/collapse; right-click to rename, change color or ungroup.\nCollapsed bills still execute in stack order.</UFRecipes.BillGroupTip>
+
+  <UFRecipes.ResearchUnlockedItemLabel>About: '{0}'</UFRecipes.ResearchUnlockedItemLabel>
+  <UFRecipes.ResearchUnlockedItemText>{0} is now available.</UFRecipes.ResearchUnlockedItemText>
+  <UFRecipes.UnlockedIntro_Printer>&lt;color=#FFAA00>Automatically produces items; colonists only need to haul materials and maintain the printer.\nHighly flexible hotkeys: Shift/Ctrl/Alt + mouse to perform various quick operations.\nOnce the colonists install the holographic control terminal, they can activate the fully automatic mode, further enhancing various stats.\nCurrently still in preview. If you spot red errors or bugs, please report them on the Steam Workshop.&lt;/color></UFRecipes.UnlockedIntro_Printer>
+  <UFRecipes.UnlockedIntro_Altar>&lt;color=#FFAA00>Gameplay Effect:\nEvery 9 in-game days, a random printer on the map has a 50% chance to gain Machine Spirit Inspiration:\n 1. Generous Inspiration: Doubles printer output for the configured duration;\n 2. Zealous Inspiration: Doubles printer work speed for the configured duration;\n 3. Fervent Inspiration: Instantly completes the current recipe.\n 4. Devoted Inspiration: The next production requires no ingredients.\nNote: Due to the machine spirit's temperament, items that use materials, such as longsword, will be assigned a random material, and some products may fail to generate (or cause errors).\nSometimes, the machine spirit might go on strike or throw a tantrum because it's in a bad mood.\nMultiple "Poring" processors are ineffective.\nCan be adjusted in the settings.&lt;/color></UFRecipes.UnlockedIntro_Altar>
+  <UFRecipes.UnlockedIntro_Booster>&lt;color=#FFAA00>Up to three can be linked, consume power.&lt;/color></UFRecipes.UnlockedIntro_Booster>
+  <UFRecipes.UnlockedIntro_Terminal>&lt;color=#FFAA00>Game effects:\nPrinters are affected by the holder's global work speed, consciousness, skill level, and quality offset.\nIf there is no valid holder, or the holder dies, goes missing, is enslaved or imprisoned, the effect immediately stops and full-auto mode cannot be enabled.\nOnly one holder is allowed; a second holder's terminal disappears immediately.&lt;/color></UFRecipes.UnlockedIntro_Terminal>
+  <UFRecipes.UnlockedIntro_Ritual>&lt;color=#FFAA00>A machine-spirit ritual site. Colonists can gather here to beseech the machine spirits' blessing for every printer.\nDepending on the ritual outcome, it grants the printers' machine spirits better inspirations and soothes their mood.&lt;/color></UFRecipes.UnlockedIntro_Ritual>
+  <UFRecipes.ContentsLostOnDestroy>{0} stack(s) of contents could not be dropped when the workbench was removed and were destroyed with it.</UFRecipes.ContentsLostOnDestroy>
+  <UFRecipes.FaultProductsDiscarded>{0} fault-isolated product stack(s) were not released and were destroyed with the workbench.</UFRecipes.FaultProductsDiscarded>
+  <UFRecipes.ProductionFaultBuffered>Isolated fault buffer: {0} product stack(s) awaiting disposal.</UFRecipes.ProductionFaultBuffered>
+  <UFRecipes.DeconstructBlockedByFault>Dispose of the {0} fault-isolated product stack(s) before deconstructing.</UFRecipes.DeconstructBlockedByFault>
+  <UFRecipes.FaultDisposeDropLabel>Drop fault products ({0})</UFRecipes.FaultDisposeDropLabel>
+  <UFRecipes.FaultDisposeDropDesc>Drop all fault-isolated products to the ground, then clear the fault and leave the workbench manually paused. Payment status of buffered products is uncertain; dropping is not a safe rollback and may yield unpaid products.</UFRecipes.FaultDisposeDropDesc>
+  <UFRecipes.FaultDisposeDropConfirm>Drop {0} stack(s) ({1} item(s)) of fault-isolated products to the ground?\n\nMaterial payment status is uncertain (ingredients may not have been consumed, or only partially consumed). Dropping is not a safe rollback and may leave unpaid products.\n\nIf all stacks drop, the old batch will be cleared, the workbench will stay manually paused, and the fault will be cleared. If any stack cannot be placed, the fault remains active for the remaining stacks.</UFRecipes.FaultDisposeDropConfirm>
+  <UFRecipes.FaultDisposeDestroyLabel>Destroy fault products ({0})</UFRecipes.FaultDisposeDestroyLabel>
+  <UFRecipes.FaultDisposeDestroyDesc>Permanently destroy all fault-isolated products, then clear the fault and leave the workbench manually paused. Payment status is uncertain; destroying may lose products whose ingredients were already consumed.</UFRecipes.FaultDisposeDestroyDesc>
+  <UFRecipes.FaultDisposeDestroyConfirm>Permanently destroy {0} stack(s) ({1} item(s)) of fault-isolated products?\n\nMaterial payment status is uncertain (some or all ingredients may already have been consumed; destroying will not refund consumed materials).\n\nIf all stacks are destroyed, the old batch will be cleared, the workbench will stay manually paused, and the fault will be cleared. If any stack fails to destroy, the fault remains active for the remaining stacks.</UFRecipes.FaultDisposeDestroyConfirm>
+  <UFRecipes.FaultDisposeClearLabel>Clear fault</UFRecipes.FaultDisposeClearLabel>
+  <UFRecipes.FaultDisposeClearDesc>Clear the production fault when the isolated product buffer is empty. Clears the old batch, keeps container materials, and leaves the workbench manually paused.</UFRecipes.FaultDisposeClearDesc>
+  <UFRecipes.FaultDisposeClearConfirm>Clear the production fault on this workbench?\n\nNo isolated products are buffered. The old batch progress will be cleared, container materials will be kept, and the workbench will stay manually paused until you resume it.</UFRecipes.FaultDisposeClearConfirm>
+  <UFRecipes.FaultDisposeDropSuccess>Dropped {0} fault-isolated item(s) and cleared the fault. Workbench is now manually paused.</UFRecipes.FaultDisposeDropSuccess>
+  <UFRecipes.FaultDisposeDestroySuccess>Destroyed {0} fault-isolated item(s) and cleared the fault. Workbench is now manually paused.</UFRecipes.FaultDisposeDestroySuccess>
+  <UFRecipes.FaultDisposeClearedEmpty>Production fault cleared. Workbench is now manually paused.</UFRecipes.FaultDisposeClearedEmpty>
+  <UFRecipes.FaultDisposeDropPartial>Could not place all fault-isolated products: {0} stack(s) remain buffered. Production fault stays active; clear space nearby and retry.</UFRecipes.FaultDisposeDropPartial>
+  <UFRecipes.FaultDisposeDestroyPartial>Could not destroy all fault-isolated products: {0} stack(s) remain buffered. Production fault stays active; check the error log.</UFRecipes.FaultDisposeDestroyPartial>
+  <UFRecipes.FaultDisposeBufferNotEmpty>Cannot clear fault: {0} product stack(s) are still isolated in the buffer. Drop or destroy them first.</UFRecipes.FaultDisposeBufferNotEmpty>
+  <UFRecipes.EjectContentsLabel>Eject materials ({0})</UFRecipes.EjectContentsLabel>
+  <UFRecipes.EjectContentsDesc>Drop all materials held inside this workbench to the ground and pause the workbench manually. Does not affect buffered products. Cancels any active batch in progress.</UFRecipes.EjectContentsDesc>
+  <UFRecipes.EjectContentsEmpty>No materials are currently stored in this workbench.</UFRecipes.EjectContentsEmpty>
+  <UFRecipes.EjectContentsConfirmActive>Eject {0} material stack(s) ({1} item(s)) to the ground?\n\nThis will cancel the current active batch and discard its work progress. The workbench will stay manually paused until you resume it.</UFRecipes.EjectContentsConfirmActive>
+  <UFRecipes.EjectContentsConfirmIdle>Eject {0} material stack(s) ({1} item(s)) to the ground?\n\nNo active work progress will be discarded. The workbench will stay manually paused until you resume it.</UFRecipes.EjectContentsConfirmIdle>
+  <UFRecipes.EjectContentsSuccess>Ejected {0} material item(s) to the ground. Workbench is now manually paused.</UFRecipes.EjectContentsSuccess>
+  <UFRecipes.EjectContentsPartial>Could not eject all materials: {0} stack(s) remain inside the workbench. Workbench stays manually paused; clear space nearby and retry.</UFRecipes.EjectContentsPartial>
+  <UFRecipes.UnsupportedAutonomousBillAdd>Cannot add "{0}": this workbench does not support autonomous or mechanoid bills.</UFRecipes.UnsupportedAutonomousBillAdd>
+  <UFRecipes.UnsupportedAutonomousBillsSkipped>Skipped {0} unsupported autonomous or mechanoid bill(s): this workbench cannot run them.</UFRecipes.UnsupportedAutonomousBillsSkipped>
+  <UFRecipes.UnsupportedAutonomousBillRuntime>Skipped unsupported autonomous bill "{0}": this workbench cannot run autonomous or mechanoid bills. Remove it or use its native workbench.</UFRecipes.UnsupportedAutonomousBillRuntime>
+  <UFRecipes.UnsupportedAutonomousBillRowTip>Unsupported on this workbench (autonomous or mechanoid bill). Skipped during production; remove it or use its native workbench.</UFRecipes.UnsupportedAutonomousBillRowTip>
+</LanguageData>

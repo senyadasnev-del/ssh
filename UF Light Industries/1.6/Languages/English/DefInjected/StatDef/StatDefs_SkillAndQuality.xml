@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <UFRecipes_QualityOffset.label>Quality Offset</UFRecipes_QualityOffset.label>
+  <UFRecipes_QualityOffset.description>The quality offset when producing items at the UF Holo-Printer.</UFRecipes_QualityOffset.description>
+
+  <UFRecipes_SkillLevel.label>Fixed Skill Level</UFRecipes_SkillLevel.label>
+  <UFRecipes_SkillLevel.description>The skill level of the UF Holo-Printer, which affects the quality of output.</UFRecipes_SkillLevel.description>
+  
+</LanguageData>
